@@ -612,3 +612,44 @@ Detta är en senare ändring än den 5 november-notis som låg till grund för t
 ### Källnumrering – slutlig rättelse, 28 november 2026
 - De tre nya oberoende/kompletterande rapporterna om Aiseau-Presles har numrerats 31–33 för att inte kollidera med befintliga poster 28–30 (Uniper/EBRD).
 - Oberoende/kompletterande rapporteringsposter: 33. Separat Greenpeace-post är partsuppgift och ligger i primär-/partsuppgiftsdelen.
+
+## Evidensuppdatering – 29 november 2026
+
+### Portugal – nationell strategisk status, inte EuroHPC-tilldelning
+
+**Primärkälla:** Portugals ministerråds officiella kommuniké från 26 november 2026:
+https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-dia-26-de-novembro-de-2026
+
+- Ministerrådet erkänner Portugals kandidatur i EuroHPC:s AI-gigafabriksprocess som ett projekt av nationellt strategiskt intresse.
+- Regeringen anger att nödvändiga villkor ska säkras för anslutning till det offentliga elnätet med kapacitet upp till **260 MVA**.
+- Beslutet dokumenterar nationellt stöd och en avsedd nätanslutningsram; det bevisar inte att anslutningen redan är byggd eller tillgänglig, att anläggningen är i drift eller att ett anbud har lämnats in i EuroHPC-portalen.
+- Regeringens kommuniké anger inte en slutlig plats eller fullständig konsortiesammansättning. Den oberoende researchöversikten från 28 november skiljer också kandidatur från formell inlämning; använd den endast som orientering, inte som primärkälla.
+
+### Belgien – Googles bekräftelse av arbetsstopp och bolagets invändning
+
+- **Bolagsuppgift via Belga, 28 november:** Google säger att byggrelaterad verksamhet i Aiseau-Presles har stoppats i enlighet med lokala myndigheters instruktioner och i väntan på nya besked. Google uppger samtidigt att bolaget avser följa lokal lagstiftning och samarbeta med myndigheterna. Källa: https://www.telesambre.be/info/google-affirme-avoir-suspendu-le-chantier-de-son-data-center-aiseau-presles/84326
+- **Kompletterande rapportering, The Brussels Times/Belga, 28 november:** Google hävdar att arbetena enligt bolaget var korrekt auktoriserade. Detta är bolagets rättsliga position, inte ett domstolsavgörande eller en myndighetsfastställd tolkning av bygglovet. Källa: https://www.brusselstimes.com/belgium/2427596/google-insists-belgian-data-centre-works-had-been-approved
+- **ANSA, 28 november:** separat rapportering bekräftar att Google meddelat att arbetena pausats i enlighet med myndigheternas instruktioner och i väntan på vidare besked. Källa: https://videoembed.ansa.it/europa/notizie/rubriche/altrenews/2026/11/28/google-sospende-i-lavori-di-costruzione-di-un-suo-data-center-in-belgio_1b86a58d-3fb7-4963-87b1-e6c8e86dd71b
+- **Rättslig avgränsning:** arbetsstoppet är bekräftat genom bolagets uttalande återgivet av Belga och den tidigare rapporteringen om regional order. Googles invändning om giltigt tillstånd ska redovisas jämsides med myndighetsåtgärden. Inget i dessa källor fastställer slutlig straffrättslig skuld. Prövningen i Conseil d’État uppges vara planerad till 7 januari 2027.
+- **Kvarstående primärkällegap:** Valloniens skriftliga stopporder, inspektionsprotokoll, fullständiga 2024-tillstånd, ändringsansökan och augustibeslutet har ännu inte hämtats i original. Exakt byggnadsavgränsning kan därför inte avgöras redaktionellt.
+
+### EuroHPC – officiell sida direktöppnad 29 november
+
+**Primärkälla:** https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+- Status: **Open**.
+- Uppdatering 25 november: Lot 2:s sista anbudsdag är **30 december 2026 kl. 17.00 Europe/Luxembourg**; Lot 1:s sista anbudsdag är **4 februari 2027 kl. 17.00 Europe/Luxembourg**.
+- Sista dag för frågor om Lot 2: **9 december 2026**.
+- EuroHPC anger uttryckligen att tidigare utkast och inlämnade anbud inte kommer att beaktas, oavsett lot, och att anbud måste återskapas och lämnas in via de nya länkarna.
+- Detta är upphandlingsstatus och tidsfrister, inte bevis på att ett visst konsortium har lämnat in eller valts.
+
+### Redaktionell åtgärd i PR #71
+
+- Artikelns gigafabriksavsnitt har kompletterats med Portugals beslut om strategisk status och nätanslutningsförutsättningar upp till 260 MVA. Texten skiljer uttryckligen mellan nationellt stöd, avsedd anslutningsram, formell anbudsinlämning och faktisk drift.
+- Belgienavsnittet har kompletterats med Googles uttalande den 28 november om att arbetet stoppats enligt myndigheternas instruktioner, samt bolagets invändning att arbetena var auktoriserade. Partspositionen presenteras inte som avgjord rätt.
+- Artikelns källförteckning har utökats med poster 34–37: Portugals regering, Belga/Télésambre, The Brussels Times/Belga och ANSA.
+
+### Versions- och PR-status
+- Artikeluppdateringen skapade commit **a09cf1c52e4098ec8f5fdcccf007b9efbf93af09** på grenen `editorial/europe-ai-infrastructure-review-2026-11-17`.
+- Denna commit är ny och har inget separat chefredaktörsgodkännande. PR #71 ska förbli **Open/Draft**.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
