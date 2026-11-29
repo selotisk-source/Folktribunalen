@@ -1175,3 +1175,73 @@ Tidigare uppgifter i denna masterplan och äldre daterade dossiernoter om Lot 2 
 - De tre nya oberoende rapporterna om Aiseau-Presles är numrerade 31–33; tidigare poster 28–30 för Uniper/EBRD behålls. Greenpeace är fortsatt separat klassificerad som partsuppgift.
 - PR #71 efter artikel- och dossierkorrigering: head `00da6a75045ddf696740512f8bb4f3ee89a644ae` (53 commits, två ändrade filer). Senaste artikeltextcommit `e7f5d5c9a74f48c8b31e79ca8e42974754972cb2`.
 - PR #71 Open/Draft; inget nytt versionsbundet chefredaktörsgodkännande. Ingen merge eller publiceringsåtgärd.
+
+
+## Daily desk – 29 november 2026, 08:47 EET
+
+### Ny huvudnyhet: Polen tecknar femårigt Palantir-avtal
+
+**Primärkälla:** Polens försvarsministerium publicerade 27 november att ett avtal undertecknats med Palantir Technologies Poland om programvara för ett AI-baserat beslutsstödsystem till de polska väpnade styrkorna. Systemet ska sammanföra och analysera data från flera källor, skapa en lägesbild och presentera handlingsalternativ för befälhavare. Ministeriets pressmeddelande anger inte kontraktsvärdet eller avtalets löptid.  
+Källa: https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje
+
+**Oberoende rapportering:** Reuters rapporterade 27 november att försvarsminister Władysław Kosiniak-Kamysz uppgav ett värde om cirka 300 miljoner USD över fem år. Polskie Radio återger ministeriets och försvarsmaktens uttalanden och uppger att avtalet gäller Maven AI-programvara, med utrullning över försvarsgrenarna.  
+Källor: https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/  
+https://www.polskieradio.pl/395/7784/artykul/3757898%2Cpoland-signs-300m-deal-with-palantir-over-5-years-vows-army-keeps-the-keys
+
+**Redaktionell faktadisciplin:**
+- Skilj mellan vad det polska försvarsministeriets skriftliga pressmeddelande bekräftar och vad ministern uppgav om pris och löptid.
+- Ministeriets företrädare säger att centrala servrar, nycklar och information ska förbli under polska väpnade styrkors exklusiva kontroll. Detta är ett offentligt myndighetsuttalande, inte en oberoende teknisk revision av arkitektur, åtkomst, underleverantörer, telemetri, support eller uppdateringskedjor.
+- Systemet beskrivs som beslutsstöd och analys. Skriv inte att det själv fattar eller verkställer militära beslut.
+- Exakt kontraktstext, bilagor, datalokaliseringskrav, exit-/portabilitetsvillkor, revisionsrätt, modell- och mjukvaruuppdateringar, ansvar vid fel, interoperabilitet och användningsbegränsningar är ännu inte offentligt granskade i detta researchpaket.
+- Avtalet ska följas i huvudspår 1 (Palantir och offentlig makt), inte öppna en parallell huvudartikel. Det berör även europeisk försvarsteknisk suveränitet och bör länkas till huvudspår 2 först när analysen skiljer militär beslutsstödsprogramvara från datacenterkapacitet.
+
+**Föreslagen artikelvinkel:** *Vem håller i nycklarna? Polen tecknar femårigt AI-avtal med Palantir*  
+**Artikeltyp:** Nyhetsanalys / dokumentgranskning.  
+**Ingress:** Polen har tecknat ett femårigt avtal med Palantir om AI-baserat beslutsstöd för försvarsmakten. Regeringen säger att servrar, nycklar och information ska förbli under polsk kontroll. Den avgörande frågan är vad kontroll betyder i praktiken – från dataåtkomst och programuppdateringar till revision, avtalets upphörande och möjligheten att byta leverantör.  
+**Bildförslag:** Foto från den officiella signeringsceremonin hos Polens försvarsministerium; alternativt neutral bild av polska försvarsmaktens ledningsmiljö. Kontrollera fotografens kreditering och återanvändningsvillkor.  
+**Öppna frågor:** Hämta avtalet och bilagor; identifiera exakt produkt-/modulomfattning; fastställ vilka myndigheter/förband som blir användare; granska datakategorier och säkerhetsklassning; kontrollera upphandlingsförfarande, kontraktsvärde och betalningsprofil; få oberoende teknisk bedömning av kontroll- och exitvillkor.  
+**Status:** Researchnot färdig; komplett artikelutkast och faktakontroll återstår. Ingen separat artikel-PR skapad i denna körning. Ingen godkännandekö ännu.
+
+### Aktiv huvudartikel – PR #71
+
+- PR #71 är Open/Draft. Den senaste PR-body anger head `7af1283e12294f7dfbad8fd4a922da974cec72f9`; äldre godkännanden omfattar inte denna version. Ingen review submission har registrerats. PR:n förblir Draft.
+- EuroHPC Lot 2-deadline är 30 december 2026 kl. 17.00; Lot 1 4 februari 2027 kl. 17.00; frågor om Lot 2 senast 9 december. Officiell upphandlingssida: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Portugalbeslutet 26 november om strategisk status och nätanslutning upp till 260 MVA är en nationell kandidaturåtgärd, inte bevis på formell anbudsinlämning, EuroHPC-tilldelning eller driftsatt kapacitet.
+- Belgien/Aiseau-Presles: skilj myndigheternas stoppinstruktion från Googles partsuppgift om auktoriserat arbete; ingen brottslighet är fastställd.
+
+### GitHub – öppna PR:er kontrollerade 29 november
+
+- PR #71 – Europas AI-infrastruktur: Open/Draft.
+- PR #73 – masterplan: Open/Draft.
+- PR #85 – Skaga kronologi: Open/Draft.
+- PR #77 – Sofia: Open/Draft.
+- PR #84 – Hormuz: Open/Draft.
+- PR #87 – Cypern/Larnaca arkeologiska platser: ny Open/Draft-researchnot, inte huvudartikel.
+- PR #38 – Synkronicitetsprotokollet: Open/Draft och parkerad.
+- Inga av dessa har godkänts för merge genom denna körning. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts.
+
+### Publiceringsspärr – senaste kända läge
+
+Render-metadata i den senaste dokumenterade kontrollen: frontend och backend har äldre LIVE-deployments, men DNS/HTTP-route gav tidigare DNS-fel och Postgres hade tom IP-allowlist. Dessa är historiska mätvärden från kontrollen 29 november 02:23 EET; ingen ny HTTP- eller databasanslutning har genomförts i denna körning. Publicering får inte ske förrän adminvägen fungerar och den exakt godkända committen kan importeras och verifieras på den publika sidan.
+
+### Portföljstatus – huvudordning
+
+1. Palantir och offentlig makt – LIVE enligt tidigare route-test; ny Polen-affär tillför viktig uppföljning.
+2. Europas AI-datacenter – enda aktiva huvudartikel, PR #71 Draft.
+3. Synkronicitetsprotokollet – PR #38 parkerad tills artikel 2 är LIVE-kontrollerad.
+4. Sofia – staden under staden – PR #77 research.
+5. Europas strategiska råvaror – PR #83 research.
+6. NVIDIA och aktiepant – research; faktisk pantsättning måste beläggas separat från GPU-finansiering.
+7. Libanons kristna historia – PR #82 och relaterade Draft-delar.
+8. Kyrkorna som överlevde imperierna – huvudartikel återstår.
+9. Fennoskandien – huvudartikel återstår.
+
+Separata serier: ODJURET UR DJUPET, Cladonia/Storsjö kapell i Härjedalen, Skaga kapell, Böckernas väg till Athos och Från skrift till storebror fortsätter som sidospår. Storsjö kapell i Härjedalen får inte sammanblandas med Storsjön vid Östersund/Frösön.
+
+### Återkommande hyllning
+
+Varje utgåva ska fortsatt omfatta Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-notisen ska länka till National Museum Vasil Levski och Bulgariens nationalbibliotek:
+- https://vlevskimuseum-bg.org/en/documentary-heritage/
+- https://www.nationallibrary.bg/levski/
+
+**Arbetsbeslut:** PR #71 är fortsatt enda aktiva huvudartikel och Draft. Polen–Palantir-avtalet blir en ny evidensnot inom huvudspår 1. PR #38 förblir parkerad. Ingen publicering eller produktionsändring utförs utan separat versionsbundet chefredaktörsgodkännande.
