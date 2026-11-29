@@ -224,6 +224,14 @@ Sofia visar därför både vad som händer när EU-finansiering och nationell me
 
 ---
 
+### Portugal: strategisk status och 260 MVA är ännu inte en tilldelad gigafabrik
+
+Portugals ministerråd beslutade den 26 november 2026 att erkänna landets kandidatur i EuroHPC-processen som ett projekt av nationellt strategiskt intresse. I regeringens officiella sammanfattning anges att nödvändiga villkor ska säkerställas för en anslutning till det offentliga elnätet med kapacitet upp till 260 MVA. Beslutet ger därmed en tydligare nationell infrastruktur- och stödram för den iberiska kandidaturen.
+
+Detta är ett regeringsbeslut om strategisk status och förutsättningar för nätanslutning. Det visar inte att 260 MVA redan är anslutet, att en datacenteranläggning är byggd eller i drift, eller att Portugal har lämnat in ett fullständigt anbud i EuroHPC:s aktuella upphandling. EuroHPC:s offentliga sida redovisar inte någon slutlig tilldelning eller bekräftad lista över inlämnade anbud. Den portugisiska regeringens kommuniké namnger inte heller någon slutlig plats eller fullständig konsortiesammansättning.
+
+Fallet illustrerar en viktig skillnad: ett nationellt beslut kan säkra politiska och infrastrukturella förutsättningar utan att ersätta EU-upphandlingens konkurrens, tekniska prövning eller beslut om vilka konsortier som faktiskt väljs.
+
 ### Tjeckien: Prague Gateway – 50 MW säkrad nätkraft, men första modulen väntas 2028
 
 Corilis Digital Infrastructure redovisade i sin delårsrapport till den 30 september, publicerad den 24 november 2026, att byggandet av CRA:s Prague Gateway inleddes i september. Rapporten anger 50 MW säkrad nätkraft genom två separata nätanslutningar. Om båda används som primärförsörjning kan anläggningen nyttja hela den effekten, men om den ena anslutningen hålls som reserv uppger bolaget att 22 MW kan drivas med full 2N-redundans, motsvarande 17,3 MW redundant IT-kapacitet över tre moduler. Dessa tal beskriver olika konfigurationer och får inte adderas.
@@ -345,6 +353,8 @@ Greenpeace Belgien uppgav den 25 november att organisationen begärt ett skyndsa
 
 Fallet visar hur tillstånd, vatten och lokal kontroll kan bli avgörande för ett projekt även när investeringen redan är långt gången. Det visar inte att alla datacenterprojekt med vattenkylning är otillåtna, och det avgör inte heller om den ursprungliga bygglovsramen medger delar av den pågående byggnationen. Den bedömningen måste vila på tillståndshandlingarna och den kommande rättsliga prövningen.
 
+
+En uppdatering den 28 november klargör också bolagets omedelbara agerande. I ett uttalande återgivet av nyhetsbyrån Belga sade Google att byggrelaterad verksamhet i Aiseau-Presles hade stoppats i enlighet med de lokala myndigheternas instruktioner och i väntan på nya besked. Google sade samtidigt att bolaget är fast beslutet att följa lokal lagstiftning och samarbeta med myndigheterna. Brussels Times återgav samma dag Googles ståndpunkt att arbetena enligt bolaget var korrekt auktoriserade. Dessa uppgifter är bolagets partsposition; de avgör inte om den konkreta byggnaden ryms inom det ursprungliga tillståndet. Den centrala rättsliga frågan och den planerade prövningen den 7 januari 2027 kvarstår.
 ## 9. Nscale: kontrakt är inte samma sak som levererad kapacitet
 
 Nscale visar hur ett europeiskt bolags datacenterplaner kan vara beroende av både nätanslutning och finansiering över flera jurisdiktioner. I en ändring av bolagets amerikanska börsregistrering, inlämnad till SEC den 12 november 2026, redovisar Nscale plc flera villkorade kundåtaganden och betydande kapitalbehov. Dokumentet är bolagets eget preliminära prospektunderlag, inte en oberoende revision och inte bevis för att en planerad anläggning är i drift.
@@ -747,3 +757,16 @@ Den avgörande frågan är inte bara hur mycket AI Europa kan bygga. Det är om 
 
 33. **AFP, återgiven av TV5MONDE – Belgique : Google contraint de suspendre un chantier de data center faute de permis**, 27 november 2026. Separat nyhetsbyrårapportering om det regionala stoppet och tillståndstvisten:  
     https://information.tv5monde.com/economie/belgique-google-contraint-de-suspendre-un-chantier-de-data-center-faute-de-permis-2847243
+
+
+34. **Portugals regering – Conselho de Ministros de 26 de novembro de 2026**, officiell sammanfattning av beslutet att erkänna den portugisiska AI-gigafabrikskandidaturen som strategiskt nationellt projekt och säkra förutsättningar för nätanslutning upp till 260 MVA. Beslutet är inte en EuroHPC-tilldelning eller bevis på driftsatt kapacitet:
+    https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-dia-26-de-novembro-de-2026
+
+35. **Belga, återgiven av Télésambre – Google affirme avoir suspendu le chantier de son data center à Aiseau-Presles**, 28 november 2026. Återger Googles uttalande om att arbetet stoppats enligt myndigheternas instruktioner och i väntan på nya besked; bolagets egen partsposition:
+    https://www.telesambre.be/info/google-affirme-avoir-suspendu-le-chantier-de-son-data-center-aiseau-presles/84326
+
+36. **The Brussels Times med Belga – Google insists Belgian data centre works had been approved**, 28 november 2026. Kompletterande rapportering om Googles invändning att de pågående arbetena var auktoriserade; inte ett myndighetsavgörande:
+    https://www.brusselstimes.com/belgium/2427596/google-insists-belgian-data-centre-works-had-been-approved
+
+37. **ANSA – Google sospende i lavori di costruzione di un suo data center in Belgio**, 28 november 2026. Oberoende kompletterande rapportering om Googles stoppbesked och den oavgjorda tillståndstvisten:
+    https://videoembed.ansa.it/europa/notizie/rubriche/altrenews/2026/11/28/google-sospende-i-lavori-di-costruzione-di-un-suo-data-center-in-belgio_1b86a58d-3fb7-4963-87b1-e6c8e86dd71b
