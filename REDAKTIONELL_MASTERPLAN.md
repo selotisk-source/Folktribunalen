@@ -1,3 +1,44 @@
+## Senaste arbetskontroll – 29 november 2026, 02:23 EET
+
+### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
+- **PR #71:** Open/Draft, 55 commits, två ändrade filer, head `7af1283e12294f7dfbad8fd4a922da974cec72f9`; mergeable=false. Ingen review submission eller inline review thread har registrerats. PR:n är fortsatt Draft.
+- **Senaste artikelcommit:** `a09cf1c52e4098ec8f5fdcccf007b9efbf93af09` (artikeltext). Dossieruppdateringen skapade därefter PR-head `7af1283e12294f7dfbad8fd4a922da974cec72f9`.
+- **Nytt Portugal-underlag:** Portugals ministerråd 26 november erkände landets EuroHPC-kandidatur som projekt av nationellt strategiskt intresse och angav att villkor ska säkras för elnätsanslutning upp till 260 MVA. Detta är nationell status och avsedd anslutningsram – inte bekräftad anbudsinlämning, EuroHPC-tilldelning eller driftsatt kapacitet. Primärkälla: https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-dia-26-de-novembro-de-2026
+- **Nytt Belgien-underlag:** Google bekräftade via Belga 28 november att byggrelaterad verksamhet i Aiseau-Presles stoppats enligt lokala myndigheters instruktioner och i väntan på nya besked. The Brussels Times återgav samtidigt bolagets invändning att arbetena var auktoriserade. Detta är bolagets partsposition, inte ett avgörande av tillståndstvisten. ANSA publicerade separat rapportering. Den rättsliga frågan, tillståndsakter och prövningen 7 januari 2027 är fortsatt öppna. Källor: https://www.telesambre.be/info/google-affirme-avoir-suspendu-le-chantier-de-son-data-center-aiseau-presles/84326 · https://www.brusselstimes.com/belgium/2427596/google-insists-belgian-data-centre-works-had-been-approved · https://videoembed.ansa.it/europa/notizie/rubriche/altrenews/2026/11/28/google-sospende-i-lavori-di-costruzione-di-un-suo-data-center-in-belgio_1b86a58d-3fb7-4963-87b1-e6c8e86dd71b
+- **EuroHPC direktkontrollerad 29 november:** status Open. Officiell sida uppdaterad 25 november: Lot 2 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1 4 februari 2027 kl. 17.00; frågor Lot 2 senast 9 december. Tidigare utkast och inlämnade anbud i systemet ska återskapas och lämnas via nya länkar. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Artikelutkastet har 12 huvudavsnitt, ingress, slutsats, faktaruta, primärkällor, oberoende/kompletterande rapportering, bildförslag i dossier, faktakontroll och öppna frågor. Nya källposter i artikeln: 34–37. Dossierets evidensuppdatering är daterad 29 november.
+- **Versionsbeslut:** tidigare godkännanden av äldre commits gäller inte head `7af1283e12294f7dfbad8fd4a922da974cec72f9`. Ingen artikelbunden godkännandehandling finns för denna version. Inget får mergas, driftsättas eller publiceras.
+
+### GitHub och PR-spärr
+- **PR #71:** Open/Draft, head `7af1283e12294f7dfbad8fd4a922da974cec72f9`, 55 commits, 2 filer, mergeable=false. PR-diskussionen innehåller historiska versionsnoteringar; ingen review submission eller inline review thread. Äldre kommentarsbaserat godkännande omfattar endast angiven äldre commit och kan inte överföras.
+- **PR #73:** Open/Draft, head `830caf76b82d541473c87c575cf589dccdf7fff4`, 71 commits, 3 filer, mergeable=true före denna masterplanuppdatering. Dokumentationsgrenen uppdateras med denna kontroll och ska förbli Draft.
+- **PR #69:** Open/Draft, researchpaket Skaga. **PR #38:** Open/Draft, Synkronicitetsprotokollet, parkerad. **PR #32:** Open/Draft, Storsjö kapell/Cladonia, sidospår. Ingen parallell huvudartikel startas.
+- Ingen PR ändrades till Ready for review. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering utfördes.
+
+### Render – metadata kontrollerad 29 november
+- Workspace My Workspace: `tea-dbjt81flk1mc73a82rg0`.
+- Statisk tjänst `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): ej suspenderad, auto-deploy från `main`; senaste deployment LIVE `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 00:24:32 UTC.
+- Backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): ej suspenderad, auto-deploy från `main`; senaste deployment LIVE `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, färdig 4 november 21:22:06 UTC.
+- Postgres `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`): metadata `available`, Free-plan, version 18, `ipAllowList=[]`; expiry 4 december 2026 21:18:55 UTC (23:18:55 Sofia). Ingen databasändring.
+
+### Publik route och blockerande steg – 29 november
+- Direkt curl mot `https://folktribunalen.onrender.com/`, `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur` och `https://folktribunalen-editorial.onrender.com/api/health` gav DNS-fel `Could not resolve host`, HTTP `000`. Ingen rubrik, ingress eller fulltext kunde hämtas. Detta är inte en LIVE-kontroll.
+- DB-åtkomst är fortfarande blockerad av tom IP-allowlist; Render MCP-läsförsöket `SELECT 1` har inte lyckats historiskt. Ingen ny anslutning gjordes i denna kontroll.
+- Publiceringsarkitekturen är fortsatt blockerad: statisk frontend läser arrayer i `src/app.js`; admin importerar inte PR-fulltext och binder inte publiceringsbeslutet till exakt GitHub-commit. Render deploymentstatus LIVE är inte bevis på fungerande route.
+- **Exakta återstående steg:** (1) få DNS/HTTP åtkomst till frontend och backend; (2) tillåt en betrodd lokal DB-klient eller använd lokal Render-anslutning; (3) testa admininloggning och import av exakt godkänd commit via den anslutna adminvägen; (4) efter separat versionsbundet godkännande, publicera via den vägen och kontrollera HTTP-status, rubrik, ingress och fulltext. Ingen alternativ statisk kodväg får användas.
+
+### Huvudordning och övriga spår
+- Huvudspår 2 är fortsatt enda aktiva huvudartikel. Huvudspår 3, PR #38 Synkronicitetsprotokollet, förblir parkerad tills artikel 2 har godkänts, publicerats via fungerande adminväg och LIVE-kontrollerats.
+- Nio huvudspår behåller tidigare ordning. PR #77 Sofia, #83 strategiska råvaror, #82 Libanon, #78 ODJURET UR DJUPET, #76 Athos, #74 Frölunda, #81/#72 Cypern och #80 Varna/Svarta havet ligger som research/Draft-sidospår. PR #85 Skaga kronologi/dendrokronologi är research, inte artikelgodkännande.
+- Hormuz och andra nyhetsspår fortsätter som evidensnoteringar, inte parallella huvudartiklar.
+
+### Återkommande hyllning
+Varje utgåva ska fortsatt ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-underlaget ska länka till https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Arkivbelagda uppgifter ska skiljas från hyllning och tolkning; inga citat utan originaltextkontroll.
+
+**Arbetsbeslut 29 november:** PR #71 förblir enda aktiva huvudartikel och Draft. PR #73 förblir dokumentations-Draft. PR #38 är fortsatt parkerad. Ingen merge, deploy, DB-ändring, frontendändring eller publicering har utförts. Ingen LIVE-kontroll är möjlig innan routeåtkomsten fungerar.
+
+---
+
 ## Teknisk kontroll – komplettering 28 november 2026, 09:03 EET
 
 - Render workspace-listan bekräftade **My Workspace** (`tea-dbjt81flk1mc73a82rg0`).
