@@ -1244,3 +1244,37 @@ Varje utgåva ska fortsatt omfatta Johannes Gutenberg, Carl von Linné, Voltaire
 - https://www.nationallibrary.bg/levski/
 
 **Arbetsbeslut:** PR #71 är fortsatt enda aktiva huvudartikel och Draft. Polen–Palantir-avtalet blir en ny evidensnot inom huvudspår 1. PR #38 förblir parkerad. Ingen publicering eller produktionsändring utförs utan separat versionsbundet chefredaktörsgodkännande.
+
+
+## Daglig redaktionskontroll – 30 november 2026, 08:04 EET
+
+### Källkontroll och nyhetsläge
+- **EuroHPC AI-gigafabriker (primärkälla direktöppnad 30 nov):** anropet EUROHPC-2026-CEI-AIGF-01 visas som Open. Uppdateringen 25 november anger Lot 2-frist 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1 4 februari 2027 kl. 17.00; frågor om Lot 2 senast 9 december. Alla tidigare draft- och inlämnade anbud i det gamla systemet ska återskapas och lämnas via de nya länkarna. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Källkonflikt i sekundärbevakning:** flera sekundära artiklar och aggregatorer visar fortfarande äldre/inkorrekta kombinationer av Lot 1/Lot 2-datum. Den direktöppnade EuroHPC-sidan styr. Äldre uppgift om Lot 2 den 3 december är supersederad; använd inte sekundära sammanställningar utan kontroll mot aktuell upphandlingssida.
+- **Palantir–Polen (27 nov):** Reuters rapporterar femårigt avtal om cirka USD 300m enligt försvarsministern. Polens försvarsministeriums pressmeddelande bekräftar avtalet och dess avsedda funktion, men värde/löptid ska attribueras till ministern/Reuters. Uppgiften om att Polen behåller servrar, nycklar och data är ett offentligt ministeruttalande, inte en oberoende teknisk revision. Källor: https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/ ; https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje
+- **Hormuz:** Financial Times rapporterar 30 nov om återkommande attacker mot fartyg och ökade riskpremier, men denna bevakning är sekundär och ska jämföras med JMIC/UKMTO incidentnotiser och IMO:s sammanställning innan konkreta antal eller ansvar tillskrivs. https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790
+
+### PR- och godkännandekontroll
+- GitHub-sökning 30 nov visar PR #71 och #73 som öppna. PR #71:s body anger aktuell head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf`; PR #73:s body anger aktuell head `2435b0cad01ef582fc728a1af3f7806b4117d6d6`. PR #71 är 56 commits/två filer enligt PR-body.
+- Review-submission-listor för PR #71 och #73 returnerade inga review submissions. Inline review-thread-listor returnerade inga trådar. Detta är en kontroll av formella GitHub-reviewobjekt, inte ett påstående om att inga kommentarer eller externa beslut finns.
+- Båda PR:erna ska förbli Open/Draft. Ingen Ready for review, merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+- Tidigare chefredaktörsgodkännande för artikel 2 gäller endast den då uttryckligen angivna committen och omfattar inte aktuell head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf`. Aktuell version kräver nytt uttryckligt versionsbundet godkännande.
+
+### Portfölj och arbetsordning
+- Aktiv huvudartikel: PR #71 – *Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?* Komplett artikel/dossier finns i PR. Dagens EuroHPC-kontroll bekräftar redan införda datum; ingen sakändring i manus behövs utifrån dagens kontroll.
+- Nästa huvudartikel: PR #38 – *Synkronicitetsprotokollet*, fortsatt parkerad tills PR #71 har separat godkännande av exakt aktuell commit, publicerats genom fungerande redaktionell adminväg och verifierats LIVE med HTTP-status samt rubrik, ingress och fulltext.
+- Övriga huvudspår kvarstår: Palantir/offentlig makt (ny Polen-affär som evidensnot i samma spår); Sofia (PR #77); strategiska råvaror (PR #83); NVIDIA/aktiepant (bevisning om faktisk pantsättning saknas); Libanon (PR #82 och relaterade utkast); kyrkorna som överlevde imperierna (huvudartikel återstår); Fennoskandien (huvudartikel återstår).
+- Separata projekt kvarstår som sidospår/Draft: ODJURET UR DJUPET; Cladonia/Storsjö kapell i Härjedalen; Skaga kapell; Böckernas väg till Athos; Från skrift till storebror; Cypern/Larnaca; Frölunda; Varna/Svarta havet; Hormuz. Storsjö kapell i Härjedalen ska hållas geografiskt och källmässigt åtskilt från Storsjön vid Östersund/Frösön.
+- Återkommande hyllning i varje utgåva: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-materialet ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek: https://vlevskimuseum-bg.org/en/documentary-heritage/ ; https://www.nationallibrary.bg/levski/.
+
+### Teknisk publiceringsstatus
+- Senaste dokumenterade Render-metadata: statisk frontend och backend har äldre LIVE-deployments från 16 respektive 4 november och auto-deploy från main. Postgres metadata-status available, Free-plan, tom `ipAllowList`, expiry 4 december 2026 21:18:55 UTC.
+- Senaste faktiskt dokumenterade route-test gav DNS-fel/HTTP 000 för startsida, artikelroute och backend `/api/health`. Detta har inte nytestats 30 november; ingen ny HTTP-status kan rapporteras.
+- Arkitekturspärr kvarstår i dokumentationen: frontend läser statiska artikelarrayer; admin importerar inte PR-fulltext och binder inte publicering till exakt godkänd commit. Ingen fungerande end-to-end publiceringskedja är påvisad.
+- Ingen merge, deploy, DB-ändring, frontendändring eller publicering genomförd.
+
+### Återstående arbetssteg
+1. Återupprätta och testa den anslutna admin-/databasvägen samt verifiera att den kan importera exakt godkänd commit.
+2. Invänta separat godkännande av PR #71:s aktuella head.
+3. Efter godkännande: publicera enbart den godkända versionen via redaktionens adminväg och kontrollera faktisk HTTP-status, rubrik, ingress och fulltext.
+4. Först därefter aktiveras PR #38 som nästa huvudartikel.
