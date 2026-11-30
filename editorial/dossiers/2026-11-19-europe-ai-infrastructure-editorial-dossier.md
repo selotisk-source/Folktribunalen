@@ -653,3 +653,31 @@ https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comuni
 - Artikeluppdateringen skapade commit **a09cf1c52e4098ec8f5fdcccf007b9efbf93af09** på grenen `editorial/europe-ai-infrastructure-review-2026-11-17`.
 - Denna commit är ny och har inget separat chefredaktörsgodkännande. PR #71 ska förbli **Open/Draft**.
 - Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
+
+
+## Kontrollnotering – 30 november 2026
+
+### EuroHPC AI Gigafactories – officiell tidsplan återkontrollerad
+
+**Primärkälla:** EuroHPC JU:s officiella utlysningssida, direktöppnad 30 november 2026:
+https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+- Status visas fortsatt som **Open**.
+- Uppdateringsnotisen daterad **25 november 2026** anger Lot 2:s nya sista anbudsdag **30 december 2026 kl. 17.00 Europe/Luxembourg**.
+- Lot 1:s sista anbudsdag är oförändrad: **4 februari 2027 kl. 17.00 Europe/Luxembourg**.
+- Sista dag för frågor om Lot 2 är **9 december 2026**.
+- EuroHPC anger att äldre utkast och inlämnade anbud i det tidigare systemet inte kommer att beaktas; de måste återskapas och skickas in via de nya länkarna. Upphandlingsdokumentens innehåll anges inte ha ändrats i samband med länkbytet.
+- Sidan kräver att effekt- och kapacitetsuppgifter i kandidaturer inte behandlas som tilldelning, byggstart eller driftsatt kapacitet. Inget nytt offentligt tilldelningsbesked identifierades i denna kontroll.
+
+**Källprecision:** Den ursprungliga EuroHPC-kommunikén från 30 juli nämner en deadline den 12 november som historisk tidsplan. Den får inte användas som aktuell frist. Den nuvarande upphandlingssidan och dess daterade uppdateringsnotiser är styrande för tidsfristerna. Primärkälla med relevanta rader: status Open, rader 14–22; deadlines, rader 39–53; äldre inlämningar, rader 55–61.
+
+### Portugal och Belgien – statusförändring
+
+- Ingen ny portugisisk regeringshandling identifierades efter ministerrådets beslut 26 november om strategisk status och förutsättningar för nätanslutning upp till 260 MVA. Fortsatt klassificering: regeringsbeslut/partsuppgift om avsedd anslutningsram, inte faktisk anslutning, anbudsinlämning eller EuroHPC-tilldelning.
+- Ingen ny officiell belgisk handling identifierades som avgör tillståndstvisten vid Aiseau-Presles. Googles uppgift om att arbetet stoppats enligt myndigheternas instruktioner och bolagets invändning att arbetena var auktoriserade kvarstår som separata uppgifter. Skriftlig stopporder, fullständiga tillståndsakter och processhandlingar saknas fortfarande i dossieret.
+
+### Redaktionell status
+
+Artikeltexten innehåller redan den korrigerade Lot 2-fristen 30 december 2026 och Lot 1-fristen 4 februari 2027. Denna kontroll bekräftar att uppgifterna fortfarande gäller 30 november; ingen ny artikeltextändring behövdes i EuroHPC-avsnittet. Dossieret har kompletterats med kontrolltid, primärkällans exakta uppdateringsnotis och källprecision.
+
+**Status:** PR #71 ska förbli Open/Draft. Den aktuella artikelversionen saknar separat versionsbundet chefredaktörsgodkännande. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
