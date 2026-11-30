@@ -1,41 +1,40 @@
-## Senaste arbetskontroll – 29 november 2026, 02:23 EET
+## Senaste arbetskontroll – 30 november 2026, 02:47 EET
 
 ### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
-- **PR #71:** Open/Draft, 55 commits, två ändrade filer, head `7af1283e12294f7dfbad8fd4a922da974cec72f9`; GitHub mergeability metadata currently reports mergeable=true, which is not editorial approval. Ingen review submission eller inline review thread har registrerats. PR:n är fortsatt Draft.
-- **Senaste artikelcommit:** `a09cf1c52e4098ec8f5fdcccf007b9efbf93af09` (artikeltext). Dossieruppdateringen skapade därefter PR-head `7af1283e12294f7dfbad8fd4a922da974cec72f9`.
-- **Nytt Portugal-underlag:** Portugals ministerråd 26 november erkände landets EuroHPC-kandidatur som projekt av nationellt strategiskt intresse och angav att villkor ska säkras för elnätsanslutning upp till 260 MVA. Detta är nationell status och avsedd anslutningsram – inte bekräftad anbudsinlämning, EuroHPC-tilldelning eller driftsatt kapacitet. Primärkälla: https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-dia-26-de-novembro-de-2026
-- **Nytt Belgien-underlag:** Google bekräftade via Belga 28 november att byggrelaterad verksamhet i Aiseau-Presles stoppats enligt lokala myndigheters instruktioner och i väntan på nya besked. The Brussels Times återgav samtidigt bolagets invändning att arbetena var auktoriserade. Detta är bolagets partsposition, inte ett avgörande av tillståndstvisten. ANSA publicerade separat rapportering. Den rättsliga frågan, tillståndsakter och prövningen 7 januari 2027 är fortsatt öppna. Källor: https://www.telesambre.be/info/google-affirme-avoir-suspendu-le-chantier-de-son-data-center-aiseau-presles/84326 · https://www.brusselstimes.com/belgium/2427596/google-insists-belgian-data-centre-works-had-been-approved · https://videoembed.ansa.it/europa/notizie/rubriche/altrenews/2026/11/28/google-sospende-i-lavori-di-costruzione-di-un-suo-data-center-in-belgio_1b86a58d-3fb7-4963-87b1-e6c8e86dd71b
-- **EuroHPC direktkontrollerad 29 november:** status Open. Officiell sida uppdaterad 25 november: Lot 2 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1 4 februari 2027 kl. 17.00; frågor Lot 2 senast 9 december. Tidigare utkast och inlämnade anbud i systemet ska återskapas och lämnas via nya länkar. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
-- Artikelutkastet har 12 huvudavsnitt, ingress, slutsats, faktaruta, primärkällor, oberoende/kompletterande rapportering, bildförslag i dossier, faktakontroll och öppna frågor. Nya källposter i artikeln: 34–37. Dossierets evidensuppdatering är daterad 29 november.
-- **Versionsbeslut:** tidigare godkännanden av äldre commits gäller inte head `7af1283e12294f7dfbad8fd4a922da974cec72f9`. Ingen artikelbunden godkännandehandling finns för denna version. Inget får mergas, driftsättas eller publiceras.
+- **PR #71:** Open/Draft, 56 commits, 2 ändrade filer, aktuell head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf`. GitHub anger `mergeable=true`; detta är endast mergeability-metadata och inte redaktionellt godkännande. PR förblir Draft.
+- **Senaste artikeltextcommit:** `a09cf1c52e4098ec8f5fdcccf007b9efbf93af09`. Dossierets nya kontrollnotering 30 november skapade aktuell PR-head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf`. Artikeltexten hade redan rätt Lot 2-frist 30 december 2026 och Lot 1-frist 4 februari 2027.
+- **EuroHPC direktkontrollerad 30 november:** status Open. Uppdatering 25 november: Lot 2 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1 4 februari 2027 kl. 17.00; frågor om Lot 2 senast 9 december. Gamla utkast/inlämningar i tidigare system måste återskapas via nya länkar. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Portugal:** ministerrådsbeslut 26 november ger kandidaturen strategisk nationell status och anger förutsättningar för nätanslutning upp till 260 MVA. Inte faktisk anslutning, formell anbudsinlämning, EuroHPC-tilldelning eller drift.
+- **Belgien/Aiseau-Presles:** Google har uppgett att arbetena stoppats enligt myndigheternas instruktioner; bolaget hävdar samtidigt att arbetena var auktoriserade. Skriftlig stopporder, fullständiga tillståndsakter och rättsligt avgörande saknas i dossieret. Ingen skuld är fastställd.
+- **Artikelstatus:** komplett utkast med 12 huvudavsnitt, ingress, slutsats, faktaruta, källförteckning, bildförslag i dossier, faktakontroll och öppna frågor. Dossierets senaste kontroll är daterad 30 november. Ingen versionsbunden chefredaktörsgodkännandehandling finns för aktuell head.
 
 ### GitHub och PR-spärr
-- **PR #71:** Open/Draft, head `7af1283e12294f7dfbad8fd4a922da974cec72f9`, 55 commits, 2 filer, mergeable=false. PR-diskussionen innehåller historiska versionsnoteringar; ingen review submission eller inline review thread. Äldre kommentarsbaserat godkännande omfattar endast angiven äldre commit och kan inte överföras.
-- **PR #73:** Open/Draft, head `830caf76b82d541473c87c575cf589dccdf7fff4`, 71 commits, 3 filer, mergeable=true före denna masterplanuppdatering. Dokumentationsgrenen uppdateras med denna kontroll och ska förbli Draft.
-- **PR #69:** Open/Draft, researchpaket Skaga. **PR #38:** Open/Draft, Synkronicitetsprotokollet, parkerad. **PR #32:** Open/Draft, Storsjö kapell/Cladonia, sidospår. Ingen parallell huvudartikel startas.
-- Ingen PR ändrades till Ready for review. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering utfördes.
+- **PR #71:** Open/Draft, head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf`, 56 commits, 2 filer. Ingen artikelbunden godkännandehandling för denna version.
+- **PR #73:** Open/Draft; denna masterplan uppdateras i dokumentationsgrenen och ska fortsatt vara Draft.
+- **PR #69:** Open/Draft, Skaga researchpaket. **PR #38:** Open/Draft, Synkronicitetsprotokollet, fortsatt parkerad. **PR #32:** Open/Draft, Storsjö kapell/Cladonia, sidospår. Inga parallella huvudartiklar.
+- Ingen PR ändrades till Ready for review. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
 
-### Render – metadata kontrollerad 29 november
+### Render – metadata kontrollerad 30 november
 - Workspace My Workspace: `tea-dbjt81flk1mc73a82rg0`.
-- Statisk tjänst `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): ej suspenderad, auto-deploy från `main`; senaste deployment LIVE `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 00:24:32 UTC.
-- Backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): ej suspenderad, auto-deploy från `main`; senaste deployment LIVE `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, färdig 4 november 21:22:06 UTC.
-- Postgres `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`): metadata `available`, Free-plan, version 18, `ipAllowList=[]`; expiry 4 december 2026 21:18:55 UTC (23:18:55 Sofia). Ingen databasändring.
+- Statisk tjänst `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): ej suspenderad, auto-deploy från `main`. Senaste LIVE-deployment `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 00:24:32 UTC.
+- Backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): ej suspenderad, auto-deploy från `main`. Senaste LIVE-deployment `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, färdig 4 november 21:22:06 UTC.
+- Postgres `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`): metadata `available`, Free-plan, version 18, `ipAllowList=[]`; expiry 4 december 2026 21:18:55 UTC (23:18:55 Sofia). Ingen DB-ändring.
 
-### Publik route och blockerande steg – 29 november
-- Direkt curl mot `https://folktribunalen.onrender.com/`, `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur` och `https://folktribunalen-editorial.onrender.com/api/health` gav DNS-fel `Could not resolve host`, HTTP `000`. Ingen rubrik, ingress eller fulltext kunde hämtas. Detta är inte en LIVE-kontroll.
-- DB-åtkomst är fortfarande blockerad av tom IP-allowlist; Render MCP-läsförsöket `SELECT 1` har inte lyckats historiskt. Ingen ny anslutning gjordes i denna kontroll.
-- Publiceringsarkitekturen är fortsatt blockerad: statisk frontend läser arrayer i `src/app.js`; admin importerar inte PR-fulltext och binder inte publiceringsbeslutet till exakt GitHub-commit. Render deploymentstatus LIVE är inte bevis på fungerande route.
-- **Exakta återstående steg:** (1) få DNS/HTTP åtkomst till frontend och backend; (2) tillåt en betrodd lokal DB-klient eller använd lokal Render-anslutning; (3) testa admininloggning och import av exakt godkänd commit via den anslutna adminvägen; (4) efter separat versionsbundet godkännande, publicera via den vägen och kontrollera HTTP-status, rubrik, ingress och fulltext. Ingen alternativ statisk kodväg får användas.
+### Publik route och blockerande steg – 30 november
+- Container-curl mot startsidan, AI-artikelns route och backendens `/api/health` gav DNS-felet `Could not resolve host`, HTTP `000`. Webbläsaröppning gav URL-not-accessible. Ingen HTTP-status, rubrik, ingress eller fulltext kunde hämtas. Ingen LIVE-kontroll.
+- DB-anslutning via extern Render MCP är fortsatt inte möjlig med tom IP-allowlist. Ingen SELECT/skrivning genomfördes i denna kontroll.
+- Publiceringsarkitekturen är fortsatt blockerad: statisk frontend läser arrayer i `src/app.js`; admin importerar inte PR-fulltext och binder inte publiceringsbeslutet till exakt GitHub-commit.
+- **Återstående steg:** (1) återställ DNS/HTTP-åtkomst till frontend och backend; (2) möjliggör betrodd lokal DB-anslutning eller lokal Render-anslutning; (3) testa admininloggning och import av exakt godkänd commit genom ansluten adminväg; (4) invänta separat versionsbundet chefredaktörsgodkännande; (5) först därefter publicera via adminvägen och kontrollera HTTP-status, rubrik, ingress och fulltext. Ingen alternativ statisk kodväg.
 
 ### Huvudordning och övriga spår
-- Huvudspår 2 är fortsatt enda aktiva huvudartikel. Huvudspår 3, PR #38 Synkronicitetsprotokollet, förblir parkerad tills artikel 2 har godkänts, publicerats via fungerande adminväg och LIVE-kontrollerats.
-- Nio huvudspår behåller tidigare ordning. PR #77 Sofia, #83 strategiska råvaror, #82 Libanon, #78 ODJURET UR DJUPET, #76 Athos, #74 Frölunda, #81/#72 Cypern och #80 Varna/Svarta havet ligger som research/Draft-sidospår. PR #85 Skaga kronologi/dendrokronologi är research, inte artikelgodkännande.
-- Hormuz och andra nyhetsspår fortsätter som evidensnoteringar, inte parallella huvudartiklar.
+- Spår 2 är fortsatt enda aktiva huvudartikel. Spår 3, PR #38 Synkronicitetsprotokollet, förblir parkerat tills artikel 2 har godkänts, publicerats via ansluten adminväg och LIVE-kontrollerats.
+- Nio huvudspår behåller fastställd ordning. Sofia, strategiska råvaror, Libanon, ODJURET UR DJUPET, Athos, Frölunda, Cypern och Varna/Svarta havet ligger som sidospår/research-Drafts. Skaga och Cladonia förblir research/sidospår.
+- Hormuz och övriga nyhetsspår fortsätter som evidensnoteringar, inte parallella huvudartiklar.
 
 ### Återkommande hyllning
 Varje utgåva ska fortsatt ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-underlaget ska länka till https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Arkivbelagda uppgifter ska skiljas från hyllning och tolkning; inga citat utan originaltextkontroll.
 
-**Arbetsbeslut 29 november:** PR #71 förblir enda aktiva huvudartikel och Draft. PR #73 förblir dokumentations-Draft. PR #38 är fortsatt parkerad. Ingen merge, deploy, DB-ändring, frontendändring eller publicering har utförts. Ingen LIVE-kontroll är möjlig innan routeåtkomsten fungerar.
+**Arbetsbeslut 30 november:** PR #71 förblir enda aktiva huvudartikel och Draft. PR #73 förblir dokumentations-Draft. PR #38 är fortsatt parkerad. Ingen merge, deploy, DB-ändring, frontendändring eller publicering har utförts. Ingen LIVE-kontroll är möjlig innan routeåtkomsten fungerar.
 
 ---
 
