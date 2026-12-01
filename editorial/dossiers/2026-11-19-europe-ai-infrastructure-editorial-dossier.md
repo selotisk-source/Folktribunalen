@@ -705,7 +705,7 @@ Artikeltexten innehåller redan den korrigerade Lot 2-fristen 30 december 2026 o
 
 ### Versionsstatus och teknisk kontroll
 
-- Ny artikeltextcommit: `0006b15edf6378abd5d8cda65dc79bdf9098d9be`.
+- Senaste artikeltextcommit efter kompletterad källförteckning: `d59ee646f7113eb336231f3fc77ad14dd3c3729d`. Källposter 38–40 har lagts till för ANSA, Reuters och Regione Lombardia.
 - PR #71 ska fortsatt vara Open/Draft; den nya committen saknar separat versionsbundet chefredaktörsgodkännande.
 - Render-listning 1 december visar statisk tjänst och backend som aktiva, ej suspenderade och auto-deploy från `main`. Senaste statiska Live-deploy är fortsatt 16 november, commit `a43f1579058824a36ccad6245d4616551505431e`; senaste backend Live-deploy är fortsatt 4 november, commit `6a835783553565f239864a9da7160d9f79f692b2`.
 - Postgres `folktribunalen-db` är metadata-status `available`, men `ipAllowList=[]`; read-only `SELECT 1` nekades av Render eftersom den externa MCP-anslutningen inte kan nå databasen med tom allowlist. Databasens registrerade utgångstid är 4 december 2026 21:18:55 UTC.
