@@ -80,6 +80,6 @@ Arkivbelagda uppgifter, tolkning och hyllning hålls åtskilda. Inga citat tills
 
 ## Nästa rotation
 
-Nästa icke-Hormuz-spår: Varna/Svarta havet, PR #80, eftersom Storsjö nu avancerats och Frölunda/Cypern är de närmast föregående leveranserna. Återuppta den befintliga BETUL 8-/Odessos-/Karon Limen-källkedjan; gör inte en ny artikel om samma skepp utan ny händelse eller dokument. Därefter fortsätt Skaga eller Cypern efter jämförelse av senaste evidensnoter.
+Nästa icke-Hormuz-spår: Böckernas väg till Athos, PR #76 (senast uppdaterad 20 november), eftersom det är det minst nyligen avancerade av de pågående kultur-/regionala sidospåren efter jämförelse av PR #26/#76, Sofia #77 (21 nov), Varna #80 (24 nov), Skaga #85 (28 nov), Cypern #87 (29 nov) och Frölunda #74 (30 nov). Återuppta MOmA:s digitalisering av osmanska dokument, katalogstatus, HTR-metod och proveniensspåret. Ingen ny bokförflyttning eller svensk/bulgarisk koppling får påstås utan dokumenterad proveniens.
 
 Aktiv huvudartikel förblir PR #71. Ingen ändring av huvudartikelordningen.
