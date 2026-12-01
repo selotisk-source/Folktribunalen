@@ -51,7 +51,7 @@ Källor:
 - Finans/NVIDIA: PR #14/#23/#47; faktisk aktiepant är fortfarande obelagd.
 - Libanon: PR #82 och äldre delutkast.
 - Sofia, kyrkserien, ODJURET UR DJUPET, Athos/bokserien och Från skrift till storebror fortsätter enligt masterplanen.
-- Hormuz: endast supplemental bevakning; dagens prioritering styrdes inte av Hormuz-volym.
+- Hormuz: en separat supplementalnot har lagts till i PR #84 om ett amerikanskt påstående att en iransk obemannad ytfarkost förstördes 29 november innan minläggning. Källan är sekundärrapportering som tillskriver CENTCOM; originalkommuniké/video saknas i denna kontroll. Noten skiljer händelsen från UKMTO 220 och 222–223. Ingen huvudartikel eller portföljrotation ändras.
 
 ## PR- och driftsäkerhet
 
