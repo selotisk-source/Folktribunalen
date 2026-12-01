@@ -681,3 +681,35 @@ https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-
 Artikeltexten innehåller redan den korrigerade Lot 2-fristen 30 december 2026 och Lot 1-fristen 4 februari 2027. Denna kontroll bekräftar att uppgifterna fortfarande gäller 30 november; ingen ny artikeltextändring behövdes i EuroHPC-avsnittet. Dossieret har kompletterats med kontrolltid, primärkällans exakta uppdateringsnotis och källprecision.
 
 **Status:** PR #71 ska förbli Open/Draft. Den aktuella artikelversionen saknar separat versionsbundet chefredaktörsgodkännande. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
+
+
+## Kontrollnotering – 1 december 2026
+
+### Lombardiet: regionfullmäktige godkände skärpta datacenterregler 30 november
+
+**Primär/lagstiftningsstatus:** ANSA rapporterade 30 november att Lombardiets regionfullmäktige godkänt ändringar i regionens lagstiftning om datacenter som del av en bredare revisionslag. De rapporterade huvuddragen är minst 60 procent förnybar energi av nya datacenters årliga elbehov, modernare och mer vatteneffektiva kylsystem, nätanslutningar förenliga med befintlig eller redan auktoriserad infrastruktur samt höjda byggavgifter för jordbruksmark och skyddade områden. Bestämmelserna ska gälla ansökningar som lämnas in efter lagens ikraftträdande. Den slutliga antagna lagtexten och BURL-publiceringen har inte hämtats i denna kontroll; ange därför inte ett ikraftträdandedatum eller att reglerna redan tillämpas.
+
+- ANSA, 30 november 2026: https://www.ansa.it/amp/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+- Reuters, 30 november 2026: https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/
+- Regione Lombardia – översikt över gällande datacenterregelverk och tidigare L.R. 11/2026 samt genomförandebeslut: https://www.regione.lombardia.it/ambiente-e-territorio/autorizzazione-ambientali/autorizzazione-integrata-ambientale-aia/procedimento-unico-centri-dati
+
+**Siffror och attribution:** Reuters rapporterar över 60 ansökningar sedan juni med omkring 11 GW föreslagen kapacitet; 90 TWh årlig förbrukning är en uppskattad hypotetisk belastning om hela den föreslagna kapaciteten realiserades, inte faktisk efterfrågan. Reuters jämför med regionens nuvarande efterfrågan på omkring 65 TWh. Uppgifterna ska tillskrivas Reuters och inte presenteras som en oberoende myndighetsprognos.
+
+**Faktastatus:** Regionfullmäktiges godkännande och huvuddrag rapporterade av ANSA; Reuters ger kompletterande oberoende rapportering om ansökningsvolym, uppskattad elbelastning och lokal opposition. Rättslig ikraftträdandestatus är ännu öppen.
+
+### Redaktionell åtgärd
+
+- Artikelutkastet har fått ett nytt avsnitt efter Terna-pipelinen om Lombardiets regionala regeländring.
+- Avsnittet skiljer mellan beslut i regionfullmäktige, lagens framtida ikraftträdande och faktisk tillämpning på nya ansökningar.
+- Artikeltexten har inte ändrats i övriga avseenden.
+
+### Versionsstatus och teknisk kontroll
+
+- Ny artikeltextcommit: `0006b15edf6378abd5d8cda65dc79bdf9098d9be`.
+- PR #71 ska fortsatt vara Open/Draft; den nya committen saknar separat versionsbundet chefredaktörsgodkännande.
+- Render-listning 1 december visar statisk tjänst och backend som aktiva, ej suspenderade och auto-deploy från `main`. Senaste statiska Live-deploy är fortsatt 16 november, commit `a43f1579058824a36ccad6245d4616551505431e`; senaste backend Live-deploy är fortsatt 4 november, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Postgres `folktribunalen-db` är metadata-status `available`, men `ipAllowList=[]`; read-only `SELECT 1` nekades av Render eftersom den externa MCP-anslutningen inte kan nå databasen med tom allowlist. Databasens registrerade utgångstid är 4 december 2026 21:18:55 UTC.
+- Route-test 1 december mot startsida, artikelroute och backend `/api/health` gav DNS-felet `Could not resolve host`, HTTP 000. Ingen rubrik, ingress eller fulltext kunde hämtas.
+- Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering har utförts.
+
+**Status:** aktiv huvudartikel 2; komplett utkast i fortsatt research/faktakontroll. PR #38 förblir parkerad till dess att artikel 2 har separat versionsbundet godkännande, publicerats via ansluten adminväg och faktiskt kontrollerats LIVE.
