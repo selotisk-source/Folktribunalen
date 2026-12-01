@@ -770,3 +770,13 @@ Den avgörande frågan är inte bara hur mycket AI Europa kan bygga. Det är om 
 
 37. **ANSA – Google sospende i lavori di costruzione di un suo data center in Belgio**, 28 november 2026. Oberoende kompletterande rapportering om Googles stoppbesked och den oavgjorda tillståndstvisten:
     https://videoembed.ansa.it/europa/notizie/rubriche/altrenews/2026/11/28/google-sospende-i-lavori-di-costruzione-di-un-suo-data-center-in-belgio_1b86a58d-3fb7-4963-87b1-e6c8e86dd71b
+
+
+38. **ANSA – In Consiglio regionale ok a modifiche legge Lombardia sui data center**, 30 november 2026. Rapportering om regionfullmäktiges godkända ändringar: minst 60 procent förnybar energi för nya datacenters årliga elbehov, effektivare kylning, nätanslutningsvillkor och högre byggavgifter på jordbruksmark/skyddade områden. Slutlig lagtext och ikraftträdande kontrolleras separat:
+    https://www.ansa.it/amp/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+
+39. **Reuters – Italy's Lombardy tightens data-centre rules amid growing local opposition**, 30 november 2026. Oberoende rapportering om regeländringen, över 60 ansökningar och cirka 11 GW föreslagen kapacitet; 90 TWh är en hypotetisk uppskattning om hela den föreslagna pipelinen realiserades, inte faktisk efterfrågan:
+    https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/
+
+40. **Regione Lombardia – Procedimento Unico Centri Dati**, myndighetens översikt över L.R. 11/2026 och tidigare genomförandebeslut. Används som rättslig bakgrund; sidan visar inte i sig den slutliga texten eller ikraftträdandet för ändringen som regionfullmäktige godkände 30 november:
+    https://www.regione.lombardia.it/ambiente-e-territorio/autorizzazione-ambientali/autorizzazione-integrata-ambientale-aia/procedimento-unico-centri-dati
