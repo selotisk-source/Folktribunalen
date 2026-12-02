@@ -1,34 +1,13 @@
-## Senaste arbetskontroll – 1 december 2026, 03:07 EET
+## Senaste arbetskontroll – 2 december 2026, 03:09 EET
 
 ### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
-- **PR #71:** Open/Draft, 56 commits före dagens tillägg; GitHub vid kontroll 1 december rapporterade head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf` innan dagens artikelcommit. Efter artikeltext- och källförteckningsändringen är senaste artikeltextcommit `d59ee646f7113eb336231f3fc77ad14dd3c3729d`; dossieret har uppdaterats därefter. PR ska förbli Draft.
-- **Nytt evidenstillägg 1 december:** Lombardiets regionfullmäktige godkände 30 november skärpta datacenterregler. ANSA rapporterar minst 60 procent förnybar energi för nya datacenters årliga behov, vatteneffektivare kylning, anslutning anpassad till tillgänglig/auktoriserad infrastruktur och högre byggavgifter på jordbruksmark/skyddade områden. Reuters rapporterar över 60 ansökningar med cirka 11 GW föreslagen kapacitet; 90 TWh är en hypotetisk uppskattning om hela pipelinen realiserades. Ikraftträdande och slutlig lagtext/BURL-publicering är inte kontrollerade. Källor: https://www.ansa.it/amp/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html · https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/ · https://www.regione.lombardia.it/ambiente-e-territorio/autorizzazione-ambientali/autorizzazione-integrata-ambientale-aia/procedimento-unico-centri-dati
-- **EuroHPC:** officiell upphandlingssida kontrollerad i senaste researchrundan: Open; Lot 2 30 december 2026 kl. 17.00, Lot 1 4 februari 2027 kl. 17.00; frågor Lot 2 senast 9 december. Gamla utkast/inlämningar måste återskapas via nya länkar. https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
-- **Portugal:** ministerrådsbeslut 26 november ger kandidaturen strategisk nationell status och anger förutsättningar för nätanslutning upp till 260 MVA; inte faktisk anslutning, anbudsinlämning, tilldelning eller drift.
-- **Belgien/Aiseau-Presles:** stopporder 26 november rapporterad av Belga/Guardian; Google uppgav 28 november att arbetet stoppats enligt myndigheternas instruktioner men hävdade att arbetena var auktoriserade. Rättslig prövning återstår; ingen skuld fastställd.
-- **Artikelstatus:** komplett utkast med ingress, tolv huvudavsnitt, slutsats, faktaruta, källförteckning, bildförslag i dossier, faktakontroll och öppna frågor. Nya Lombardietavsnittet är inlagt; juridiskt ikraftträdande återstår att kontrollera.
-
-### GitHub och PR-spärr
-- **PR #71:** Open/Draft. Ingen review submission eller inline review thread registrerad vid kontrollen. Den nya artikelversionen saknar separat versionsbundet chefredaktörsgodkännande.
-- **PR #73:** Open/Draft; denna masterplan uppdateras endast i dokumentationsgrenen och ska fortsatt vara Draft.
-- **Övriga spår:** PR #69 Skaga, #38 Synkronicitetsprotokollet, #32 Cladonia och övriga portfölj-PR:er förblir Draft/sidospår enligt respektive status. PR #38 är fortsatt parkerad; ingen parallell huvudartikel.
-- Ingen PR ändrad till Ready for review. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
-
-### Render – direkt metadata- och deploykontroll 1 december
-- **Statisk tjänst** `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): `not_suspended`, auto-deploy från `main`; senaste listade Live-deploy `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 2026 00:24:32 UTC. Deployhistoriken innehöll även föregående AI-lead-deploy från 16 november som senare deaktiverades när Meta/Ofcom-deployen blev Live.
-- **Redaktionell backend** `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): `not_suspended`, auto-deploy från `main`; senaste listade Live-deploy `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, färdig 4 november 2026 21:22:06 UTC.
-- **Postgres** `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`): metadata `available`, Free, `ipAllowList=[]`, utgång 4 december 2026 21:18:55 UTC. Read-only `SELECT 1` nekades av Render: tom IP-allowlist blockerar den hostade MCP-anslutningen. Ingen DB-write.
-- **Publik route-test 1 december:** curl mot `https://folktribunalen.onrender.com/`, artikelroute `/#/artikel/europas-ai-infrastruktur` och `https://folktribunalen-editorial.onrender.com/api/health` gav `Could not resolve host`, HTTP 000. Ingen HTTP-status, rubrik, ingress eller fulltext kunde kontrolleras. Detta är inte LIVE-verifiering.
-- **Arkitekturspärr:** tidigare kodinspektion visar att publika frontendens artikeldata är statiska arrayer i `src/app.js`; adminflödet importerar inte PR-fulltext och binder inte publiceringsbeslut till exakt godkänd commit. Ingen alternativ publiceringsväg får användas.
-
-### Återkommande hyllningar
-Varje utgåva ska ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levskis arkivbelagda dokumentation ska hämtas från National Museum Vasil Levski och Bulgariens nationalbibliotek; hyllning/tolkning hålls åtskild från arkivfakta. Inga citat tillskrivs utan kontroll mot originaltext. Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ · https://www.nationallibrary.bg/levski/.
-
-### Nästa arbetssteg
-1. Fortsätt primärkällekontroll av Lombardiets slutliga lagtext och BURL-publicering samt eventuella nya EuroHPC-/projektbesked.
-2. Håll PR #71 Draft tills separat chefredaktörsgodkännande av exakt aktuell commit.
-3. Publicera endast via ansluten adminväg efter sådant godkännande; före det ingen merge, deploy, DB- eller frontendändring.
-4. Efter godkänd publicering: kontrollera HTTP-status, korrekt rubrik, ingress och fulltext på faktisk publik route. Först därefter öppnas huvudspår 3.
+- PR #71 är Open/Draft. Vid kontroll före dagens ändring: head d4dc58abe332c25c7f5435ee5dc09940ab6f5886, 60 commits, två ändrade filer. Artikeltexten har därefter ändrats för att precisera skillnaden mellan ANSA:s och Reuters beskrivningar av Lombardiets 60-procentskrav; kontrollera ny head efter commit. Inget separat versionsbundet chefredaktörsgodkännande finns för den aktuella revisionen.
+- Lombardiet: ANSA beskriver minst 60 procent av nya datacenters årliga elbehov från förnybara källor; Reuters beskriver upp till 60 procent av elen som inte produceras på plats via avtal om förnybar el. Slutlig lagtext/BURL-publicering saknas; artikeltexten återger nu båda beskrivningarna och markerar skillnaden. Inget ikraftträdandedatum anges.
+- EuroHPC: Agence Europe 27 november bekräftar Lot 2 30 december 2026 och Lot 1 4 februari 2027. Officiell upphandlingssida styrande. Ingen tilldelning har identifierats.
+- Publik route: dokumenterad kontroll 1 december ca 08:15 EET: startsida 200; AI-artikelroute 200 men Meta/Ofcom-rubrik och underrubrik med AI-ingress/brödtext; backend /api/health 503. Ny curl-kontroll 2 december gav DNS-upplösningsfel (exit 6) för alla tre URL:er. Ingen LIVE-verifiering.
+- Render: listning 2 december visar statisk webbplats och backend aktiva/ej suspenderade, auto-deploy från main. Backend IP-allowlist 0.0.0.0/0; Postgres available men ipAllowList=[] och utgång 4 december 2026 21:18:55 UTC.
+- PR-spärr: PR #71 och #73 ska förbli Open/Draft. Inget versionsbundet godkännande av dagens revision. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
+- Nästa steg: hämta slutlig Lombardiet-lagtext/BURL, kontrollera ny PR-head och fortsätt projektens primärkälle- och faktakontroll. Publicering först efter separat godkännande av exakt aktuell commit och via ansluten adminväg; därefter HTTP-status, korrekt rubrik, ingress och fulltext. PR #38 förblir parkerad.
 
 ## Aktiva huvudspår
 
