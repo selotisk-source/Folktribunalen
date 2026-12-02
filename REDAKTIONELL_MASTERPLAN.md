@@ -934,3 +934,29 @@ Varje utgåva ska fortsatt omfatta Johannes Gutenberg, Carl von Linné, Voltaire
 
 ### Återkommande hyllning
 Behåll Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-texten ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek; inga citat tillskrivs utan kontroll mot originalhandling.
+
+
+## Nyhetsuppdatering – 2 december 2026, 08:22 EET
+
+### Hormuz – ny partsuppgift och marknadsreaktion
+- Reuters 2 december rapporterar att Irans revolutionsgard säger att tre tankfartyg träffats av minor när de försökte lämna sundet via en rutt som Teheran betraktar som otillåten. Fartygen är inte identifierade i uppgiften. Klassificera detta som **iransk partsuppgift**, inte oberoende bekräftat antal träffade fartyg.
+- Reuters samma dag rapporterar Brent 95,08 USD/fat och WTI 86,74 USD/fat vid publicering, efter mer än 4 USD/fat uppgång föregående session. Reuters citerar analytiker som beskriver rörelsen som huvudsakligen geopolitisk riskpremie; det är analytikertolkning, inte fastställd kausal uppdelning.
+- En kommersiell tracker anger tre transiter den 29 november med IMF PortWatch som underlag. Använd inte tracker-sammanfattningen som ersättning för IMF:s originaldata; hämta och tidsstämpla originalserien innan kvantitativa slutsatser.
+- Källor: Reuters 2 december (https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-of-hormuz-2026-12-01/ ; https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-of-hormuz-2026-12-02/). Status: uppföljningsnot krävs; incidenterna får inte slås ihop utan fartygsidentiteter och tidslinje.
+
+### Palantir – Q3 2026
+- Reuters 2 november: Q3-intäkter 2,31 miljarder USD, cirka 96 procent högre år över år; US commercial 984 miljoner USD och US government 953 miljoner USD. Bolagets Q4-prognos var 2,649–2,653 miljarder USD; helårsprognos 8,530–8,534 miljarder USD.
+- Reuters noterar att US commercial contract value-tillväxten saktade till 11 procent år över år från över 153 procent föregående kvartal. Redovisa intäkter, kontraktsvärde och prognos som olika mått.
+- Källa: Reuters 2 november 2026, https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/. Nästa kontroll: jämför mot Palantirs 10-Q/earnings release och SEC-inlämning; Reuters-sammanfattningen är inte primärkälla.
+
+### AI-infrastruktur – möjlig OpenAI/SB Energy-affär
+- Reuters 2 december återger The Information om samtal om cirka 300 MW specialdesignade OpenAI Jalapeño-chip i ett datacenter som OpenAI skulle hyra av SoftBank-stödda SB Energy. Uppgiften är rapporterad som pågående diskussion, inte slutfört avtal. Håll den utanför fastslagna kapacitets- och investeringssummor tills parterna eller avtalshandlingar bekräftar.
+- Källa: Reuters 2 december 2026, https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/.
+
+### Gripen över Polen
+- Försvarsmakten 20 november bekräftar att svenska JAS 39 Gripen deltog under natten i luftförsvarsinsats över Polen efter upptäckt av oidentifierade objekt; svenska piloter följde flera mål. Polska F-16, nederländskt lufttankningsflyg och stridsledningsflyg deltog också. Flera kränkningar misstänktes, men myndighetens formulering fastställer inte identiteten på samtliga objekt.
+- Primärkälla: https://www.forsvarsmakten.se/aktuellt/nyheter/jas-gripen-i-luftforsvarsinsats-over-polen/ (20 november 2026).
+- Regeringsbeslutet 6 oktober om svenskt luftförsvarsbidrag från december är en separat rotations-/mandatuppgift och får inte blandas ihop med den specifika insatsen 20 november: https://government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/.
+
+### Redaktionell avgränsning
+Nyhetsuppgifterna ovan är daterade till 2 december och är evidensnoter, inte nya huvudartiklar. De ändrar inte huvudartikelordningen. Alla artikel-PR fortsätter i Draft tills chefredaktörens separata godkännande av exakt aktuell commit.
