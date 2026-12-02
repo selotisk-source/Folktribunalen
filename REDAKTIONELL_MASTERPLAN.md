@@ -1,12 +1,12 @@
 ## Senaste arbetskontroll – 2 december 2026, 03:09 EET
 
 ### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
-- PR #71 är Open/Draft. Vid kontroll före dagens ändring: head d4dc58abe332c25c7f5435ee5dc09940ab6f5886, 60 commits, två ändrade filer. Artikeltexten har därefter ändrats för att precisera skillnaden mellan ANSA:s och Reuters beskrivningar av Lombardiets 60-procentskrav; kontrollera ny head efter commit. Inget separat versionsbundet chefredaktörsgodkännande finns för den aktuella revisionen.
+- PR #71 är Open/Draft. Efter dagens ändringar: PR-head 39e1ff56d9342651e934b8efff57e639b674a0dd, 62 commits, två ändrade filer. Artikeltextcommit 027ce7309b312f737232bf0012ba3cfae77add42; dossieret har separat uppdaterats i samma Draft-gren. Inget separat versionsbundet chefredaktörsgodkännande finns för den aktuella revisionen.
 - Lombardiet: ANSA beskriver minst 60 procent av nya datacenters årliga elbehov från förnybara källor; Reuters beskriver upp till 60 procent av elen som inte produceras på plats via avtal om förnybar el. Slutlig lagtext/BURL-publicering saknas; artikeltexten återger nu båda beskrivningarna och markerar skillnaden. Inget ikraftträdandedatum anges.
 - EuroHPC: Agence Europe 27 november bekräftar Lot 2 30 december 2026 och Lot 1 4 februari 2027. Officiell upphandlingssida styrande. Ingen tilldelning har identifierats.
 - Publik route: dokumenterad kontroll 1 december ca 08:15 EET: startsida 200; AI-artikelroute 200 men Meta/Ofcom-rubrik och underrubrik med AI-ingress/brödtext; backend /api/health 503. Ny curl-kontroll 2 december gav DNS-upplösningsfel (exit 6) för alla tre URL:er. Ingen LIVE-verifiering.
 - Render: listning 2 december visar statisk webbplats och backend aktiva/ej suspenderade, auto-deploy från main. Backend IP-allowlist 0.0.0.0/0; Postgres available men ipAllowList=[] och utgång 4 december 2026 21:18:55 UTC.
-- PR-spärr: PR #71 och #73 ska förbli Open/Draft. Inget versionsbundet godkännande av dagens revision. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
+- PR-spärr: PR #71 (head 39e1ff56d9342651e934b8efff57e639b674a0dd) och #73 ska förbli Open/Draft. Inget versionsbundet godkännande av dagens revision. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
 - Nästa steg: hämta slutlig Lombardiet-lagtext/BURL, kontrollera ny PR-head och fortsätt projektens primärkälle- och faktakontroll. Publicering först efter separat godkännande av exakt aktuell commit och via ansluten adminväg; därefter HTTP-status, korrekt rubrik, ingress och fulltext. PR #38 förblir parkerad.
 
 ## Aktiva huvudspår
