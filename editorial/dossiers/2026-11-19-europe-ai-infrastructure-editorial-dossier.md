@@ -713,3 +713,34 @@ Artikeltexten innehåller redan den korrigerade Lot 2-fristen 30 december 2026 o
 - Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering har utförts.
 
 **Status:** aktiv huvudartikel 2; komplett utkast i fortsatt research/faktakontroll. PR #38 förblir parkerad till dess att artikel 2 har separat versionsbundet godkännande, publicerats via ansluten adminväg och faktiskt kontrollerats LIVE.
+
+
+## Kontrollnotering – 2 december 2026
+
+### Lombardiet: skillnad i rapporteringen om 60-procentskravet
+
+Ny jämförelse av rapporterna från 30 november visar att formuleringarna inte är identiska:
+
+- ANSA beskriver regeln som minst 60 procent av nya datacenters årliga elbehov från förnybara källor: https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+- Reuters beskriver kravet som upp till 60 procent av elen som inte produceras på plats genom avtal om förnybar el: https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/
+- Regione Lombardia:s officiella översikt, senast uppdaterad 24 november, beskriver det befintliga regelverket L.R. 11/2026 och dess genomförandebeslut men innehåller inte slutlig text till ändringen godkänd 30 november: https://www.regione.lombardia.it/ambiente-e-territorio/autorizzazione-ambientali/autorizzazione-integrata-ambientale-aia/procedimento-unico-centri-dati
+
+Redaktionell rättelse: artikelns formulering har ändrats så att båda beskrivningarna återges och skillnaden i beräkningsbas uttryckligen markeras. Inget exakt ikraftträdandedatum anges. Kvarstående primärkällegap: antagen lagtext, promulgation och publicering i BURL.
+
+### EuroHPC – kontroll 2 december
+
+Agence Europe rapporterade 27 november att EuroHPC flyttat Lot 2:s tidsfrist till 30 december 2026; Lot 1 ligger kvar på 4 februari 2027. Rapporten skiljer Lot 2:s nya förlängning från Lot 1:s tidigare budgetrelaterade förlängning. Den officiella upphandlingssidan är fortsatt styrande för deadlines och status: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+### Publik route och backend – ny kontroll 2 december
+
+- Direkt curl -L -D - mot startsidan, AI-artikelns hash-route och backendens /api/health misslyckades samtliga med DNS-fel Could not resolve host; curl exit code 6. Ingen HTTP-status kunde erhållas i denna körning.
+- Detta ska läsas tillsammans med den faktiska kontroll som dokumenterats 1 december ca 08:15 EET: startsida HTTP 200; AI-artikelroute HTTP 200 men fel Meta/Ofcom-rubrik/underrubrik med AI-infrastruktur-ingress/brödtext; backend /api/health HTTP 503. Det är inte en godkänd LIVE-publicering.
+- Render-listningen 2 december visar statisk webbplats och backend som aktiva, ej suspenderade, auto-deploy från main. Backendens tjänstekonfiguration visar IP-allowlist 0.0.0.0/0; databasens allowlist är däremot tom.
+- Postgres är metadata-status available, men ipAllowList=[]; registrerat utgångsdatum 4 december 2026 21:18:55 UTC. Ingen DB-fråga eller skrivning utfördes.
+
+### Versions- och PR-status
+
+- PR #71 är Open/Draft, head enligt GitHub före dagens artikeländring d4dc58abe332c25c7f5435ee5dc09940ab6f5886, 60 commits, två ändrade filer. Dagens artikeländring skapar en ny commit; head måste kontrolleras igen.
+- PR #73 är Open/Draft. Masterplanens dokumentationsgren uppdateras separat; ingen merge till main.
+- Inga review submissions eller inline review threads har registrerats i den aktuella PR-metadatahämtningen.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
