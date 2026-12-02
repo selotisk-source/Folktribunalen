@@ -887,3 +887,50 @@ Varje utgåva ska fortsatt omfatta Johannes Gutenberg, Carl von Linné, Voltaire
 2. Invänta separat godkännande av PR #71:s aktuella head.
 3. Efter godkännande: publicera enbart den godkända versionen via redaktionens adminväg och kontrollera faktisk HTTP-status, rubrik, ingress och fulltext.
 4. Först därefter aktiveras PR #38 som nästa huvudartikel.
+
+
+## Senaste arbetskontroll – 2 december 2026, 08:22 EET
+
+### Versions- och publiceringskontroll
+- PR #71 är Open/Draft, head `39e1ff56d9342651e934b8efff57e639b674a0dd`, 62 commits och två ändrade filer enligt PR-metadata. Artikeltextcommit enligt PR-beskrivningen: `027ce7309b312f737232bf0012ba3cfae77add42`. Den aktuella revisionen saknar separat chefredaktörsgodkännande. Äldre godkännande av `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` gäller inte senare ändringar.
+- PR #73 är Open/Draft, head `256fc1ba0f6ec59fb4ac036624bc18fa85c8facc`. Denna uppdatering är fortsatt dokumentation i Draft.
+- PR #85, #87, #84, #78, #77, #83, #82, #61 och #38 kontrollerades: samtliga Open/Draft. PR #38 Synkronicitetsprotokollet är fortsatt parkerad.
+- Ingen merge, cherry-pick till main, deploy, databasändring, frontendändring eller LIVE-publicering utfördes.
+
+### Publik och teknisk status
+- Senaste dokumenterade faktiska HTTP-kontroll: 1 december ca 08:15 EET — startsida HTTP 200; AI-artikelroute HTTP 200 men Meta/Ofcom-rubrik/underrubrik kopplad till AI-infrastruktur-ingress/brödtext; backend `/api/health` HTTP 503.
+- Curl-kontroll 2 december gav DNS-upplösningsfel (exit 6) för startsida, AI-route och backend. Ingen ny HTTP-status kunde fastställas.
+- Render-listning 2 december: statisk webbplats och backend aktiva/ej suspenderade, auto-deploy från main. Backend IP-allowlist `0.0.0.0/0`. Postgres anges som available men dess egen `ipAllowList=[]`; utgång 4 december 2026 kl. 21:18:55 UTC (23:18:55 Sofia-tid).
+- Frontendens artikeldata ligger i statiska arrayer i `src/app.js`; admin importerar inte PR-fulltext och binder inte publicering till godkänd commit. Databas- och adminvägen är därför inte en fungerande publiceringskedja.
+- Nästa tekniska arbete: fastställ DNS/HTTP igen, återställ backendens health, hantera Postgres-allowlist/utgång och bygg/verifiera en adminimport som bevarar exakt godkänd commit. Inga ändringar görs före versionsbundet godkännande där sådant krävs.
+
+### Aktiv huvudartikel – spår 2
+**Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?**
+- Komplett artikel med ingress, tolv huvudavsnitt, slutsats, faktaruta och källförteckning; dossier med bildförslag, faktakontroll, öppna frågor och route-evidens.
+- Lombardiet: artikeltexten skiljer ANSA:s beskrivning (minst 60 procent av årligt elbehov från förnybara källor) från Reuters formulering (upp till 60 procent av el som inte produceras på plats via avtal om förnybar el). Slutlig lagtext/BURL-publicering och ikraftträdandedag saknas; formuleringarna får inte slås ihop.
+- EuroHPC: Lot 2 sista anbudsdag 30 december 2026 kl. 17.00; Lot 1 4 februari 2027 kl. 17.00. Lot 2-förlängningen har oberoende rapportering från Agence Europe 27 november. Ingen tilldelning har identifierats.
+- Nästa steg: kontrollera slutlig Lombardiet-lagtext/BURL och gör en sista artikel-/dossierjämförelse. Lägg aktuell commit i chefredaktörens godkännandekö utan att ändra Draft-status.
+- PR #38 förblir parkerad tills PR #71 fått separat godkännande av exakt aktuell commit, gått via ansluten adminväg och kontrollerats LIVE med korrekt rubrik, ingress och fulltext.
+
+### Huvudspår och sidoprojekt – statuskontroll 2 december
+- **1 Palantir/offentlig makt:** huvudartikel NHS LIVE enligt tidigare kontrollerad route; Polen-avtalet 27 november är kompletterande research. Skillnaden mellan 25 novembers uppgift om att bindande avtal saknades och 27 novembers besked om avtal med Palantir Technologies Poland ska redovisas med datum, juridisk part och dokumenttyp.
+- **2 Europas AI-infrastruktur:** aktiv huvudartikel, PR #71 Open/Draft.
+- **3 Synkronicitetsprotokollet:** PR #38 Open/Draft, parkerad; utkastet skiljer upplevelse av meningsfulla sammanträffanden, algoritmisk serendipitet och obelagd acausalitet.
+- **4 Sofia – staden under staden:** PR #77 Open/Draft; nio evidensnoter, komplett huvudartikel återstår.
+- **5 Strategiska råvaror:** PR #83 Open/Draft som daterad evidensnot till befintligt tungstenutkast; skilj tungstenprojektet från separat, icke-bindande SuperCritical-term sheet. Huvudartikel återstår.
+- **6 NVIDIA och aktiepant:** PR #14, #23 och #47 enligt tidigare portfölj; dokumenterad kedja för faktisk pantsättning av NVIDIA-aktier saknas. Skilj aktiepant från GPU-/serverfinansiering.
+- **7 Libanon:** PR #82 Open/Draft om UNIFIL:s överlämning och mandat; huvudartikeln om Geagea, Gemayel-familjen, Syrien och kyrkan återstår.
+- **8 Kyrkorna som överlevde imperierna:** ingen komplett huvudartikel; Wiesbaden, Warszawa och Prag kräver separata byggnads- och församlingskällor. Sofia/Varna är möjliga fortsättningar.
+- **9 Fennoskandien:** PR #61 Open/Draft om SOU 2026:58/markrätt är ett separat granskningsutkast; bred huvudartikel om urberg, skog och häst återstår.
+- **ODJURET UR DJUPET:** PR #78 Open/Draft. Symbolisk parallell mellan Uppenbarelsebokens odjur och Storsjöodjuret; ingen historisk påverkan får påstås utan belägg.
+- **Cladonia/Storsjö kapell i Härjedalen:** PR #4 och #32, research/Draft. Fastighetsgränser, lagfart, fornlämningar och lokala rättigheter behöver primärkontroll. Håll åtskilt från Storsjön vid Östersund/Frösön.
+- **Skaga kapell:** PR #85 Open/Draft, kronologi/dendrokronologi. Åttadelad serie kvarstår; sägner skiljs från dokumenterad byggnadshistoria.
+- **Böckernas väg till Athos:** PR #26 och #76, Draft/research; fullständig sammanhållen artikel återstår.
+- **Från skrift till storebror:** PR #21, #41, #45 och #54, delutkast; sammanhållen huvudtext återstår.
+- **Hormuz:** PR #84 Open/Draft; JMIC/UKMTO/IMO-händelser hålls åtskilda från obekräftade partsuppgifter.
+- **Cypern/Larnaca:** PR #87 Open/Draft, separat arkeologisk evidensnot; inte aktiv huvudartikel.
+- **Frölunda:** PR #74 enligt tidigare logg; ortnamnsbelägg och Västra/Östra Frölunda hålls åtskilda.
+- **Varna/Svarta havet:** PR #80 enligt tidigare logg; separat regionalt spår.
+
+### Återkommande hyllning
+Behåll Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-texten ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek; inga citat tillskrivs utan kontroll mot originalhandling.
