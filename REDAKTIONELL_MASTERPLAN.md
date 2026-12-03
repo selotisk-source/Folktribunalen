@@ -1,3 +1,23 @@
+## Senaste arbetskontroll – 3 december 2026, 02:24 EET
+
+### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
+- PR #71 är fortsatt Open/Draft, 64 commits, två ändrade filer. Aktuell head efter dagens artikeltext- och dossieruppdateringar: 0faab0abbe8d3ea4b6d57b0a340e9d65e64b5db0. GitHub rapporterar mergeable=false. Ingen merge har utförts.
+- Dagens artikeländring är endast en dateringsuppdatering av EuroHPC-kontrollen: texten anger nu direktkontroll 3 december i stället för 27 november; källpost 45 anger samma kontrolldatum. Deadlineuppgifterna var redan korrekta och bekräftas fortfarande av EuroHPC:s officiella sida: Lot 2 30 december 2026 kl. 17.00, Lot 1 4 februari 2027 kl. 17.00, frågor om Lot 2 senast 9 december. Gamla utkast/inlämningar i tidigare eSubmission måste återskapas via nya länkar.
+- Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en . Oberoende bekräftelse: Agence Europe 27 november 2026, https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december .
+- Lombardiet: regionfullmäktige godkände ändringar 30 november. ANSA och Reuters beskriver 60-procentskravet med olika beräkningsbas. Slutlig lagtext och BURL-publicering har inte hämtats; rättslig ikraftträdandestatus förblir öppen. Ingen dag för ikraftträdande anges.
+- PR #71:s dossier har fått en ny kontrollnotering daterad 3 december med EuroHPC, Lombardiet, Render, databas, route och versionsbundet godkännande.
+- Endast tidigare commit d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a har dokumenterat versionsbundet chefredaktörsgodkännande. Aktuell head omfattas inte. PR #71 ska förbli Draft.
+- Route-test 3 december: curl mot startsida, AI-artikelns hash-route och backend /api/health gav alla DNS-fel “Could not resolve host”, exit code 6. Webbläsaröppning av startsida och health-endpoint gav URL-not-accessible. Ingen aktuell HTTP-status eller sidtext erhölls. Senaste tidigare faktiska HTTP-resultat i dossieret är 1 december: startsida 200; AI-route 200 med fel Meta/Ofcom-rubrik och underrubrik över AI-ingress/brödtext; backend health 503.
+- Render listning 3 december: statisk tjänst och backend aktiva/ej suspenderade, båda auto-deploy från main. Senaste statiska Live-deploy dep-dbt4qddg1s2s738p7bmg, commit a43f1579058824a36ccad6245d4616551505431e, 16 november 00:24:32 UTC. Senaste backend Live-deploy dep-dblq3nafngtc73c0l87g, commit 6a835783553565f239864a9da7160d9f79f692b2, 4 november 21:22:06 UTC.
+- Postgres folktribunalen-db: metadata status available, men ipAllowList=[]; utgång 4 december 2026 21:18:55 UTC. Read-only SELECT 1 nekades med explicit fel om tom allowlist och hosted Render MCP. Ingen DB-ändring gjordes.
+- Publiceringsarkitekturen är fortsatt blockerad: frontend läser statiska arrayer i src/app.js, inte artikeltext från databasen; admin importerar inte PR-fulltext och binder inte publiceringsbeslut till exakt godkänd commit.
+- PR #73 är Open/Draft; aktuell head före denna uppdatering var 45488702f49bdec50fc676317e4cb78654e37260. Denna masterplanändring görs på befintlig Draft-gren och inte på main.
+
+### Publiceringsspärr
+Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts. PR #38 Synkronicitetsprotokollet förblir parkerad. Nästa huvudartikel får inte starta förrän artikel 2 har separat godkännande av exakt aktuell commit, publicerats via ansluten adminväg och kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+---
+
 ## Senaste arbetskontroll – 2 december 2026, 03:09 EET
 
 ### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
