@@ -2,7 +2,7 @@
 
 ### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
 
-- **PR #71:** Open/Draft, 66 commits, två ändrade filer. Aktuell head efter dagens artikel- och dossieruppdatering: `e08fd4dca2e1874b27eac20450554d3a9c82d02c`. GitHub anger `mergeable=false`; PR:n är fortsatt Draft och har inte mergats.
+- **PR #71:** Open/Draft, 66 commits, två ändrade filer. Aktuell head efter dagens artikel- och dossieruppdatering: `e08fd4dca2e1874b27eac20450554d3a9c82d02c`. GitHub anger `mergeable=true` efter den senaste hämtningen; PR:n är fortsatt Draft och har inte mergats.
 - **Artikeltextcommit:** `bdd6453514d0fdb2fb263493b851a3e74b0565d6`. Den nya ändringen kompletterar Lombardietavsnittet med den officiella II Commission-redogörelsen för PDL 219 och skiljer den från ANSA/Reuters sammanfattningar efter fullmäktigeomröstningen 30 november.
 - **Dossiercommit:** `e08fd4dca2e1874b27eac20450554d3a9c82d02c`. Dossieret dokumenterar den nya primärkällan, rättsliga skillnaden, Render-/databasstatus och route-test.
 - **Versionsbundet godkännande:** Endast den äldre committen `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat separat chefredaktörsgodkännande. Varken den tidigare 3-decemberversionen eller den nya committen omfattas. PR #71 ska förbli Draft.
