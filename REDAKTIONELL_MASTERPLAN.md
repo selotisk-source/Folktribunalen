@@ -14,7 +14,7 @@
 - **Publik route:** Curl-test 3 december ca 03:06 EET mot startsida, AI-artikelns hash-route och backend `/api/health` gav DNS-fel `Could not resolve host`, exit code 6 för samtliga. Webbläsaröppningarna av samma tre URL:er var otillgängliga. Ingen aktuell HTTP-status eller sidtext erhölls. Senaste tidigare faktiska HTTP-resultat i dossieret är 1 december: startsida HTTP 200; AI-route HTTP 200 men Meta/Ofcom-rubrik och underrubrik över AI-infrastruktur-ingress/brödtext; backend health HTTP 503. Det är inte en godkänd LIVE-kontroll.
 - **Publiceringsarkitektur:** Frontendens artikeldata ligger i statiska arrayer i `src/app.js`; admin kan inte importera PR-fulltext och binda publiceringsbeslutet till exakt godkänd commit. Databasvägen är blockerad av tom IP-allowlist. Ingen alternativ publiceringsväg ska användas.
 - **Review-kontroll:** PR #71:s GitHub review-submission-lista är tom och inline review threads-listan är tom. PR #71 är Draft; ingen återställning behövdes.
-- **PR #73:** Open/Draft, före denna uppdatering head `cc7e252bef823a7e54ae2ea14b09bcf19e89ad88`. Denna masterplanändring görs på samma Draft-gren, inte på `main`.
+- **PR #73:** Open/Draft på den befintliga dokumentationsgrenen. Aktuell head och mergeability redovisas i PR-metadata; masterplanens statusnotering ska inte användas som ersättning för en ny PR-kontroll.
 
 ### Återkommande hyllning – faktisk frontendavvikelse
 
