@@ -786,3 +786,42 @@ Den 30 november godkände regionfullmäktige ändringar av datacenterreglerna. A
 - Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
 
 **Status:** PR #71 fortsatt aktiv huvudartikel, komplett utkast i faktakontroll/godkännandeförberedelse. PR #38 förblir parkerad tills aktuell artikelversion har separat godkännande, gått via ansluten adminväg och faktiskt kontrollerats LIVE med rätt rubrik, ingress och fulltext.
+
+
+## Kontrollnotering – 3 december 2026, 03:06 EET
+
+### Lombardiet – ny primärkälla och materiell skillnad i energikravet
+
+En ny sökning identifierade den officiella redogörelsen från **Consiglio regionale della Lombardia, II Commissione**, för PDL 219 (“Seconda legge di revisione normativa ordinamentale 2026”). Dokumentet anger att kommissionens redogörelse godkändes vid sammanträdet den **11 november 2026** och återlämnades till rådets presidium den **19 november 2026**. Det är ett officiellt lagstiftningsunderlag, men inte den slutliga lagtext som regionfullmäktige antog den 30 november.
+
+Redogörelsens sammanfattning av artikel 9 beskriver följande föreslagna krav:
+- För nya datacenter och utbyggnad av befintliga anläggningar, oberoende av anslutningseffekt, ska hela den elförbrukning som inte täcks av förnybar el producerad och använd på plats säkras genom ett eller flera avtal om köp av förnybar el.
+- Motsvarande Garanzie di Origine (GO) ska överföras och annulleras till förmån för datacenteroperatören.
+- Operatören ska upprätthålla kravet under hela verksamhetstiden.
+- Kravet föreslås gälla nya ansökningar och ansökningar om väsentlig ändring som lämnas efter ikraftträdandet; redan påbörjade förfaranden undantas enligt övergångsregeln.
+- Samma redogörelse beskriver begränsningar för vattenförbrukande kylsystem, med angivna undantag, och krav på att ansökan om anslutning till transmissionsnätet ska innehålla en lösning kopplad till befintlig eller redan auktoriserad station.
+
+**Källkonflikt som måste bevaras:**
+- ANSA:s rapport efter omröstningen 30 november anger minst 60 procent av det årliga elbehovet.
+- Reuters samma dag beskriver upp till 60 procent av den el som inte produceras på plats via avtal om förnybar energi.
+- Kommissionens redogörelse från 11 november beskriver i stället hela den återstående elförbrukningen efter lokal förnybar egenproduktion.
+
+Dessa formuleringar är materiellt olika. En möjlig förklaring är att ändringar gjordes under fullmäktigebehandlingen den 30 november, men detta får inte antas. Slutlig antagen text, promulgation, BURL-publicering, övergångsbestämmelser och ikraftträdandedag måste hämtas direkt innan någon juridisk slutsats dras.
+
+**Källor:**
+- Officiell II Commission-redogörelse, PDL 219, godkänd 11 november 2026: https://www.consiglio.regione.lombardia.it/wps/RLCRLServiceIntegrator/jsp/gea/AllegatoGEA.jsp?url=%2Fs%2Fcrl%2Fd%2Fd%2Fworkspace%2FSpacesStore%2F6deea0f5-4276-4e95-a93d-f84590476a6e%2FPDL_219_Relazione.pdf
+- ANSA, 30 november 2026: https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+- Reuters, 30 november 2026: https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/
+- Regione Lombardia, gällande regelverksöversikt: https://www.regione.lombardia.it/ambiente-e-territorio/autorizzazione-ambientali/autorizzazione-integrata-ambientale-aia/procedimento-unico-centri-dati
+
+### Redaktionell åtgärd
+- Artikelns Lombardietavsnitt har utökats för att skilja kommissionens officiella förslagstext från ANSA:s och Reuters rapportering efter fullmäktigebeslutet.
+- Ny källa 41 har lagts till: den officiella kommissionsredogörelsen.
+- Ingen exakt slutlig procentsats, tillämpningsregel eller ikraftträdandedag anges som fastställd.
+- Ingen ändring av övriga artikelavsnitt har gjorts i denna kontroll.
+
+### GitHub-version
+- Artikeltexten uppdaterades i PR #71:s Draft-gren.
+- Ny artikelcommit: `bdd6453514d0fdb2fb263493b851a3e74b0565d6`.
+- Den aktuella PR-head och Draft-status ska kontrolleras efter dossier- och masterplanuppdateringen.
+- Inget versionsbundet chefredaktörsgodkännande finns för den nya committen.
