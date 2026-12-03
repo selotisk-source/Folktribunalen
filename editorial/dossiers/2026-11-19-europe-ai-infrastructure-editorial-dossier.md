@@ -744,3 +744,45 @@ Agence Europe rapporterade 27 november att EuroHPC flyttat Lot 2:s tidsfrist til
 - PR #73 är Open/Draft. Masterplanens dokumentationsgren uppdateras separat; ingen merge till main.
 - Inga review submissions eller inline review threads har registrerats i den aktuella PR-metadatahämtningen.
 - Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
+
+
+## Kontrollnotering – 3 december 2026
+
+### EuroHPC – aktuell upphandling kontrollerad på nytt
+
+Den officiella EuroHPC-utlysningssidan öppnades på nytt den 3 december. Status är fortsatt **Open**. Uppdateringen daterad 25 november gäller fortfarande:
+
+- **Lot 2:** sista anbudsdag 30 december 2026 kl. 17.00 (Europe/Luxembourg).
+- **Lot 1:** sista anbudsdag 4 februari 2027 kl. 17.00 (Europe/Luxembourg).
+- **Frågor om Lot 2:** sista dag 9 december 2026.
+
+EuroHPC anger fortsatt att alla utkast och anbud som fanns i det tidigare eSubmission-systemet, oavsett lot, inte kommer att beaktas och måste återskapas via de nya inlämningslänkarna. Ingen tilldelning, vald konsortiegrupp eller driftsatt gigafabrik följer av att upphandlingen är öppen.
+
+**Primärkälla:** EuroHPC JU, utlysningssida, uppdaterad 25 november 2026 och direktkontrollerad 3 december: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+**Oberoende rapportering:** Agence Europe, 27 november 2026, bekräftar Lot 2-förlängningen och att Lot 1 ligger kvar på 4 februari 2027: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+### Lombardiet – rättslig status
+
+Den 30 november godkände regionfullmäktige ändringar av datacenterreglerna. ANSA och Reuters beskriver 60-procentskravet med olika beräkningsbas. Den slutliga antagna lagtexten och BURL-publiceringen har inte hämtats i denna kontroll. Ingen ikraftträdandedag ska anges som fastställd. ANSA:s rapport anger minst 60 procent av nya datacenters årliga elbehov från förnybar energi; Reuters anger upp till 60 procent av el som inte produceras på plats via förnybarhetsavtal. Skillnaden är fortsatt öppen tills lagtexten har kontrollerats.
+
+- ANSA, 30 november 2026: https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+- Reuters, 30 november 2026: https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/
+
+### Render, databas och publik route – 3 december
+
+- Render-tjänsterna folktribunalen och folktribunalen-editorial listas som aktiva, ej suspenderade och auto-deploy från main.
+- Senaste statiska Live-deployment som Render returnerar: dep-dbt4qddg1s2s738p7bmg, commit a43f1579058824a36ccad6245d4616551505431e, färdig 16 november 2026 00:24:32 UTC. Detta är äldre än dagens kontroll och visar inte att artikelversionen i PR #71 är driftsatt.
+- Senaste backend Live-deployment: dep-dblq3nafngtc73c0l87g, commit 6a835783553565f239864a9da7160d9f79f692b2, färdig 4 november 2026 21:22:06 UTC.
+- Postgres folktribunalen-db har status available, men ipAllowList=[ ]; utgångstid 4 december 2026 21:18:55 UTC. Ett nytt read-only SELECT 1 nekades av Render med beskedet att tom allowlist blockerar externa anslutningar från den hostade Render MCP-tjänsten. Ingen DB-ändring gjordes.
+- Nya curl-försök 3 december mot startsida, AI-artikelns hash-route och backend /api/health misslyckades alla med DNS-fel Could not resolve host, curl exit code 6. Webbläsaröppningarna av startsidan och health-endpointen gav verktygsfel om att URL:erna inte var åtkomliga. Ingen HTTP-status eller sidtext erhölls.
+- Senaste tidigare faktiska HTTP-resultat i dokumentationen är 1 december: startsida HTTP 200; AI-artikelroute HTTP 200 men fel Meta/Ofcom-rubrik och underrubrik med AI-ingress/brödtext; backend /api/health HTTP 503. Det är inte en godkänd LIVE-kontroll.
+
+### Versions- och godkännandestatus
+
+- PR #71 före dagens dokumentationsändring: Open/Draft, head 39e1ff56d9342651e934b8efff57e639b674a0dd, 62 commits, två ändrade filer. Dagens artikeltextuppdatering skapar en ny commit; head måste hämtas på nytt efter skrivningen.
+- Endast äldre commit d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a har dokumenterat versionsbundet godkännande. Den aktuella revisionen saknar separat godkännande.
+- PR #73 är Open/Draft. Dagens masterplanuppdatering görs på dess befintliga Draft-gren; ingen merge till main.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
+
+**Status:** PR #71 fortsatt aktiv huvudartikel, komplett utkast i faktakontroll/godkännandeförberedelse. PR #38 förblir parkerad tills aktuell artikelversion har separat godkännande, gått via ansluten adminväg och faktiskt kontrollerats LIVE med rätt rubrik, ingress och fulltext.
