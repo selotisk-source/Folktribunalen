@@ -1069,3 +1069,24 @@ Inga citat tillskrivs utan kontroll mot originalhandling.
 3. Återställ DNS/backend och lös Postgres-allowlist samt databasens utgång.
 4. Efter separat godkännande av exakt commit: använd endast redaktionens adminväg och kontrollera HTTP-status, korrekt rubrik, ingress och fulltext.
 5. Aktivera först därefter PR #38 som nästa huvudartikel.
+
+
+### Fördjupad nyhetskontroll – USA:s kongress och Palantirs Q3 (3 december 2026)
+
+**USA:s kongress – väljarnas resultat kontra sittande mandat**
+- AP rapporterar att demokraterna säkrat minst 259 platser i representanthuset; tre valkretsar återstår att avgöra i den rapporteringen. Senaten går mot en 56–44-demokratisk majoritet i den tillträdande 120:e kongressen.
+- Den nya kongressen tillträder 3 januari 2027. Fram till dess kontrollerar den nuvarande kongressen fortfarande lagstiftningsarbetet; skriv inte att demokraterna redan innehar majoriteten i den sittande kongressen.
+- Chuck Schumer omvaldes 1 december till demokratisk ledare i senaten efter en intern omröstning 38–12 mot Chris Van Hollen. Detta är en intern caucus-ledaromröstning, inte en omröstning i hela senaten.
+- Reuters 3 december återger Hakeem Jeffries prioriteringar för den kommande representanthusmajoriteten: förslag om förbud mot aktiehandel för kongressledamöter, immigrationsreform och återställande av SNAP-medel. Detta är politiska avsikter, inte antagen lagstiftning.
+Källor: AP, 26 november (minst 259 platser, tre kvar): https://apnews.com/article/07b3ccbe60db7c1d3d3f3087d8fca721 ; Reuters, 3 december (Jeffries agenda): https://www.reuters.com/legal/government/stock-trade-ban-dreamer-migrants-food-stamp-benefits-topping-us-house-democrats-2026-12-03/ ; AP, 1 december (Schumer 38–12): https://apnews.com/article/cd7901af20eab71fd9a282c3a7d665c4
+
+**Palantir Q3 2026 – primärkällan hämtad**
+- Palantirs Form 10-Q för kvartalet som avslutades 30 september 2026 redovisar intäkter på USD 2 313,411 miljoner (unaudited), jämfört med USD 1 181,092 miljoner samma kvartal 2025. Detta är redovisad GAAP-intäkt, inte kontraktsvärde eller prognos.
+- Bolagets Q3 Business Update anger US commercial revenue USD 984m och US government revenue USD 953m; US commercial översteg därmed US government för första gången enligt bolagets egen presentation.
+- Reuters rapporterar att US commercial contract value-tillväxten saktade till 11% år över år från över 153% föregående kvartal. Håll detta mått åtskilt från intäkter och backlog.
+Primärkällor: Palantir Q3 2026 Form 10-Q: https://investors.palantir.com/files/2026%20Q3%20PLTR%2010-Q.pdf ; Palantir Q3 Business Update: https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf
+Oberoende rapportering: Reuters 2 november: https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/
+
+**Hormuz – trafikens anpassning**
+Financial Times 3 december rapporterar om dubbla ship-to-ship-överföringar för att minska exponeringen mot hot och om Braemars uppskattningar av volymer. Uppgifterna ska attribueras till FT/Braemar. De är inte officiell IMO-, UKMTO- eller JMIC-statistik och ska inte användas som sådan.
+Källa: https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a
