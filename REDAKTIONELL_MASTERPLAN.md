@@ -13,6 +13,12 @@
 - Publiceringsarkitekturen är fortsatt blockerad: frontend läser statiska arrayer i src/app.js, inte artikeltext från databasen; admin importerar inte PR-fulltext och binder inte publiceringsbeslut till exakt godkänd commit.
 - PR #73 är Open/Draft; aktuell head före denna uppdatering var 45488702f49bdec50fc676317e4cb78654e37260. Denna masterplanändring görs på befintlig Draft-gren och inte på main.
 
+### Återkommande hyllning – faktisk frontendkontroll 3 december
+
+- Hämtade och granskade `src/app.js` på `main` (blob 8df7ea73093317eeebff2186cf9f6e69a4d3a7de). Den publika sidans återkommande hyllningsblock innehåller fortfarande endast Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi och Sankt Charbel samt texten att ett sjätte namn återstår att identifiera. Vasil Levski saknas i den faktiska frontendtexten.
+- Öppnade båda föreskrivna arkivkällorna 3 december: National Museum Vasil Levski anger mindre än 200 dokumentenheter skrivna eller undertecknade av honom, cirka 100 handskrivna brev, fickanteckningsboken och ett handskrivet utkast till program/regler; Bulgariens nationalbibliotek identifierar honom som Vasil Ivanov Kunchev (1837–1873) och beskriver den digitala utgåvan av anteckningsboken. Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ · https://www.nationallibrary.bg/levski/ .
+- Redaktionell slutsats: identiteten och arkivunderlaget är tillräckligt fastställda för att masterplanens sjätte namn ska vara Vasil Levski. Den befintliga frontendens femnamnsblock och platshållare är en dokumenterad avvikelse. Ingen frontendändring har gjorts; rättelsen kräver separat godkännande och får inte smygas in i artikel-PR:n.
+
 ### Publiceringsspärr
 Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts. PR #38 Synkronicitetsprotokollet förblir parkerad. Nästa huvudartikel får inte starta förrän artikel 2 har separat godkännande av exakt aktuell commit, publicerats via ansluten adminväg och kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
 
