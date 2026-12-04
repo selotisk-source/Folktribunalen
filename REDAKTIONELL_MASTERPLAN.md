@@ -1123,3 +1123,55 @@ Oberoende rapportering: Reuters 2 november: https://www.reuters.com/technology/p
 **Hormuz – trafikens anpassning**
 Financial Times 3 december rapporterar om dubbla ship-to-ship-överföringar för att minska exponeringen mot hot och om Braemars uppskattningar av volymer. Uppgifterna ska attribueras till FT/Braemar. De är inte officiell IMO-, UKMTO- eller JMIC-statistik och ska inte användas som sådan.
 Källa: https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a
+
+
+---
+
+## Arbetskontroll – 4 december 2026, 08:05 EET
+
+### Ny evidens och korrigeringar
+- **Hormuz:** UKMTO:s incidentlista visar UKMTO #229, daterad 2 december: LNG-tanker träffad av okänt projektilföremål under utgående passage genom sundet; besättningen uppges säker, skade- och miljöbedömning okända. UKMTO #228 avser en separat tankerincident 27 november norr om Khasab. Håll incidenterna åtskilda; projektilens ursprung/ansvar är inte fastställt. Primärkälla: https://www.ukmto.org/recent-incidents
+- **USA:s kongress:** NPR:s AP-baserade resultattavla uppdaterad 4 december 00:54 ET visar 260 D / 173 R i representanthuset och 54 D + 2 oberoende som grupperar sig med D / 44 R i senaten. Detta gäller den tillträdande kongressen; den nya kongressen börjar 3 januari 2027. Källa: https://apps.npr.org/2026-election-results/
+- **EuroHPC:** officiell upphandlingssida kontrollerad 4 december, status Open. Lot 2 deadline 30 december 2026 kl. 17.00; frågor om Lot 2 senast 9 december; Lot 1 deadline 4 februari 2027 kl. 17.00. Alla gamla utkast/inlämningar måste återskapas via nya länkar. Ingen tilldelning/vinnare har identifierats. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Palantir Q3:** behåll primärvärdena från Form 10-Q och bolagets Q3 Business Update i den tidigare evidensnoteringen. Skilj redovisad GAAP-intäkt från kontraktsvärde, backlog och prognos. Polen-avtalet 27 november med Palantir Technologies Poland är en kompletterande evidensnot; frågor om dataåtkomst, support, nyckelhantering, revision och exitvillkor är ännu öppna.
+
+### GitHub – faktisk kontroll
+- Masterplanen har hämtats från den befintliga arbetsgrenen `editorial/masterplan-status-2026-11-18-draft-gate`; aktuell blob före denna uppdatering var `3f3152c10f5838a6babbe5dd238fc4b82aa15ec4`.
+- Ny evidensnot har skapats i samma arbetsgren: `editorial/evidence-notes/2026-12-04-desk-update-hormuz-congress-eurohpc-render.md`.
+- PR #71 och #73: senast inlästa review-submission-listor och inline review threads var tomma. Den senast inlästa masterplanen anger PR #71 Open/Draft, head `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`, utan godkännande av aktuell version. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat versionsbundet chefredaktörsgodkännande. Ingen ny review har registrerats i denna körning. PR #71 ska hållas i Draft.
+- PR #73:s senaste inlästa arbetsgren är fortsatt den befintliga masterplan-grenen; ingen Ready-for-review-åtgärd eller merge har gjorts.
+
+### Render/Postgres – faktisk kontroll 4 december
+- Render listar `folktribunalen` (statisk webbplats) och `folktribunalen-editorial` (backend) som aktiva/ej suspenderade, med auto-deploy från `main`.
+- `folktribunalen-db` har status `available`, men `ipAllowList=[]`.
+- Read-only `SELECT 1` avvisades uttryckligen: databasen blockerar externa anslutningar eftersom IP-allowlisten är tom. Render anger att den hostade MCP-anslutningen saknar IP-adress som kan tillåtas; lokal Render MCP-anslutning krävs eller måste nätverksåtkomsten konfigureras av behörig administratör.
+- Registrerad Postgres-utgång: **4 december 2026 kl. 21:18:55 UTC / 23:18:55 Sofia-tid**. Detta är dagens driftprioritet. Ingen DB-skrivning, planändring eller annan databasändring har gjorts.
+- Tjänsternas status som aktiva bevisar inte att publik DNS, HTTP-route eller artikelinnehåll fungerar. Senaste dokumenterade route-test är 3 december 03:06 EET (DNS exit 6 för startsida, AI-route och backend health); ingen ny HTTP-status har fastställts 4 december.
+
+### Nio huvudspår – status
+1. **Palantir/offentlig makt:** NHS-huvudartikel LIVE enligt tidigare verifierad route; Polen-avtalet 27 november kompletterande research. Q3 primärdata från Form 10-Q och Business Update finns i dossier.
+2. **Europas AI-infrastruktur:** enda aktiva huvudartikel, PR #71 Open/Draft. Senast inlästa head i masterplanen `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`; artikeltextcommit `c0df083970458113d00448f4104dde689e42d6cf`. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har godkännande. Slutlig Lombardiet-lagtext/BURL saknas; ange inte slutlig procentsats/rättsverkan. EuroHPC-deadlines ovan är uppdaterade.
+3. **Synkronicitetsprotokollet:** PR #38 Open/Draft, parkerad tills artikel 2 publicerats och verifierats LIVE.
+4. **Sofia – staden under staden:** PR #77, nio evidensnoter; sammanhållen huvudartikel återstår.
+5. **Strategiska råvaror:** PR #83 evidensnot till tungstenutkast; huvudartikel återstår.
+6. **NVIDIA och aktiepant:** PR #14, #23, #47; belägg för faktisk pantsättning av NVIDIA-aktier saknas. Skilj aktiepant från GPU-/serverfinansiering.
+7. **Libanons kristna historia:** PR #82 och äldre delutkast; huvudartikel om Geagea, Gemayel-familjen, Syrien och kyrkan återstår.
+8. **Kyrkorna som överlevde imperierna:** huvudartikel återstår; Wiesbaden, Warszawa och Prag behöver separata byggnads-/församlings-/arkivkällor. Sofia och Varna möjliga fortsättningar.
+9. **Fennoskandien:** PR #61 och delcase; bred huvudartikel om urberg, skog och häst återstår.
+
+### Separata projekt
+- **ODJURET UR DJUPET:** PR #78 Draft; symbolisk parallell, ingen obelagd historisk påverkan.
+- **Cladonia/Storsjö kapell i Härjedalen:** PR #4 och #32; fastighetsgränser, lagfart, fornlämningar och lokala rättigheter kräver primärkontroll. Håll åtskilt från Storsjön vid Östersund/Frösön.
+- **Skaga kapell:** PR #69 och #85; åtta delar, dendrokronologi och sägner åtskilda.
+- **Böckernas väg till Athos:** PR #26 och #76; sammanhållen artikel återstår.
+- **Från skrift till storebror:** PR #21, #41, #45 och #54; delutkast, sammanhållen text återstår.
+- **Cypern/Larnaca:** PR #87 research.
+- **Frölunda:** PR #74 research.
+- **Varna/Svarta havet:** PR #80 research.
+- **Hormuz:** PR #84; incidentnoter hålls separata.
+
+### Återkommande hyllning
+Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-underlaget ska fortsatt bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga citat tillskrivs utan kontroll mot originalhandling.
+
+### Spärr och nästa arbetsordning
+Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts. PR #71 hålls Draft; det äldre godkännandet gäller inte aktuell head. PR #38 förblir parkerad. Nästa steg är att lösa Postgres-anslutningen och säkerställa databasens fortsatta tillgänglighet före utgångstiden, därefter återställa DNS/HTTP och adminimport. Först efter separat godkännande av exakt artikelcommit får den gå via ansluten adminväg och kontrolleras LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
