@@ -498,8 +498,9 @@ Den avgörande frågan är inte bara hur mycket AI Europa kan bygga. Det är om 
 1. **Europeiska kommissionen – Energy performance of data centres.** EU:s mål och ramverk för energieffektiva datacenter:  
    https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
 
-2. **ACER – 2026 Monitoring Report on energy infrastructure development in Europe**, publicerad november 2026:  
-   https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs
+2. **ACER – Energy infrastructure development, 2026 Monitoring Report**, publicerad 6 november 2026. Rapportens landningssida och fullständiga rapport; se särskilt elnätsinvesteringar, projektförseningar och kostnader för nätträngsel:  
+   https://www.acer.europa.eu/monitoring/energy-infrastructure-2026  
+   https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-2026-Monitoring-Report-energy-infrastructure-development.pdf
 
 3. **International Energy Agency – Overcoming energy constraints is key to delivering on Europe’s data centre goals**, 16 november 2025:  
    https://www.iea.org/commentaries/overcoming-energy-constraints-is-key-to-delivering-on-europe-s-data-centre-goals
@@ -783,5 +784,9 @@ Den avgörande frågan är inte bara hur mycket AI Europa kan bygga. Det är om 
 40. **Regione Lombardia – Procedimento Unico Centri Dati**, myndighetens översikt över L.R. 11/2026 och tidigare genomförandebeslut. Används som rättslig bakgrund; sidan visar inte i sig den slutliga texten eller ikraftträdandet för ändringen som regionfullmäktige godkände 30 november:
     https://www.regione.lombardia.it/ambiente-e-territorio/autorizzazione-ambientali/autorizzazione-integrata-ambientale-aia/procedimento-unico-centri-dati
 
+
+
+42. **Europeiska unionens råd – Grids package: Council and Parliament agree to streamline permitting for a faster clean energy transition**, 18 november 2026. Primärkälla för den preliminära överenskommelsen, dess avgränsning till tillståndsprocesser för förnybar energi, elnät och lagring, samt att formellt antagande återstår:  
+    https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/grids-package-council-and-parliament-agree-to-streamline-permitting-for-a-faster-clean-energy-transition/
 41. **Consiglio regionale della Lombardia, II Commissione – PDL 219, Relazione**, godkänd 11 november 2026 och återlämnad till rådets presidium 19 november. Officiell kommissionsredogörelse, inte den slutliga lagtext som fullmäktige antog 30 november. Sammanfattningen av artikel 9 beskriver ett förslag om att hela elförbrukningen utöver lokal förnybar egenproduktion ska täckas av avtal om förnybar el och ursprungsgarantier; tillämpning efter ikraftträdande med redan påbörjade förfaranden undantagna. Används för att dokumentera skillnaden mellan kommissionsunderlaget och ANSA/Reuters senare sammanfattningar:
     https://www.consiglio.regione.lombardia.it/wps/RLCRLServiceIntegrator/jsp/gea/AllegatoGEA.jsp?url=%2Fs%2Fcrl%2Fd%2Fd%2Fworkspace%2FSpacesStore%2F6deea0f5-4276-4e95-a93d-f84590476a6e%2FPDL_219_Relazione.pdf
