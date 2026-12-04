@@ -1,3 +1,36 @@
+# Senaste arbetskontroll – 4 december 2026, 02:29 EET
+
+## Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
+
+- **PR #71:** Open / Draft, ej mergad. Aktuell head efter dagens uppdatering: `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`; 68 commits, 2 ändrade filer. GitHub rapporterar för närvarande `mergeable=false`; jämförelsen mot main visar 66 commits före och 1 bakom. Ingen rebase/synk har gjorts. Denna version saknar separat chefredaktörsgodkännande. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat versionsbundet godkännande.
+- **Artikeltextcommit:** `c0df083970458113d00448f4104dde689e42d6cf`. Endast ACER-källhänvisningen har preciserats till myndighetens rapportlandningssida och fullständiga 2026-rapport; Europeiska rådets primärmeddelande 18 november har lagts till. Ingen sakuppgift eller publiceringskod ändrades.
+- **Dossiercommit:** `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`. Dossieret har en ny daterad kontrollnotering med faktisk GitHub-, Render-, Postgres- och route-status.
+- **Lombardiet:** ANSA 30 november beskriver minst 60 % av nya datacenters årliga elbehov från förnybara källor; Reuters beskriver upp till 60 % av el som inte produceras på plats. Den officiella II Commission-redogörelsen för PDL 219 är ett tidigare förslag, inte slutlig antagen lagtext. Slutlig lagtext/BURL-publicering/ikraftträdande har inte kunnat fastställas i denna körning. Ingen exakt slutlig procentsats eller rättsverkan ska anges.
+- **EuroHPC:** officiell upphandlingssida står Open. Lot 2: 30 december 2026 kl. 17.00; frågor om Lot 2 senast 9 december; Lot 1: 4 februari 2027 kl. 17.00. Ingen tilldelning eller vinnare har identifierats. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **EU:s elnätsöverenskommelse:** Rådets primärmeddelande 18 november bekräftar att överenskommelsen är preliminär och kräver formellt godkännande samt nationellt införlivande inom 18 månader. Tröskeln över 7 MW avser lokalt deltagande/nyttodelning för förnybara energiprojekt, inte datacenterprioritet. Källa: https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/grids-package-council-and-parliament-agree-to-streamline-permitting-for-a-faster-clean-energy-transition/
+- **ACER:** 2026 års rapport anger elöverföringsinvesteringar €10,4 md (2019) respektive €30,5 md (2025), 22 % årlig försening i gränsöverskridande projekt och cirka €4 md förlorad samhällsekonomisk nytta per års försening. Kostnaderna gäller elsystemet, inte datacenter ensamma. Källa: https://www.acer.europa.eu/monitoring/energy-infrastructure-2026
+
+## Faktisk teknik- och publiceringsstatus
+
+- **Render-workspace:** My Workspace (`tea-dbjt81flk1mc73a82rg0`). Tjänsterna `folktribunalen` (`srv-dblpumgm7kps73bv55e0`) och `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`) listas aktiva/ej suspenderade och auto-deploy från `main`.
+- **Statisk Live-deploy:** `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, avslutad 16 november 2026 00:24:32 UTC; meddelande “Set Meta Ofcom as current lead story”. AI-infrastrukturdeployen `dep-dbt4nouc6qcc73anq15g` (commit `0df0bf37902287b6bab130d727ec1b862a7bb262`) är deaktiverad.
+- **Backend Live-deploy:** `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, avslutad 4 november 2026 21:22:06 UTC.
+- **Postgres:** `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`) är `available`, men `ipAllowList=[]`; free-plan-utgång anges till 4 december 2026 21:18:55 UTC. Ingen anslutning eller skrivning har gjorts i denna kontroll.
+- **Publik route:** direkt curl 4 december 02:29 EET mot startsidan, AI-artikelns hash-route och backend `/api/health` gav DNS-fel `Could not resolve host`, HTTP 000 / exit 6 för samtliga. Ingen aktuell HTTP-status eller sidtext kan fastställas. Senaste tidigare HTTP-kontroll i dossieret är 1 december: startsida 200; AI-route 200 med fel rubrik/ingresskombination; backend health 503. Detta är inte en LIVE-kontroll av den aktuella artikeln.
+- **Adminväg:** frontendens artikeldata är statiska arrayer i `src/app.js`; redaktionell admin kan inte importera PR-fulltext och binda publicering till godkänd commit. Databasvägen är blockerad av tom IP-allowlist. Ingen alternativ publiceringsväg används.
+
+## Återkommande hyllning
+
+- Varje utgåva ska ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och **Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873)**.
+- National Museum Vasil Levski anger färre än 200 dokumentenheter skrivna eller undertecknade av honom, cirka 100 handskrivna brev samt ett handskrivet utkast till program/regler för befrielserörelsen. Nationalbibliotekets projekt ger digitaliserat/faksimilmaterial av hans personliga anteckningsbok från de sista två levnadsåren. Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ · https://www.nationallibrary.bg/levski/ .
+- Arkivbelagda uppgifter ska skiljas från hyllning och tolkning. Inga citat tillskrivs Levski utan kontroll mot originalmanuskript. Den tidigare kontrollerade frontendavvikelsen kvarstår: Vasil Levski saknas i det publika hyllningsblocket på `main`; ingen frontendändring har gjorts.
+
+## Köregel och spärr
+
+PR #71 förblir Draft. PR #38 Synkronicitetsprotokollet är fortsatt parkerad och får inte aktiveras. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts. Nästa huvudartikel får inte starta förrän exakt aktuell PR #71-commit har separat chefredaktörsgodkännande, gått via ansluten adminväg och den publika route:n därefter har kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+---
+
 ## Senaste arbetskontroll – 3 december 2026, 03:06 EET
 
 ### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
