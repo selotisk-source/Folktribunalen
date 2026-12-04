@@ -825,3 +825,30 @@ Dessa formuleringar är materiellt olika. En möjlig förklaring är att ändrin
 - Ny artikelcommit: `bdd6453514d0fdb2fb263493b851a3e74b0565d6`.
 - Den aktuella PR-head och Draft-status ska kontrolleras efter dossier- och masterplanuppdateringen.
 - Inget versionsbundet chefredaktörsgodkännande finns för den nya committen.
+
+
+## Kontrollnotering – 4 december 2026, 02:29 EET
+
+### Artikelversion och källkontroll
+- Aktiv huvudartikel fortsatt **Europas AI-infrastruktur**, PR #71. PR:n kontrollerades via GitHub 4 december: Open/Draft, ej mergad, mergeable enligt GitHub, två ändrade filer före dagens källuppdatering. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat versionsbundet chefredaktörsgodkännande; aktuell revision saknar sådant godkännande.
+- Artikeltexten har endast fått en källförbättring i denna körning: ACER-hänvisningen pekar nu på myndighetens aktuella rapportlandningssida och fullständiga 2026-rapport; Europeiska rådets primära pressmeddelande 18 november har lagts till som källa för den preliminära elnätsöverenskommelsen. Ingen sakuppgift eller artikelvinkel har ändrats. Ny artikeltextcommit: `c0df083970458113d00448f4104dde689e42d6cf`.
+- ACER:s 2026 Monitoring Report anger att årlig CAPEX för elöverföring steg från cirka €10,4 md 2019 till €30,5 md 2025; i genomsnitt försenas 22 % av gränsöverskridande elöverföringsprojekt årligen och ett års försening uppskattas motsvara cirka €4 md i förlorad samhällsekonomisk nytta. Rapportens sammanhang gäller elsystemet, inte datacenter ensamma.
+- Rådets primärmeddelande 18 november bekräftar att överenskommelsen om tillståndsprocesser är preliminär. Den ska fortfarande godkännas formellt av rådet och parlamentet och införlivas nationellt inom 18 månader. Tröskeln över 7 MW avser principer om lokalt deltagande/nyttodelning för förnybara energiprojekt, inte en datacenterprioritet.
+- EuroHPC:s officiella upphandlingssida kontrollerades på nytt: status Open; Lot 2 sista anbudsdag 30 december 2026 kl. 17.00 (Europe/Luxembourg), Lot 1 4 februari 2027 kl. 17.00, sista frågedag för Lot 2 9 december. Ingen tilldelning eller offentlig vinnare identifierad.
+- Lombardiet: ANSA 30 november rapporterar minst 60 % av årligt elbehov från förnybara källor för nya datacenter; Reuters rapporterar upp till 60 % av el som inte produceras på plats. Officiell II Commission-redogörelse avser ett tidigare förslag och är inte slutlig antagen text. I denna kontroll har slutlig lagtext/BURL-publicering/ikraftträdande inte kunnat fastställas; artikelns reservation ska kvarstå.
+- Vasil Levski: National Museum Vasil Levski anger färre än 200 dokumentenheter skrivna eller undertecknade av honom, cirka 100 handskrivna brev och ett handskrivet utkast till program/regler för befrielserörelsen. Nationalbibliotekets Levski-projekt identifierar hans personliga anteckningsbok som skriven under de sista två levnadsåren och erbjuder digitaliserat/faksimilmaterial. Detta verifierar identitet och arkivunderlag för återkommande hyllning, men ger inte stöd för att tillskriva honom citat utan kontroll mot originalmanuskript.
+
+### GitHub-status
+- PR #71 är fortsatt Draft och inte mergad. Den aktuella artikelgrenen ligger 66 commits före och 1 commit bakom `main` enligt GitHub compare; jämförelsen visar två filer på grenen: artikelutkastet och detta dossier. Ingen synk/merge med main har gjorts.
+- PR #73 är dokumentationsgrenen för masterplanen och är Open/Draft. Ingen statusändring, merge eller publicering har gjorts.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad som nästa huvudspår. Ingen parallell huvudartikel har aktiverats.
+
+### Render, databas och publik route – faktiskt kontrollerat
+- Render-workspace **My Workspace** har identifierats. Både statiska tjänsten `folktribunalen` (`srv-dblpumgm7kps73bv55e0`) och backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`) är listade som aktiva/ej suspenderade och auto-deploy från `main`.
+- Statisk senaste Live-deploy: `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, avslutad 16 november 2026 00:24:32 UTC, meddelande “Set Meta Ofcom as current lead story”. AI-infrastrukturdeployen `dep-dbt4nouc6qcc73anq15g`, commit `0df0bf37902287b6bab130d727ec1b862a7bb262`, är deaktiverad. Backendens senaste Live-deploy är `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, avslutad 4 november 2026 21:22:06 UTC.
+- Postgres `folktribunalen-db` är status `available`, men `ipAllowList=[]`; registrerad free-plan-utgång 4 december 2026 21:18:55 UTC. Ingen anslutning eller skrivning har gjorts i denna kontroll.
+- Direkt curl 4 december 02:29 EET mot `https://folktribunalen.onrender.com/`, hash-routen `/#/artikel/europas-ai-infrastruktur` och `https://folktribunalen-editorial.onrender.com/api/health` misslyckades samtliga med DNS-fel `Could not resolve host`, HTTP 000 / curl exit 6. Ingen aktuell HTTP-status eller sidtext kan därför fastställas. Senaste tidigare faktiska HTTP-resultat i dossieret är 1 december: startsida 200; AI-route 200 med fel rubrik/ingresskombination; backend health 503.
+- Frontendens artikeldata är fortfarande statiska arrayer i `src/app.js`; redaktionell admin kan inte importera PR-fulltext och binda publicering till godkänd commit. Databasvägen är blockerad av tom IP-allowlist. Ingen alternativ publiceringsväg får användas.
+
+### Beslut
+Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts. PR #71 förblir Draft. Ingen LIVE-kontroll har kunnat genomföras. PR #38 förblir parkerad; nästa huvudartikel får inte starta innan PR #71 har separat versionsbundet godkännande, publicerats via ansluten adminväg och kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
