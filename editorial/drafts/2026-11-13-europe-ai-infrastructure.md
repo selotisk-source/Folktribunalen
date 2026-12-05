@@ -792,3 +792,41 @@ Den avgörande frågan är inte bara hur mycket AI Europa kan bygga. Det är om 
     https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/grids-package-council-and-parliament-agree-to-streamline-permitting-for-a-faster-clean-energy-transition/
 41. **Consiglio regionale della Lombardia, II Commissione – PDL 219, Relazione**, godkänd 11 november 2026 och återlämnad till rådets presidium 19 november. Officiell kommissionsredogörelse, inte den slutliga lagtext som fullmäktige antog 30 november. Sammanfattningen av artikel 9 beskriver ett förslag om att hela elförbrukningen utöver lokal förnybar egenproduktion ska täckas av avtal om förnybar el och ursprungsgarantier; tillämpning efter ikraftträdande med redan påbörjade förfaranden undantagna. Används för att dokumentera skillnaden mellan kommissionsunderlaget och ANSA/Reuters senare sammanfattningar:
     https://www.consiglio.regione.lombardia.it/wps/RLCRLServiceIntegrator/jsp/gea/AllegatoGEA.jsp?url=%2Fs%2Fcrl%2Fd%2Fd%2Fworkspace%2FSpacesStore%2F6deea0f5-4276-4e95-a93d-f84590476a6e%2FPDL_219_Relazione.pdf
+
+
+---
+
+## Bildförslag
+
+1. **Huvudbild – datacenter möter elnät:** ett dokumentärt foto av en europeisk datacenterhall eller kyl-/kraftinfrastruktur, helst med synliga transformatorer eller ställverk. Bilden ska identifieras med verklig plats, datum, fotograf och licens. Använd inte en generisk serverbild som om den föreställde något av de namngivna projekten.
+2. **Amsterdam – Plimsollweg:** aktuell arkivbild av byggplatsen eller hamnområdet från Reuters/annan rättighetsklarerad bildbyrå. Bildtexten ska ange att projektets redovisade anslutning är 99 MW och att detta inte är uppmätt elförbrukning.
+3. **Sofia – BRAIN++/Discoverer++:** officiell bild från Sofia Tech Park eller EuroHPC av Discoverer/Discoverer++-miljön. Ange om bilden visar befintliga Discoverer eller en planerad installation; framställ inte en rendering som en färdig anläggning.
+4. **Skellefteå – Bergsbyn:** kommunens eller projektägarens daterade planbild/byggplatsfoto. Märk renderingar som visualisering och skilj planerad campuskapacitet från beviljad anslutning och faktisk drift.
+5. **Karta – europeiska fall:** redaktionellt producerad karta med Amsterdam, Norge, Finland, Skottland, Sofia, Skellefteå, Portugal, Belgien och Lombardiet. Kartan ska visa projekttyper och statuskategorier, inte påstå exakta nätanslutningar där sådana inte är offentliga.
+
+**Rättighetskontroll:** varje publicerad bild kräver verifierad upphovsperson, källa, licens eller skriftligt tillstånd. AI-genererade illustrationer får endast användas som tydligt märkta illustrationer, aldrig som dokumentära foton. Ingen bild är godkänd för publicering genom detta utkast.
+
+## Faktakontroll – redaktionell sammanställning 5 december 2026
+
+- **Dokumenterade fakta:** EuroHPC:s aktuella utlysning är Open; de angivna tidsfristerna är 30 december 2026 för Lot 2 och 4 februari 2027 för Lot 1. Tender Specifications v3 är daterad 24 november och har referens Ares(2026)10962059. V3:s acceleratortrösklar, EU Coordinator-krav och regler om kärninfrastrukturens datahantering har kontrollerats mot dokumentet.
+- **Myndighets-/bolagsuppgifter:** kapacitetslöften, planerade byggstarter, konsortiernas roller, finansieringsramar och avsikter att lämna anbud är attribuerade till respektive myndighet eller bolag. De är inte automatiskt bevis för färdig finansiering, faktisk nätanslutning, byggstart eller drift.
+- **Oberoende rapportering:** Reuters, Guardian, Yle, Le Monde, E24, NTB och övriga namngivna medier används som kompletterande rapportering. Där de återger partsuppgifter eller uppskattningar anges detta i texten.
+- **Rättslig status:** EU:s grids-överenskommelse är preliminär och ännu inte gällande rätt. EuroHPC:s upphandling är öppen, inte tilldelad. Lombardiets ändringar har enligt ANSA godkänts av regionfullmäktige, men slutlig publicerad lagtext och ikraftträdande har inte fastställts i den kontroll som gjorts. Spaniens rättsakt och Skottlands EIA-regel behandlas med angivna publicerings-/ikraftträdandedatum i respektive avsnitt.
+- **Beräkningar:** 99 MW kontinuerligt under ett år motsvarar cirka 0,87 TWh; detta är en teoretisk maxberäkning, inte mätdata. Uppskattningar om 90 TWh från Lombardiets föreslagna projektpipeline är hypotetiska och ska inte beskrivas som prognostiserad eller faktisk förbrukning.
+- **Tolkning:** artikelns huvudtes är att elnät, finansiering, vatten, tillstånd och operativ kontroll ofta är mer begränsande än själva serverhallen. Detta är en syntes av de dokumenterade fallen, inte ett direkt citat eller en myndighets slutsats.
+- **Spekulation som inte ska publiceras som faktum:** att annonserad kapacitet kommer att byggas, att ett konsortium har vunnit EuroHPC-upphandlingen, att en viss svensk plats har valts, eller att alla AI-arbetslaster i en europeisk gigafabrik automatiskt omfattas av full EU-kontroll.
+
+## Öppna frågor före redaktionellt godkännande
+
+1. Hämta den slutliga antagna ändringstexten för Lombardiets PDL 219 från BURL och fastställ exakt procentsats, beräkningsbas, övergångsregler och ikraftträdandedag. ANSA:s sammanfattning och den tidigare kommissionsredogörelsen skiljer sig.
+2. Följ EuroHPC:s Q&A-frist 9 december och eventuella nya ändringar i Funding & Tenders Portal. Kontrollera efter 30 december om tilldelningsbeslut eller offentlig resultatnotis har publicerats; dra ingen slutsats om vinnare före detta.
+3. Fastställ om AI Gigafactory Northern faktiskt lämnat in anbud. Konsortiets avsikt från 16 november är inte bevis på inlämning.
+4. Kontrollera om Discoverer++ har fått offentlig tilldelningsnotis, kontrakt och bekräftad leverans-/installationsplan.
+5. Begär eller hitta mätdata för faktisk el- och vattenförbrukning där artikeln i dag använder anslutningskapacitet, projektmål eller bolagsuppskattningar.
+6. Följ den formella antagandeprocessen för EU:s grids package; uppdatera inte dess rättsliga status förrän rådets och parlamentets slutliga beslut och publicering kan kontrolleras.
+7. Kontrollera den publika AI-artikelns kort-/slug-metadata mot den exakta godkända textversionen. Den senast dokumenterade live-sidan har tidigare visat fel Meta/Ofcom-rubrik tillsammans med AI-ingress/brödtext.
+8. För varje bild: säkra originalkälla, fotograf, licens och korrekt bildtext innan publicering.
+
+## Status
+
+**Komplett redaktionellt utkast – fortsatt Draft.** Huvudtext, ingress, primärkällor, oberoende rapportering, faktaruta, bildförslag, faktakontroll och öppna frågor finns i denna fil. Denna version är inte chefredaktörsgodkänd. Den får inte göras Ready for review, mergas, cherry-pickas, deployas eller publiceras. Nästa huvudartikel förblir parkerad tills exakt godkänd version har publicerats via ansluten adminväg och den publika routen har kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
