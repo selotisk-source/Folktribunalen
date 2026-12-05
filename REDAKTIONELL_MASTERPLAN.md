@@ -1,39 +1,164 @@
-# FOLKTRIBUNALEN – Redaktionell masterplan och status
+# Arbetskontroll – 5 december 2026, 08:55 EET
 
-**Version:** 18 november 2026, 02:44 EET – GitHub- och primärkälleuppdatering; Render och publik route ej nykontrollerade  
-**Arbetsregel:** En huvudartikel åt gången: research → komplett utkast → faktakontroll → redigering → godkännandekö → separat artikelgodkännande → publicering via redaktionens system → faktisk HTTP-kontroll av publik route.  
-**Publiceringsspärr:** Ingen automatisk publicering, merge eller driftsättning. Varje enskild artikel kräver chefredaktörens uttryckliga LIVE-godkännande. Om admin eller databas är blockerad fortsätter arbetet i utkastet; publicering får inte ersättas med en parallell statisk kodväg. Äldre daterade statusloggar längre ned är historiska ögonblicksbilder; den översta arbetskontrollen anger aktuell status.
+## Dagens verifierade status
 
-## Aktuell arbetskontroll – 18 november 2026, 02:44 EET
+### Aktiv huvudartikel – spår 2
+- PR #71 är Open / Draft, inte mergad. Aktuell head: `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. GitHub metadata: 70 commits, 2 ändrade filer, mergeable=true. Review submissions: 0; inline review threads: 0.
+- Komplett utkast och dossier finns i PR #71. Den aktuella versionen saknar chefredaktörens separata versionsbundna godkännande.
+- Endast commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat tidigare godkännande. Det godkännandet gäller inte aktuell head.
+- EuroHPC Tender Specifications v3 (Ares(2026)10962059, 24 november 2026) ingår, med acceleratortrösklar, EU-kontrollerad coordinator och krav på EU-baserad drift/datahantering. Officiell utlysningssida kontrollerad 5 december: Lot 2 sista anbudsdag 30 december 2026 kl. 17.00; frågor senast 9 december; Lot 1 sista anbudsdag 4 februari 2027 kl. 17.00. Status Open. Inga tilldelade konsortier identifierade.
+- Lombardiet: ANSA anger minst 60 procent av nya datacenters årliga elbehov från förnybara källor. ANCI Lombardia uppgav 3 december att organisationen ännu inte fått den antagna ändringstexten. Slutlig lagtext, BURL-publicering och ikraftträdande är fortfarande öppna kontrollpunkter. Ingen slutlig rättsverkan ska påstås.
 
-### Aktiv huvudartikel och godkännandekö
+### Render och publiceringskedjan – faktisk kontroll 5 december
+- Postgres `folktribunalen-db`, ID `dpg-dblq2fqfngtc73c0h9gg-a`, är nu **suspended** med suspender `billing`. Metadata: free-plan, `expiresAt=2026-12-04T21:18:55.067Z`, `ipAllowList=[]`. Databasen är inte längre available. Render anger billing som suspenderande orsak. Resume via tjänsteåtgärd kan inte lösa billing-suspendering; workspace billing måste rättas i Render Dashboard.
+- Båda webbservicetjänsterna är ej suspenderade och auto-deployar från `main`: statisk `folktribunalen` (`srv-dblpumgm7kps73bv55e0`) och backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`).
+- Senaste Live-deploy statisk: `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026. Senaste Live backend: `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- DNS/curl-kontroll 5 december 03:09 EET mot startsida, AI-route och backend health gav DNS-fel, HTTP 000 / curl exit 6. Ingen aktuell HTTP-status eller LIVE-innehållskontroll.
+- Databasen kan inte återställas av automationen: Render har markerat den som billing-suspended. Exakt blockerande steg är kontots billing-/planhantering i Render Dashboard; därefter krävs ny kontroll av databasstatus och anslutning. Ingen SQL eller DB-write har gjorts.
+- Tjänsterna är konfigurerade med auto-deploy från `main`. Dokumentation hålls därför i Draft-PR och ingen merge till main görs.
 
-- **Huvudspår 1 – Palantir och den offentliga makten:** PR #55 är mergad. Senast dokumenterade publika route-test gav HTTP 200 den 13 november 2026.
-- **Huvudspår 2 – Europas AI-infrastruktur:** basversionen godkändes uttryckligen 15 november och PR #64 mergades. Den publika artikelsidan är fortfarande inte HTTP-kontrollerad. Kort-/slug-mismatch kvarstår: kortet med sluggen `europas-ai-infrastruktur` visar Meta/Ofcom-rubrik och ingress, medan artikelkroppen under sluggen är AI-infrastrukturtexten. Den uppdaterade versionen med Finland, Skellefteå, EuroHPC, Uniper, EBRD, E24:s nya norska projektuppgifter, NVE/Nscale-tvisten och AI Gigafactory Northern ligger i **PR #71 öppen och redo för redaktionell granskning** på grenen `editorial/europe-ai-infrastructure-review-2026-11-17`, byggd från aktuell `main`. PR #71 är öppen för redaktionell granskning, inte godkänd, inte mergad eller publicerad och kräver ett nytt, uttryckligt godkännande eftersom texten har ändrats materiellt efter basversionens godkännande.
-- **Supersederade revisioner:** PR #68 och PR #70 är stängda som supersederade. PR #71 är den enda aktiva granskningsversionen för huvudspår 2; den bygger på aktuell main och ändrar endast artikelutkastet.
-- **PR #70:** stängd som supersederad efter att masterplanen uppdaterats på main; ingen artikeltext mergades från den grenen. Den rena granskningsversionen är PR #71.
-- **Artikelordning:** huvudspår 2 är fortsatt den enda aktiva huvudartikeln. Huvudspår 3 – Synkronicitetsprotokollet (PR #38) – ligger kvar som nästa i den fastställda ordningen men får inte aktiveras förrän artikel 2 har publicerats via redaktionens system och den publika route:n faktiskt har kontrollerats.
-- **Separat researchleverans – Skaga kapell:** PR #69 är Open/Draft och innehåller ett researchpaket för del 1 samt fem Skaga-evidensnoter, därutöver en separat BETUL 8-notering och tre Hormuz-noter. Detta är sidospårsresearch, inte en andra aktiv huvudartikel och inte en färdig artikel i godkännandekön.
-- **PR #56 – Meta/Ofcom:** mergad 16 november; GitHub-kontrollen visar inga PR-kommentarer eller review submissions som styrker separat artikelbundet LIVE-godkännande. Meta/Ofcom finns i senaste live-deployens förstasida. Behandlas som publiceringsavvikelse som kräver chefredaktörens beslut om rättelse eller tillbakadragande.
-- **PR #66 – Genève/autonoma vapen:** mergad 16 november och efterföljande frontendändringar finns på `main`, men ingen separat artikelbunden godkännandehandling har påträffats. Ändringarna ingår inte i senaste live-deployen vid senaste Render-kontrollen. Ingen ny deploy har gjorts.
-- **Automationsspärr:** den dagliga utgivningsprompten uppdaterades 16 november med en artikel åt gången och artikelbundet godkännande före merge/deploy. Daily Desk och Redaktionsplan har motsvarande spärr. Inga automatiska LIVE-publiceringar ska ske.
+### Nyhetsbevakning – 5 december
+- UKMTO:s incidentregister visar **UKMTO #230**, daterad 4 december: rapport om tankerbrand i maskinrummet 9 nautiska mil öster om Fujairah. Orsaken är obekräftad; några besättningsmedlemmar uppges skadade; lokala myndigheter bistår; ingen miljöpåverkan rapporterad vid publicering. Detta är separat från UKMTO #229 (LNG-tanker träffad av okänt projektilföremål i Hormuz 2 december). Källa: https://www.ukmto.org/recent-incidents
+- AIS-aggregatorn hormuz.now visar noll AIS-synliga kommersiella passager hittills den 5 december vid 00:24 UTC; dagen är ofullständig och AIS missar fartyg som stänger av transpondern. Detta är inte bevis för att sundet är stängt. Källa: https://hormuz.now/traffic/2026-12-05
+- Palantirs officiella pressmeddelandelista visar fortsatt Q3-resultatpubliceringen 2 november som senaste kvartalsrapport i den listan; nyare 1 december-release gäller FIS-samarbete, inte nytt kvartalsresultat. Källa: https://www.palantir.com/newsroom/press-releases
+- Gripen över Polen: Försvarsmaktens 20 november-redogörelse anger svenska Gripen, polska F-16 och nederländskt tankflyg under en flera timmar lång insats efter upptäckt av oidentifierade objekt. Misstänkta luftrumskränkningar är inte detsamma som identifierade fientliga flygplan. Källa: https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-jas-gripen-in-allied-air-defence-operations-over-poland-3479554
 
-### Teknik och publiceringsstatus
+### PR-spärr
+- PR #71: Open / Draft; aktuell head `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; inga review submissions eller inline review threads.
+- PR #73: Open / Draft; denna uppdatering förs in på samma dokumentationsgren.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
 
-- **GitHub:** `selotisk-source/Folktribunalen`, huvudgren `main`. Vid kontrollens början var main `3f0263dedf288d6840e86da92e3e9dd11c2ae67c`. PR #71:s granskningsgren har återbaserats på den versionen och innehåller endast artikelutkastet; PR #69 är separat Draft-research. Ingen artikelkod har mergats.
-- **Publik statisk Render-tjänst:** `folktribunalen`, tidigare identifierad som auto-deploy från `main`. Render-status kunde inte uppdateras i denna kontroll eftersom arbetsyta måste väljas och bekräftas. Senast dokumenterade deployment är `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 00:24:32 UTC; detta är historisk status, inte en ny kontroll.
-- **Redaktionell backend/admin:** tidigare identifierad service `srv-dblq2r0n74is73cchqh0`; senast dokumenterade deployment är från 4 november, commit `6a835783553565f239864a9da7160d9f79f692b2`. Ingen ny health-, login- eller artikelstatuskontroll genomfördes eftersom Render-arbetsytan inte valdes.
-- **Postgres:** `folktribunalen-db` har tidigare dokumenterats som `available` med tom `ipAllowList`; en tidigare read-only `SELECT 1` nekades. Ingen ny anslutning gjordes i denna kontroll eftersom Render-arbetsytan inte valdes. Ingen DB-write har gjorts.
-- **Publik route:** direkt öppning av `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur` misslyckades i webbläsarkontrollen och containerförsöket kunde inte slå upp värdnamnet. Ingen HTTP-status eller sidtext är fastställd; artikeln är inte LIVE-kontrollerad.
-- **Deployspärr:** artikeländringar hålls i granskningsgrenen. Denna masterplan-uppdatering ändrar inte artikelkod eller frontend; eftersom den publika tjänsten tidigare identifierats som auto-deploy från `main` kan en dokumentationscommit utlösa en statisk deployment. Render-status för en sådan deployment kan inte kontrolleras förrän arbetsytan har bekräftats. Ingen artikelmerge, manuell artikeldeploy eller DB-skrivning har gjorts.
-- **Nästa tekniska steg:** få bekräftelse på Render-arbetsytan My Workspace; kontrollera därefter service- och deploymentstatus, Postgres-åtkomst och backendens health/auth/article-statusflöde. Rätta metadata-/route-mismatch i redaktionens system. Invänd separat godkännande av den aktuella PR #71-versionen; publicera sedan via redaktionens admin och kontrollera HTTP-status, korrekt rubrik, ingress, fulltext och källor. Först därefter öppnas huvudspår 3.
+### Nästa arbetsordning
+1. Kontots ägare återställer Render billing/plan för Postgres i Dashboard; därefter kontrolleras att databasen åter är available och anslutbar.
+2. Återställ DNS/HTTP och kontrollera backendens health/auth.
+3. Slutför artikel 2:s kvarvarande Lombardiet-kontroll och lägg aktuell head i chefredaktörens godkännandekö.
+4. Invänta separat uttryckligt godkännande av exakt commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`.
+5. Efter godkännande används endast ansluten redaktionell adminväg; kontrollera HTTP-status, korrekt rubrik, ingress och fulltext.
+6. Först därefter aktiveras PR #38.
+
+---
+
+# Arbetskontroll – 5 december 2026, 03:09 EET
+
+## Aktiv huvudartikel: PR #71 – Europas AI-infrastruktur
+
+- **GitHub:** PR #71 är Open / Draft, inte mergad. Aktuell head efter dagens artikeluppdatering: `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Artikelns tidigare godkända bascommit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` är inte den aktuella versionen; ingen separat godkännandehandling för den nya head-versionen har identifierats. Review submissions: 0. Inline review threads: 0.
+- **Dagens artikelarbete:** den kompletta artikeln har uppdaterats i Draft-grenen med EuroHPC:s officiella Tender Specifications v3 samt fullständiga bildförslag, explicit faktakontroll, öppna frågor och slutlig utkaststatus, referens Ares(2026)10962059, daterad 24 november 2026. Tillägget skiljer upphandlingsspecifikationens villkor från utlysningssidan och redovisar acceleratortrösklarna 75 000/100 000 H100-ekvivalenter, EU-kontrollerad coordinator, EU-baserad drift/datahantering samt undantagsgränsen för anchor customers. Ingen ändring har gjorts på main.
+- **EuroHPC – primärkontroll 5 december:** utlysningen visar Open; Lot 2 sista anbudsdag 30 december 2026 kl. 17.00, sista frågedag 9 december 2026; Lot 1 sista anbudsdag 4 februari 2027 kl. 17.00. Tidigare utkast/inlämningar i äldre system måste återskapas via nya länkar. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Lombardiet:** ANSA:s rapport 30 november anger minst 60 procent av nya datacenters årliga elbehov från förnybara källor. ANCI Lombardia uppgav 3 december att organisationen ännu inte hade fått den antagna ändringstexten. Därför kvarstår slutlig lagtext, BURL-publicering och ikraftträdande som öppna rättsliga kontrollpunkter. Källor: https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html · https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/
+- **PR-spärr:** PR #71 ska förbli Draft. Ingen Ready for review, merge, cherry-pick, deploy, databasändring, frontendändring eller publicering före separat uttryckligt chefredaktörsgodkännande av exakt aktuell head-version.
+
+## GitHub-status för masterplanen
+
+- **PR #73:** Open / Draft, head `c94705de619d66a97313b5058d956e26bc12fdcb` före denna uppdatering; inga review submissions registrerade. Denna arbetskontroll läggs på samma Draft-gren.
+- PR #71:s status kontrollerades direkt: Draft=true. En separat konvertering till Draft försöktes men API-anropet returnerade ett internt fel; efterföljande direkt GitHub-metadata bekräftade att PR redan är Draft. Ingen statusändring behövdes.
+- Ingen artikel-PR som kontrollerats i denna körning hade review submissions eller inline review threads.
+
+## Render och publik route – direktkontroll 5 december 2026, 03:09 EET
+
+- **Statisk tjänst:** `folktribunalen`, ID `srv-dblpumgm7kps73bv55e0`, status ej suspenderad, auto-deploy från `main`. Senaste Live-deploy i Render-listan: `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026 00:24 UTC, meddelande “Set Meta Ofcom as current lead story”.
+- **Redaktionell backend:** `folktribunalen-editorial`, ID `srv-dblq2r0n74is73cchqh0`, status ej suspenderad, auto-deploy från `main`. Senaste Live-deploy: `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- **Postgres:** `folktribunalen-db`, ID `dpg-dblq2fqfngtc73c0h9gg-a`, status **suspended**, suspender `billing`, plan free, `expiresAt=2026-12-04T21:18:55Z`, `ipAllowList=[]`. Databasen är alltså inte längre `available`; faktiska Render-metadata visar suspendering efter utgångstid. Ingen DB-anslutning eller skrivning har gjorts.
+- **Publik route-test:** 5 december 03:09 EET, curl mot startsidan, AI-artikelns hash-route och backend `/api/health`: alla DNS-fel “Could not resolve host”, HTTP 000, curl exit 6. Ingen aktuell HTTP-status eller sidtext kan fastställas.
+- **Route-/innehållshistorik:** senaste tidigare faktiska HTTP-kontroll 1 december: startsida 200; AI-route 200 men fel Meta/Ofcom-rubrik/ingresskombination; backend health 503. Ingen ny LIVE-kontroll har kunnat genomföras.
+- **Render-risk:** båda webbservicetjänsterna är kopplade till auto-deploy från `main`. En framtida dokumentationsmerge till main kan utlösa deployment; ingen sådan merge görs i denna körning.
+
+## Arbetsordning och blockerare
+
+1. Fortsätt faktakontroll och redigering endast i PR #71:s Draft-gren.
+2. Få Postgres återställd genom kontots billing-/planhantering och därefter bekräfta DB-åtkomst via den anslutna adminvägen.
+3. Återställ DNS/HTTP-upplösning och testa backendens health, autentisering och artikelstatus.
+4. Invänta separat chefredaktörsgodkännande som uttryckligen anger commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`.
+5. Efter godkännandet: endast ansluten adminväg; därefter faktisk HTTP-kontroll av status, rubrik, ingress och fulltext.
+6. Huvudspår 3 – Synkronicitetsprotokollet, PR #38 – förblir parkerat tills artikel 2:s godkända version är publicerad och dess publika route kontrollerad LIVE.
+
+## Återkommande hyllning i varje utgåva
+
+Behåll Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-underlaget ska länka till National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks digitala material om Levski's Notebook (https://www.nationallibrary.bg/levski/). Skilj arkivbelagda uppgifter från hyllning och tolkning; inga citat utan kontroll mot originaltext.
+
+---
+
+# Senaste arbetskontroll – 4 december 2026, 02:29 EET
+
+## Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
+
+- **PR #71:** Open / Draft, ej mergad. Aktuell head efter dagens uppdatering: `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`; 68 commits, 2 ändrade filer. GitHub rapporterar `mergeable=true` vid den senaste PR-metadatahämtningen. Ingen rebase/synk har gjorts. Denna version saknar separat chefredaktörsgodkännande. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat versionsbundet godkännande.
+- **Artikeltextcommit:** `c0df083970458113d00448f4104dde689e42d6cf`. Endast ACER-källhänvisningen har preciserats till myndighetens rapportlandningssida och fullständiga 2026-rapport; Europeiska rådets primärmeddelande 18 november har lagts till. Ingen sakuppgift eller publiceringskod ändrades.
+- **Dossiercommit:** `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`. Dossieret har en ny daterad kontrollnotering med faktisk GitHub-, Render-, Postgres- och route-status.
+- **Lombardiet:** ANSA 30 november beskriver minst 60 % av nya datacenters årliga elbehov från förnybara källor; Reuters beskriver upp till 60 % av el som inte produceras på plats. Den officiella II Commission-redogörelsen för PDL 219 är ett tidigare förslag, inte slutlig antagen lagtext. Slutlig lagtext/BURL-publicering/ikraftträdande har inte kunnat fastställas i denna körning. Ingen exakt slutlig procentsats eller rättsverkan ska anges.
+- **EuroHPC:** officiell upphandlingssida står Open. Lot 2: 30 december 2026 kl. 17.00; frågor om Lot 2 senast 9 december; Lot 1: 4 februari 2027 kl. 17.00. Ingen tilldelning eller vinnare har identifierats. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **EU:s elnätsöverenskommelse:** Rådets primärmeddelande 18 november bekräftar att överenskommelsen är preliminär och kräver formellt godkännande samt nationellt införlivande inom 18 månader. Tröskeln över 7 MW avser lokalt deltagande/nyttodelning för förnybara energiprojekt, inte datacenterprioritet. Källa: https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/grids-package-council-and-parliament-agree-to-streamline-permitting-for-a-faster-clean-energy-transition/
+- **ACER:** 2026 års rapport anger elöverföringsinvesteringar €10,4 md (2019) respektive €30,5 md (2025), 22 % årlig försening i gränsöverskridande projekt och cirka €4 md förlorad samhällsekonomisk nytta per års försening. Kostnaderna gäller elsystemet, inte datacenter ensamma. Källa: https://www.acer.europa.eu/monitoring/energy-infrastructure-2026
+
+## Faktisk teknik- och publiceringsstatus
+
+- **Render-workspace:** My Workspace (`tea-dbjt81flk1mc73a82rg0`). Tjänsterna `folktribunalen` (`srv-dblpumgm7kps73bv55e0`) och `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`) listas aktiva/ej suspenderade och auto-deploy från `main`.
+- **Statisk Live-deploy:** `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, avslutad 16 november 2026 00:24:32 UTC; meddelande “Set Meta Ofcom as current lead story”. AI-infrastrukturdeployen `dep-dbt4nouc6qcc73anq15g` (commit `0df0bf37902287b6bab130d727ec1b862a7bb262`) är deaktiverad.
+- **Backend Live-deploy:** `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, avslutad 4 november 2026 21:22:06 UTC.
+- **Postgres:** `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`) är `available`, men `ipAllowList=[]`; free-plan-utgång anges till 4 december 2026 21:18:55 UTC. Ingen anslutning eller skrivning har gjorts i denna kontroll.
+- **Publik route:** direkt curl 4 december 02:29 EET mot startsidan, AI-artikelns hash-route och backend `/api/health` gav DNS-fel `Could not resolve host`, HTTP 000 / exit 6 för samtliga. Ingen aktuell HTTP-status eller sidtext kan fastställas. Senaste tidigare HTTP-kontroll i dossieret är 1 december: startsida 200; AI-route 200 med fel rubrik/ingresskombination; backend health 503. Detta är inte en LIVE-kontroll av den aktuella artikeln.
+- **Adminväg:** frontendens artikeldata är statiska arrayer i `src/app.js`; redaktionell admin kan inte importera PR-fulltext och binda publicering till godkänd commit. Databasvägen är blockerad av tom IP-allowlist. Ingen alternativ publiceringsväg används.
+
+## Återkommande hyllning
+
+- Varje utgåva ska ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och **Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873)**.
+- National Museum Vasil Levski anger färre än 200 dokumentenheter skrivna eller undertecknade av honom, cirka 100 handskrivna brev samt ett handskrivet utkast till program/regler för befrielserörelsen. Nationalbibliotekets projekt ger digitaliserat/faksimilmaterial av hans personliga anteckningsbok från de sista två levnadsåren. Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ · https://www.nationallibrary.bg/levski/ .
+- Arkivbelagda uppgifter ska skiljas från hyllning och tolkning. Inga citat tillskrivs Levski utan kontroll mot originalmanuskript. Den tidigare kontrollerade frontendavvikelsen kvarstår: Vasil Levski saknas i det publika hyllningsblocket på `main`; ingen frontendändring har gjorts.
+
+## Köregel och spärr
+
+PR #71 förblir Draft. PR #38 Synkronicitetsprotokollet är fortsatt parkerad och får inte aktiveras. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts. Nästa huvudartikel får inte starta förrän exakt aktuell PR #71-commit har separat chefredaktörsgodkännande, gått via ansluten adminväg och den publika route:n därefter har kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+---
+
+## Senaste arbetskontroll – 3 december 2026, 03:06 EET
+
+### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
+
+- **PR #71:** Open/Draft, 66 commits, två ändrade filer. Aktuell head efter dagens artikel- och dossieruppdatering: `e08fd4dca2e1874b27eac20450554d3a9c82d02c`. GitHub anger `mergeable=true` efter den senaste hämtningen; PR:n är fortsatt Draft och har inte mergats.
+- **Artikeltextcommit:** `bdd6453514d0fdb2fb263493b851a3e74b0565d6`. Den nya ändringen kompletterar Lombardietavsnittet med den officiella II Commission-redogörelsen för PDL 219 och skiljer den från ANSA/Reuters sammanfattningar efter fullmäktigeomröstningen 30 november.
+- **Dossiercommit:** `e08fd4dca2e1874b27eac20450554d3a9c82d02c`. Dossieret dokumenterar den nya primärkällan, rättsliga skillnaden, Render-/databasstatus och route-test.
+- **Versionsbundet godkännande:** Endast den äldre committen `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat separat chefredaktörsgodkännande. Varken den tidigare 3-decemberversionen eller den nya committen omfattas. PR #71 ska förbli Draft.
+- **Lombardiet – materiell källskillnad:** Den officiella II Commission-redogörelsen för PDL 219 godkändes 11 november och återlämnades till rådets presidium 19 november. Den beskriver ett förslag där hela den elförbrukning som inte täcks av lokal förnybar egenproduktion ska säkras genom avtal om förnybar el med överförda och annullerade ursprungsgarantier; redan påbörjade förfaranden föreslås undantagna. ANSA 30 november beskriver minst 60 procent av årligt elbehov; Reuters beskriver upp till 60 procent av el som inte produceras på plats. Kommissionsredogörelsen är inte den slutliga text som fullmäktige antog 30 november. Slutlig antagen lag, promulgation, BURL-publicering och ikraftträdande har inte hämtats. Artikel och dossier anger därför ingen fastställd procentsats eller rättsverkan. Officiell redogörelse: https://www.consiglio.regione.lombardia.it/wps/RLCRLServiceIntegrator/jsp/gea/AllegatoGEA.jsp?url=%2Fs%2Fcrl%2Fd%2Fd%2Fworkspace%2FSpacesStore%2F6deea0f5-4276-4e95-a93d-f84590476a6e%2FPDL_219_Relazione.pdf
+- **EuroHPC:** Officiell upphandlingssida kontrollerad 3 december, status Open. Lot 2: 30 december 2026 kl. 17.00; Lot 1: 4 februari 2027 kl. 17.00; frågor om Lot 2 senast 9 december. Gamla utkast och anbud måste återskapas via de nya länkarna. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en . Agence Europe 27 november bekräftar Lot 2-förlängningen: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december .
+- **Render – tjänster:** Workspace My Workspace (`tea-dbjt81flk1mc73a82rg0`) kontrollerad 3 december. Statisk `folktribunalen` och backend `folktribunalen-editorial` är aktiva/ej suspenderade och auto-deployar från `main`. Backendens tjänste-IP-allowlist är `0.0.0.0/0`; detta ska inte förväxlas med databasens separata allowlist.
+- **Render – faktiska deploymentposter:** Statisk tjänst senaste Live är `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 2026 00:24:32 UTC; commitmeddelandet är “Set Meta Ofcom as current lead story”. Den tidigare AI-infrastrukturdeploymenten `dep-dbt4nouc6qcc73anq15g`, commit `0df0bf37902287b6bab130d727ec1b862a7bb262`, deaktiverades 16 november 00:24:32 UTC. Backendens senaste Live är `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, färdig 4 november 21:22:06 UTC. Inga nya deployer har utlösts.
+- **Postgres:** `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`) har status `available`, men `ipAllowList=[]`; utgångstid 4 december 2026 21:18:55 UTC. Read-only `SELECT 1` nekades 3 december med explicit besked att tom allowlist blockerar den hostade Render MCP-anslutningen. Ingen DB-ändring gjordes.
+- **Publik route:** Curl-test 3 december ca 03:06 EET mot startsida, AI-artikelns hash-route och backend `/api/health` gav DNS-fel `Could not resolve host`, exit code 6 för samtliga. Webbläsaröppningarna av samma tre URL:er var otillgängliga. Ingen aktuell HTTP-status eller sidtext erhölls. Senaste tidigare faktiska HTTP-resultat i dossieret är 1 december: startsida HTTP 200; AI-route HTTP 200 men Meta/Ofcom-rubrik och underrubrik över AI-infrastruktur-ingress/brödtext; backend health HTTP 503. Det är inte en godkänd LIVE-kontroll.
+- **Publiceringsarkitektur:** Frontendens artikeldata ligger i statiska arrayer i `src/app.js`; admin kan inte importera PR-fulltext och binda publiceringsbeslutet till exakt godkänd commit. Databasvägen är blockerad av tom IP-allowlist. Ingen alternativ publiceringsväg ska användas.
+- **Review-kontroll:** PR #71:s GitHub review-submission-lista är tom och inline review threads-listan är tom. PR #71 är Draft; ingen återställning behövdes.
+- **PR #73:** Open/Draft på den befintliga dokumentationsgrenen. Aktuell head och mergeability redovisas i PR-metadata; masterplanens statusnotering ska inte användas som ersättning för en ny PR-kontroll.
+
+### Återkommande hyllning – faktisk frontendavvikelse
+
+- Hämtad `src/app.js` på `main` har tidigare kontrollerats: det publika hyllningsblocket innehåller fem namn (Gutenberg, Linné, Voltaire, Sankta Paraskevi och Sankt Charbel) samt en platshållare för ett sjätte namn. Vasil Levski saknas i den faktiska frontendtexten.
+- Identiteten Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873) och arkivunderlaget är dokumenterade genom National Museum Vasil Levski och Bulgariens nationalbibliotek: https://vlevskimuseum-bg.org/en/documentary-heritage/ · https://www.nationallibrary.bg/levski/ .
+- Ingen frontendändring har gjorts; rättelsen kräver separat godkännande och får inte införas i artikel-PR:n.
+
+### Publiceringsspärr och arbetsordning
+
+Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts. PR #38 Synkronicitetsprotokollet förblir parkerad. Nästa huvudartikel får inte starta förrän artikel 2 har separat godkännande av exakt aktuell commit, publicerats via ansluten adminväg och kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+---
+
+## Senaste arbetskontroll – 2 december 2026, 03:09 EET
+
+### Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
+- PR #71 är Open/Draft. Efter dagens ändringar: PR-head 39e1ff56d9342651e934b8efff57e639b674a0dd, 62 commits, två ändrade filer. Artikeltextcommit 027ce7309b312f737232bf0012ba3cfae77add42; dossieret har separat uppdaterats i samma Draft-gren. Inget separat versionsbundet chefredaktörsgodkännande finns för den aktuella revisionen.
+- Lombardiet: ANSA beskriver minst 60 procent av nya datacenters årliga elbehov från förnybara källor; Reuters beskriver upp till 60 procent av elen som inte produceras på plats via avtal om förnybar el. Slutlig lagtext/BURL-publicering saknas; artikeltexten återger nu båda beskrivningarna och markerar skillnaden. Inget ikraftträdandedatum anges.
+- EuroHPC: Agence Europe 27 november bekräftar Lot 2 30 december 2026 och Lot 1 4 februari 2027. Officiell upphandlingssida styrande. Ingen tilldelning har identifierats.
+- Publik route: dokumenterad kontroll 1 december ca 08:15 EET: startsida 200; AI-artikelroute 200 men Meta/Ofcom-rubrik och underrubrik med AI-ingress/brödtext; backend /api/health 503. Ny curl-kontroll 2 december gav DNS-upplösningsfel (exit 6) för alla tre URL:er. Ingen LIVE-verifiering.
+- Render: listning 2 december visar statisk webbplats och backend aktiva/ej suspenderade, auto-deploy från main. Backend IP-allowlist 0.0.0.0/0; Postgres available men ipAllowList=[] och utgång 4 december 2026 21:18:55 UTC.
+- PR-spärr: PR #71 (head 39e1ff56d9342651e934b8efff57e639b674a0dd) och #73 ska förbli Open/Draft. Inget versionsbundet godkännande av dagens revision. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
+- Nästa steg: hämta slutlig Lombardiet-lagtext/BURL, kontrollera ny PR-head och fortsätt projektens primärkälle- och faktakontroll. Publicering först efter separat godkännande av exakt aktuell commit och via ansluten adminväg; därefter HTTP-status, korrekt rubrik, ingress och fulltext. PR #38 förblir parkerad.
 
 ## Aktiva huvudspår
 
-| Nr | Spår | Egen artikel / arbetstitel | Artikeltyp | Status 18 nov 2026 |
+| Nr | Spår | Egen artikel / arbetstitel | Artikeltyp | Status / senaste kontroll |
 |---|---|---|---|---|
 | 1 | **Palantir och den offentliga makten** | Palantir och den offentliga makten – NHS som stresstest för datakontroll | Granskning | **PUBLICERAD LIVE.** PR #55 mergad; publik route HTTP 200 kontrollerad 13 nov. Daterat NHS-tillägg från 12 nov förbereds separat efter avslutad spår-2-cykel. |
-| 2 | **Vem bygger Europas AI-datacenter?** | Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen? | Undersökande granskning | **Basversion godkänd och PR #64 mergad; PR #71 är öppen för redaktionell granskning.** Den aktuella versionen innehåller uppdateringar om Nscale/Statnett, NVE:s spillvärmeärende och AI Gigafactory Northern. Nytt separat chefredaktörsgodkännande krävs. Ingen LIVE-kontroll; route-mismatch kvarstår och Render/adminstatus är inte nykontrollerad. |
+| 2 | **Vem bygger Europas AI-datacenter?** | Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen? | Undersökande granskning | **PR #71 Open/Draft, aktuell head `1a5b802932e3a50d755519045ed0ec970a8308fc`, 40 commits, två filer; 53 primärkällor och 27 oberoende/kompletterande rapporteringskällor.** Chefredaktören har uttryckligen godkänt endast den tidigare versionen `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` (50 primärkällor/24 oberoende källor). Fyra senare commits, inklusive EU:s elnätsöverenskommelse och Terna 108/2 GW-avsnitt, omfattas inte av godkännandet. Ingen merge eller LIVE-publicering. DB-allowlist, DNS och den statiska frontendens uteblivna DB-koppling blockerar publicering via nuvarande adminväg. Huvudspår 3 förblir parkerat. |
 | 3 | **Synkronicitetsprotokollet** | Synkronicitet i algoritmernas spegel – mellan mening och mekanism | Metod/essä | PR #38 öppen Draft. Komplett första granskningsutkast; kräver reproducerbara observationer, alternativa hypoteser, felkällor och tydlig gräns mellan sammanträffande och kausalitet. Nästa huvudartikel först efter spår 2:s LIVE-kontroll. |
 | 4 | **Sofia – staden under staden** | Sofia före Sofia: stadens arkeologiska och religiösa lager | Kulturhistorisk granskning | PR #8 öppen Draft och delutkast. Huvudartikeln behöver musei-/utställningsmaterial och byggnadsarkeologi. Samuils gravtradition ska hållas vid Sankt Achilleios vid Prespasjön; flytta den inte till Sankt Sofia i Sofia utan belägg. |
 | 5 | **Europas strategiska råvaror** | Urbergsskölden: Europas råvarusuveränitet, avfall och energiberoende | Granskning | PR #34 och #51 öppna Draft; PR #65 om Kazakstans tungstenprojekt öppet Draft. Skilj CRMA-status, fyndighet, resurs, reserv, tillstånd, finansiering, nätanslutning och faktisk produktion. |
@@ -65,7 +190,7 @@ FOLKTRIBUNALEN är en flerområdesredaktion, inte en breaking-news-feed. Hormuz 
 
 ### Övriga portföljspår och parkerade ärenden
 
-- **Frölunda – ortnamnshistoria:** börja i originalbelägget **Frølanda 1436** och följ formerna genom 1500-talet, 1550 års Frölunda och 1886 års Västra-tillägg. Isofs tolkning är standardutgångspunkt: frö i betydelsen fruktbar/frodig + land, med senare -lunda-utveckling. Jämför Frösön, Fröslunda, Frösåker och Fröseke. Håll Västra och Östra Frölunda åtskilda; Frølvnda 1402 är ett separat belägg. 1313 får bara nämnas som möjlig parallell om identifikationen kan styrkas. Gudad namnshypotes får inte användas som slutsats utan originalkällestöd.
+- **Frölunda – ortnamnshistoria:** PR #74 Open/Draft (researchpaket 19 nov, 10 filer, 425 tillägg; 3 Frölunda-evidensnoter, 4 Hormuz-noter, 1 GAS HUSKY-not och daglig logg). Paketet skiljer Västra Frölunda/Frølanda 1436 från Östra Frölunda/Frølvnda songh 1402; originalbrev, 1550 års jordebok och de två 1313-hänvisningarna återstår att kontrollera. Kandidat för senare artikel, inte aktiv huvudartikel. Börja i originalbelägget **Frølanda 1436** och följ formerna genom 1500-talet, 1550 års Frölunda och 1886 års Västra-tillägg. Isofs tolkning är standardutgångspunkt: frö i betydelsen fruktbar/frodig + land, med senare -lunda-utveckling. Jämför Frösön, Fröslunda, Frösåker och Fröseke. Håll Västra och Östra Frölunda åtskilda; Frølvnda 1402 är ett separat belägg. 1313 får bara nämnas som möjlig parallell om identifikationen kan styrkas. Gudad namnshypotes får inte användas som slutsats utan originalkällestöd.
 - **Cypern:** egen kulturhistorisk serie med Palaipafos och övergången från lokala fruktbarhetskulter till Afroditekulten; Geroskipou/Hieros Kipos; Asklepieion i Nea Pafos; Kungagravarna; och Commandaria. Pröva varje samband mot arkeologiska och textuella belägg; förutsätt inte obruten kultkontinuitet.
 - **Varna och Svartahavsområdet:** separat regional bevakning om historia, kulturarv, stadsmiljö, kyrkor och regional utveckling. Koppla till Sofia och Svartahavsserien utan att slå ihop separata artiklar.
 - **Framtid och teknik:** AI, infrastruktur, samhällsförändring, framtidsscenarier och teknikens konsekvenser ska vara ett eget återkommande spår, inte bara reaktioner på dagsnyheter.
@@ -74,15 +199,35 @@ FOLKTRIBUNALEN är en flerområdesredaktion, inte en breaking-news-feed. Hormuz 
 
 
 - **Religion, folk och tradition – researchbank:** PR #69 innehåller Skaga-kapellpaketet och separata evidensnoter. Dessa är källunderlag, inte en andra aktiv huvudartikel. Skaga del 1 kräver fortsatt originalarkivkontroll innan komplett artikel kan läggas i godkännandekön.
+## Nyhetsuppdatering – 23 november 2026
+
+### Hormuz och sjöfarten
+UKMTO Advisory 217-26, daterad 22 november kl. 14:25 UTC, beskriver en rapporterad incident mellan en tanker och militära styrkor i Omanbukten. Den är klassificerad som **Advisory**, inte Attack, och innehåller ingen uppgift om träff, projektil, skada, personskada eller miljöpåverkan. Håll den separat från UKMTO 214–216 nära Khasab den 20–21 november; 215/216 kan avse samma tanker och ska inte räknas som två säkert identifierade fartyg.  
+Källa: https://www.ukmto.org/-/media/ukmto/products/20261122_ukmto_-advisory_217-26.pdf
+
+### Maktförskjutningen i USA:s kongress
+Efter Chuck Hubbards seger över Virginia Foxx i North Carolinas femte distrikt har demokraterna säkrat minst **258 av 435 platser** i representanthuset; fyra valkretsar återstår att kalla. Den inkommande senatsmajoriteten är **56–44**. Den 120:e kongressen tillträder 3 januari 2027; den sittande 119:e kongressen behåller sina nuvarande mandat fram till dess. H.R. 2347, as amended med BAAJA/SA 6883, passerade senaten 62–33 den 19 november men är ännu inte lag och väntar på representanthusets behandling.  
+Källor: https://apnews.com/article/721096a4d9ba2cd68683692361798cdb · https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/ · https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm
+
+### Palantir – Q3, DOJ och Karps Form 144
+Q3 2026 redovisade 2,313 miljarder USD i intäkter, 984 miljoner USD i USA:s kommersiella intäkter, 953 miljoner USD från amerikanska myndighetskunder och 4,9 miljarder USD i RPO. DOJ:s åtal mot Igor D’iu är en separat säkerhetshändelse; DOJ namnger inte Palantir i pressmeddelandet, medan Reuters identifierar bolaget. Den 20 november lämnade Alexander Karp dessutom in en Form 144 om en **föreslagen** försäljning av 585 000 aktier, med ett angivet sammanlagt marknadsvärde på 85 900 756,50 USD. Form 144 visar en föreslagen försäljning, inte att affären genomförts.  
+Källor: https://www.sec.gov/Archives/edgar/data/1321655/000195004726011411/xsl144X01/primary_doc.xml · https://www.reuters.com/legal/litigation/us-department-of-justice-charges-russian-targeting-palantir-foreign-agent-2026-11-18/ · https://investors.palantir.com/files/2026%20Q3%20PLTR%2010-Q.pdf
+
+### Svenska Gripen över Polen
+Försvarsmakten bekräftar en flera timmar lång insats natten till 20 november med svenska Gripen, polska F-16 och nederländskt tankflyg. Polens försvarsministerium redovisar tre nedfallsplatser och att en Ch-101 identifierats vid Nowy Lipowiec. Polens operativa befälhavare uppger i Rzeczpospolita att CAOC Uedem utfärdat ett villkorat eldtillstånd; en svensk pilot försökte följa ett objekt som preliminärt bedömdes vara en Kh-101 men avlossade inget skott eftersom positiv identifiering inte kunde göras i det svåra vädret. Det senare är en attribuerad uppgift från befälhavaren genom sekundär rapportering, inte en detalj i Försvarsmaktens svenska pressmeddelande.  
+Källor: https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-jas-gripen-in-allied-air-defence-operations-over-poland-3479554 · https://www.gov.pl/web/obrona-narodowa/wicepremier-w-kosiniak-kamysz-o-naruszeniu-polskiej-przestrzeni-powietrznej · https://www.rp.pl/konflikty-zbrojne/art45521881-pilot-mial-zgode-nato-na-zestrzelenie-rosyjskiego-pocisku-wiadomo-dlaczego-nie-strzelil
+
+**Samlad status:** uppgifterna ovan är daterade bevakningsuppdateringar och evidensnoter. De är inte nya huvudartiklar och ändrar inte den fastställda huvudartikelordningen.
+
 ## Aktuella nyhetsspår
 
-| Spår | Artikelvinkel | Status 17 nov 2026 |
+| Spår | Artikelvinkel | Status 17 nov 2026 (historisk ögonblicksbild) |
 |---|---|---|
 | **Hormuz och sjöfarten** | Hormuz: två UKMTO-varningar, separata minepåståenden och en växande energirisk | IMO:s officiella pressbriefing 11 nov anger **mer än 130 verifierade attacker** och minst 25 döda sjömän sedan 28 feb. En FN-briefing 14 nov, återgiven av Al Jazeera, anger att IMO följde **136 säkerhetsincidenter** 1 mar–11 nov, varav 35 i oktober och 10 i november; behåll skillnaden mellan IMO:s offentliga formulering “attacker” och den senare rapporterade incidenträkningen “incidenter”. UKMTO Warning 207-26 (16 nov 05:58 UTC): utgående tanker rapporterad träffad av okänd projektil, maskinrumsbrand, besättningen redovisad. Warning 208-26 (16 nov 19:00 UTC): separat tredjepartsrapport om tanker 7 nautiska mil norr om Khasab, obrukbart fartyg och maskinrumsbrand, besättningen uppgavs säker. Iranska flottans separata minepåståenden är inte oberoende bekräftade och får inte kopplas till UKMTO-varningarna utan belägg. Al Jazeera 17 nov rapporterar även drönarlarm vid Khor Mor i irakiska Kurdistan; ingen omedelbar träff eller skada rapporterades från den senaste överflygningen. PR #69 innehåller tre separata Hormuz-evidensnoter. Källor: https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-secretary-general-calls-for-enforcement-of-maritime-rules.aspx · https://www.ukmto.org/-/media/ukmto/products/20261116-ukmto_warning_207-26.pdf · https://www.ukmto.org/-/media/ukmto/products/20261116-ukmto_warning_208-26.pdf · https://www.aljazeera.com/news/2026/11/17/tankers-hit-in-strait-of-hormuz-as-drone-raises-alarm-at-iraq-gas-field |
 | **Svarta havet / Varna** | BETUL 8 sjönk i Bulgariens ekonomiska zon | 16 nov kapsejsade/sjönk BETUL 8 cirka 40 nautiska mil från Kap Kaliakra med 3 000 ton vete ombord. Bulgariens transportministerium uppgav att samtliga 12 turkiska besättningsmedlemmar räddades. Reuters hänvisar till maritima säkerhetskällor för uppgiften om sjödrönare; ansvarig aktör och exakt angreppsmetod är inte fastställda i den officiella bulgariska information som kontrollerats. PR #69 har separat evidensnot. Håll händelsen åtskild från Sulina-incidenterna 13–14 nov. Källa: https://www.reuters.com/world/cargo-ship-sinking-black-sea-off-bulgaria-says-transport-ministry-2026-11-16/ |
 | **Maktförskjutningen i USA:s kongress** | Demokraterna tar båda kamrarna – men maktskiftet sker först i januari | AP har kallat Demokraternas seger i både representanthuset och senaten i mellanårsvalet 3 nov. Reuters återgav 11 nov en preliminär fördelning på 55–44 i senaten med en plats olöst och 254–168 i representanthuset med 13 lopp ännu ej avgjorda. Den sittande 119:e kongressen arbetar fortfarande: Reuters rapporterade 17 nov att den republikanskt ledda senaten bekräftade Daniel Domenico till 10th Circuit med 51–46. Senatens H.R. 2347-omröstningar 9–10 nov (73–25 och 62–21) var procedursteg, inte slutligt antagande av BAAJA. Källor: https://apnews.com/article/f126e12e05b579a327b98481c0ae2226 · https://www.reuters.com/world/us/democrat-scott-colom-defeats-incumbent-cindy-hyde-smith-cnn-projects-2026-11-11/ · https://www.reuters.com/legal/government/us-senate-elevates-judge-appointed-in-trumps-first-term-to-appeals-court-2026-11-17/ · https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00258.htm |
 | **Palantirs kvartalsrapport** | Q3: snabb tillväxt, USA-koncentration och offentliga kontrakt | SEC:s Form 10-Q för kvartalet till 30 sep lämnades in 3 nov. Intäkterna var 2,313 md USD mot 1,181 md USD motsvarande kvartal 2025 (+96 %). USA stod för 1,937 md USD (cirka 84 %) och övriga marknader 376 MUSD. Bolagets Q3-kommunikation anger USA:s kommersiella intäkter 984 MUSD och USA:s myndighetsintäkter 953 MUSD. Siffrorna är bolagsrapporterade; bevaka kundkoncentration, kontraktens faktiska leverans och offentlig sektors beroende. Källor: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm · https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/ |
-| **Europas AI-infrastruktur** | Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen? | PR #71 är öppen för redaktionell granskning. Uniper anger cirka 700 MW säkrad nätkapacitet i projekt under avancerad utveckling, inte driftsatt effekt. EBRD:s rapport anger 485 TWh global datacenterförbrukning 2025 och att USA/Kina väntas stå för 78 % av kapacitetsökningen. E24 rapporterade 17 nov att åtta norska projekt med 623,8 MW får fortsätta genom tekniska steg; Nscale Narvik 115 av ursprungligen 230 MW. NVE:s spillvärmeanalys har mottagits men Nscale:s klagomål behandlas. Telia meddelade 16 nov att AI Gigafactory Northern avser att lämna anbud; ingen tilldelning eller svensk plats är fastställd. PR #71 kräver nytt separat chefredaktörsgodkännande. Källor: https://www.uniper.energy/system/files/2026-11/Uniper_Capital%20Markets%20Day%20Presentation_November_2026.pdf · https://www.ebrd.com/home/news-and-events/publications/economics/transition-reports/transition-report-2026-27/chapters.html · https://e24.no/naeringsliv/i/0vE68o/nscale-prosjekt-slipper-stroemfrys · https://www.nve.no/nytt-fra-nve/nyheter-energi/nve-gir-nscale-varsel-om-tvangsmulkt/ · https://press.telia.se/news/telia-och-europeiska-teknikledare-bildar-ai-gigafactory-northern-med-sikte-paa-en-ny-saeker-ai-infrastruktur-515055 |
+| **Europas AI-infrastruktur** | Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen? | PR #71 är Open/Draft, aktuell commit `ef997a8361fecdaf14af63972f2813f1a0a6a2ea`. 19 nov-kontrollen har lagt till Sveriges bemyndigande om upp till 50 miljoner euro och skiljt den statliga noden från AI Gigafactory Northerns ännu ej valda svenska plats. Norgeavsnittet skiljer regeringens 800 MW från E24:s 868 MW och noterar E24:s avrundning av Lefdal 63/63,8 MW. EuroHPC är fortsatt Open; NVE:s senaste offentliga status är ännu inte slutligt avgjord. Ingen tilldelning eller svensk plats är fastställd. PR #71 kräver separat godkännande av exakt commit. Källor: https://www.uniper.energy/system/files/2026-11/Uniper_Capital%20Markets%20Day%20Presentation_November_2026.pdf · https://www.ebrd.com/home/news-and-events/publications/economics/transition-reports/transition-report-2026-27/chapters.html · https://e24.no/naeringsliv/i/0vE68o/nscale-prosjekt-slipper-stroemfrys · https://www.nve.no/nytt-fra-nve/nyheter-energi/nve-gir-nscale-varsel-om-tvangsmulkt/ · https://press.telia.se/news/telia-och-europeiska-teknikledare-bildar-ai-gigafactory-northern-med-sikte-paa-en-ny-saeker-ai-infrastruktur-515055 |
 | **Svenska Gripen över Polen** | Fyra timmar över Polen – Gripens uppdrag, tankflyget och Natos luftförsvar | Senaste enskilda patrulluppgift är 3 nov: Polska generalstaben uppgav över fyra timmars patrull-/skyddsuppdrag med tankflyg AA-332 MMF19; antal Gripen offentliggjordes inte. Sveriges regeringsbesked 30 sep anger att insatsen startade i oktober och att flygplanen huvudsakligen baseras i Sverige med en mindre framskjuten närvaro i Polen. Patriotinsatsen från december är separat. Ingen ny specifik patrullhändelse har identifierats 17 nov. Källor: https://www.government.se/press-releases/2026/09/sweden-to-provide-combat-aircraft-for-nato-operation-in-poland/ · https://defence24.pl/sily-zbrojne/tej-nocy-szwedzi-chronili-polskie-niebo-wspieral-je-tankowiec-nato |
 | **Meta/Ofcom och Genève/autonoma vapen** | Två separata publiceringsavvikelser | PR #56 och PR #66 är mergade, men ingen separat artikelbunden LIVE-godkännandehandling har påträffats. Meta/Ofcom finns i senaste Render-deployens förstasida; Genève finns i senare main-commits men inte i senaste kontrollerade live-deploy. Båda kräver chefredaktörens uttryckliga beslut om fortsatt publicering eller tillbakadragande. |
 ## Återkommande hyllning i varje utgåva
@@ -96,8 +241,8 @@ FOLKTRIBUNALEN är en flerområdesredaktion, inte en breaking-news-feed. Hormuz 
 
 ## Nästa arbetsordning
 
-1. **Huvudspår 2 fortsätter som enda aktiva huvudartikel.** PR #71 har komplett text och faktaläget 18 november omfattar Uniper/EBRD, E24:s norska projektlista, NVE/Nscale:s spillvärmeärende och AI Gigafactory Northern. Den reviderade versionen måste få ett separat uttryckligt chefredaktörsgodkännande.
-2. **Publiceringsvägen:** återställ säker Postgres-åtkomst via lokal Render MCP eller en uttryckligen betrodd klient-IP i Networking. Den aktuella databasen är tillgänglig, men ipAllowList är tom och den hostade Render MCP-anslutningen nekas. Testa därefter backendens health, autentisering och artikelstatusflöde.
+1. **Huvudspår 2 fortsätter som enda aktiva huvudartikel.** PR #71 har en komplett, rensad artikeltext och separat dossier med faktaläge 19 november: Sverige/EuroHPC, Norge/E24, NVE/Nscale, AI Gigafactory Northern, BNEF, Uniper och EBRD. Exakt commit `ef997a8361fecdaf14af63972f2813f1a0a6a2ea` väntar på separat uttryckligt chefredaktörsgodkännande.
+2. **Publiceringsvägen:** Render-arbetsytan är identifierad och tjänsterna/deployhistoriken är lästa. Databasen är `available` men `ipAllowList=[]`; read-only `SELECT 1` nekas av den hostade Render MCP-anslutningen. Fortsätt med lokal Render MCP eller en uttryckligen betrodd klient-IP. Adminens health/login/article-status är ännu inte testad end-to-end.
 3. **Frontendavvikelsen:** rätta kort-/slug-mismatchen för AI-artikeln via kontrollerad redaktionell ändring. Meta/Ofcom och Genève/autonoma vapen förblir separata publiceringsärenden tills chefredaktören avgör deras status.
 4. **Efter godkännande:** publicera den godkända PR #71-versionen via redaktionens admin, invänta Render och kontrollera faktisk publik route med HTTP-status samt korrekt rubrik, ingress, fulltext och källor. Ingen nästa huvudartikel före denna kontroll.
 5. **Nästa huvudartikel:** först när huvudspår 2 visas korrekt LIVE öppnas huvudspår 3 – Synkronicitetsprotokollet, PR #38. Därefter följer huvudspår 4–9 i fastställd ordning.
@@ -377,3 +522,737 @@ Tre parallella researchbankar har nu påbörjats utan att öppna en andra aktiv 
 - Frontendens kort-/slug-mismatch kvarstår i `src/app.js`: `europas-ai-infrastruktur` visar fortfarande Meta/Ofcom-rubrik och ingress medan artikelkroppen under sluggen är AI-infrastrukturtexten. Ingen frontendkod har ändrats.
 - Denna uppdatering gäller masterplan och redaktionell status. Ingen artikel har mergats, publicerats eller manuellt driftsatts. En dokumentationscommit på main kan utlösa den tidigare identifierade statiska auto-deployen; Render-resultatet är inte kontrollerat.
 - Nästa steg är att få Render-arbetsytan bekräftad, fortsätta faktakontrollen av PR #71 och invänta separat chefredaktörsgodkännande av just den aktuella versionen. Ingen nästa huvudartikel före faktisk LIVE-kontroll.
+
+
+
+## Nyhetskontroll – 19 november 2026
+
+### Hormuz och sjöfarten – två separata fartygshändelser
+
+- **UKMTO Warning 211-26, incidentdatum 17 november:** UKMTO anger en tanker 13 nautiska mil norr om Khasab som träffad av en okänd projektil. Brand ombord hade släckts; sökandet efter en saknad besättningsmedlem pågick. Fartygsskador och miljöpåverkan var ännu inte bedömda. UKMTO namnger inte fartyget. Primärkälla: https://www.ukmto.org/-/media/ukmto/products/20261118-ukmto_warning_211.pdf
+- **ADNOC L&S, 17 november:** bolaget uppgav 18 november att ett av dess fartyg angripits, med en saknad och elva skadade besättningsmedlemmar; övriga hade evakuerats. Reuters återger bolagets besked och UKMTO:s separata varning. Seatrade och Riviera, med hänvisning till Vanguard, identifierar fartyget som Navig8 Messi; den identifieringen ska tillskrivas dessa källor, inte UKMTO eller ADNOC, som inte namngav fartyget i de kontrollerade beskeden. Källor: https://www.reuters.com/world/middle-east/uaes-adnoc-ls-says-one-crew-member-missing-after-attack-on-its-vessel-hormuz-2026-11-18/ · https://www.seatrade-maritime.com/security/one-missing-11-injured-in-attack-on-adnoc-tanker-in-hormuz · https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615
+- **Tara Gas är en separat händelse:** LPG-tankern träffades den 16 november och övergavs efter upprepade angrepp. Reuters rapporterade 18 november att Oman hade räddat 24 personer och sökte efter en saknad; brandbekämpning pågick. Indien uppgav att två besättningsmedlemmar vårdades på sjukhus. Blanda inte samman Tara Gas med ADNOC-fartyget/Navig8 Messi eller räkna en händelse två gånger. Källa: https://www.reuters.com/world/middle-east/uaes-adnoc-l-s-says-one-crew-member-missing-after-attack-on-its-vessel-hormuz-2026-11-18/
+- **Senaste kontroll:** sökning efter en ny UKMTO-varning daterad 19 november gav ingen ny officiell träff. Detta betyder inte att ingen incident inträffat; bevakningen fortsätter. Iranska partsuppgifter om minor eller andra fartygsbränder ska hållas åtskilda från UKMTO:s rapporterade incidenter tills oberoende identifiering finns.
+
+### USA:s kongress – mandatförskjutning, inte omedelbart maktskifte
+
+- Reuters rapporterade 18 november att Mary Peltola vunnit Alaskas senatsval, vilket gav Demokraterna nio vunna republikanska senatsplatser och en kommande majoritet på 56–44. Reuters anger att detta kombinerat med segern i representanthuset bäddar för två år av möjlig låsning mot president Donald Trump. Källa: https://www.reuters.com/world/us/democrat-peltola-wins-alaska-securing-56-44-us-senate-majority-2026-11-18/
+- AP anger att Demokraterna återtagit representanthuset och hade plockat 42 mandat vid artikelns publicering. AP anger också att senatens 56–44-fördelning gäller när den nya kongressen börjar i januari. Källa: https://apnews.com/article/senate-democrat-flip-alaska-aa623c1c32cb493c21633a1a6a140578
+- Redaktionell precision: skilj valresultat och kommande majoritet från den sittande 119:e kongressens mandatfördelning före den nya kongressens tillträde. Använd inte 56–44 som om det redan vore den sittande senatens aktuella mandatfördelning.
+
+### Palantir Q3 2026 – SEC-rapporten ger en mer nyanserad bild
+
+- Palantirs Form 10-Q för kvartalet till 30 september 2026 finns i bolagets investerarportal. Q3-intäkter: 2,313 miljarder USD, +96 procent år/år. Niomånadersintäkter: 5,881 miljarder USD, +92 procent.
+- Geografi: USA 1,937 miljarder USD (84 procent) av Q3-intäkterna; övriga världen 376,2 miljoner USD (16 procent). Segment: Q3 government revenue 1,1455 miljarder USD och commercial revenue 1,1679 miljarder USD. U.S. government revenue var 953 miljoner USD och U.S. commercial revenue 984 miljoner USD. Var tydlig med skillnaden mellan totala segment och USA-delarna.
+- Q3 GAAP-nettoresultat hänförligt till stamaktieägare var 1,128 miljarder USD; bruttomarginalen var 83 procent. Kvarvarande prestationsåtaganden (RPO) var 4,9 miljarder USD, varav bolaget väntade sig redovisa cirka 44 procent inom 12 månader och 37 procent under de följande 13–36 månaderna.
+- Under de första nio månaderna kom 51 procent av intäkterna från myndighetskunder och 49 procent från kommersiella kunder. Bolaget uppger att många kontrakt kan sägas upp av kunden med mindre än tolv månaders varsel; RPO ska därför inte beskrivas som en ovillkorlig garanti för framtida intäkter.
+- Bolaget redovisar i genomsnitt 146 miljoner USD i intäkter från sina 20 största kunder under rullande tolv månader, upp 76 procent år/år. Detta är ett genomsnitt, inte en redovisad andel av total omsättning.
+- Primärkälla: Palantir Form 10-Q, kvartalet avslutat 30 september 2026: https://investors.palantir.com/files/2026%20Q3%20PLTR%2010-Q.pdf. Kvartalsresultat och bolagets presentation finns även på https://investors.palantir.com/financials/quarterly-results. Använd SEC-rapporten för rapporterade siffror och märk bolagets egna definitioner.
+
+### Europas AI-infrastruktur – status efter 18 november
+
+- DataCenter Norway uppdaterade sitt register 18 november och sammanfattar Statnetts beslut från 9 november: tillfälligt stopp för nya kapacitetsreservationer till datacenter till senast 1 augusti 2027 samt paus i vissa tekniska godkännanden. Detta är en daterad återgivning av beslutet, inte ett nytt beslut den 18 november. Källa: https://www.datacenternorway.no/news/energy-power/statnett-pauses-new-grid-reservations-for-data-centres-until-august-2027/
+- E24:s granskning anger åtta projekt med sammanlagt 623,8 MW som får fortsätta genom tekniska steg; Nscale Narvik uppges få gå vidare med 115 MW av önskade 230 MW. Detta är inte driftsatt kapacitet. Källa: https://e24.no/naeringsliv/i/0vE68o/nscale-prosjekt-slipper-stroemfrys
+- Financial Times rapporterade 16 november att Uniper närmar sig ett första platsavtal och har samtal om två ytterligare platser; bolaget anger cirka 700 MW säkrad nätkapacitet i tio identifierade projektområden. Inget undertecknat avtal har hämtats i denna kontroll. Källa: https://www.ft.com/content/74756c50-cedb-4ff9-9cad-43abd5b0646d
+- Ingen ny EuroHPC-tilldelning eller fastställd svensk plats för AI Gigafactory Northern har identifierats i denna kontroll. PR #71:s faktaläge 19 november kvarstår; dessa nyhetspunkter ändrar inte artikelns status eller den aktiva artikelordningen.
+
+### Svenska Gripen över Polen
+
+- Polens försvarsministerium bekräftade 30 september att svenska Gripen skulle delta i NATO Air Policing över Polen från oktober: https://www.gov.pl/web/obrona-narodowa/szwedzkie-mysliwce-gripen-wzmocnia-ochrone-polskiego-nieba
+- Den senaste identifierade enskilda patrulluppgiften är fortfarande polska generalstabens uppgift 3 november om mer än fyra timmars patrull-/skyddsuppdrag med tankflyg AA-332 MMF19. Antalet Gripen offentliggjordes inte. Återgivning: https://defence24.pl/sily-zbrojne/tej-nocy-szwedzi-chronili-polskie-niebo-wspieral-je-tankowiec-nato
+- Regeringens besked 6 oktober om att Sverige från december avser att bidra med ett Patriot-luftvärnsförband till skyddet av Natos logistiknav i Polen är ett separat bidrag och får inte beskrivas som en Gripen-händelse: https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/
+- Ingen ny specifik Gripen-patrullhändelse har identifierats i denna kontroll.
+
+### Redaktionell följd
+
+- Nyhetsbevakningen är kompletterande och startar ingen ny huvudartikel.
+- Huvudspår 2 – Europas AI-infrastruktur – är fortsatt enda aktiva huvudartikel i godkännandekön. PR #71:s aktuella version är ef997a8361fecdaf14af63972f2813f1a0a6a2ea och ska ligga i Draft.
+- Huvudspår 3 – Synkronicitetsprotokollet – förblir parkerat tills huvudspår 2 har fått artikelbundet godkännande, gått genom redaktionens adminväg och klarat faktisk LIVE-kontroll.
+- Samtliga nyhetsuppgifter ovan är research-/masterplanstillägg, inte godkända publiceringsartiklar.
+
+
+
+
+## Daily Desk – researchleverans 19 november 2026
+
+### Frölunda – källkedjan bakom två skilda ortnamn
+
+- **PR #74 – Frölunda: källkedja och evidensnoter:** Open/Draft, 10 filer, 425 tillägg, 10 commits före main och 0 bakom vid jämförelsen. Researchpaketet ligger på grenen research/2026-11-19-frolunda-source-chain-run4. Main är oförändrad; ingen merge eller publicering.
+- **Västra Frölunda:** Isof anger Frølanda 1436, med förleden sannolikt dialektordet frö (fruktbar/frodig) och efterleden land; anslutning till -lunda anges redan på 1500-talet. 1550 års fem hemman återges via Göteborgs Stadsmuseums rapport 13 (1999), som hänvisar till Lars Nyström 1967, s. 56. Jordeboken är ännu inte hämtad.
+- **Östra Frölunda:** separat belägg Frølvnda songh 1402 i Kinds härad, med efterleden lund. Detta är inte ett äldre belägg för Västra Frölunda.
+- **1313:** rapporten återger två olika hänvisningar – ”de Frö lundom” som möjligen avser trakten och en separat diplomhandling som möjligen avser en kyrka. De får inte slås ihop eller användas som säker ortnamnsdatering.
+- **Öppna källsteg:** SDHK-nummer och originalbild för 1436; fullständig referens bakom DiplSv.I.125 för 1402; Nyström 1967 s. 32/56/72; 1550 års jordebok; två separata 1313-handlingar; administrativa beslut bakom särskiljningen 1886.
+- **Källor:** Isof:s ortnamnslexikon (https://www.isof.se/namn/ortnamn/sol/ortnamnslexikon/vad-vaxjo; https://www.isof.se/namn/ortnamn/sol/ortnamnslexikon/ockero-oxnevalla; https://www.isof.se/namn/ortnamn/sol/ortnamnslexikon/fagered-forslov), Göteborgs Stadsmuseum/Göteborgs Kyrkogårdsförvaltning rapport 13 (https://carlotta.goteborgsstadsmuseum.se/carlotta/web/image/blob/1154083/Kyrkog%C3%A5rdsrapport%2B13.pdf), Svenskt Diplomatariums huvudkartotek (https://sok.riksarkivet.se/sdhk) och Gammeldansk Seddelsamling (https://gammeldanskseddelsamling.dk/).
+
+### Hormuz – ny UKMTO 212-26, separat från 211-26
+
+- PR #74 innehåller en separat evidensnotering för **UKMTO 212-26**. Den återgivna varningstexten anger en utgående tanker träffad av okänd projektil i maskinrummet cirka 6 nautiska mil norr om Khasab den 18 november, 16:45 UTC; besättningen uppgavs säker, skador och miljöpåverkan okända. UKMTO:s officiella X-konto publicerade varningen 22:30 UTC. PDF-versionen kunde inte hämtas i denna kontroll; uppgifterna ska därför attribueras till UKMTO:s post och markeras som återgivna, inte som självständigt PDF-kontrollerade. Källa: https://x.com/UK_MTO/status/2123182021308559506
+- UKMTO 212-26 ska hållas separat från 211-26 (incidentdatum 17 november, en saknad besättningsmedlem, brand släckt) och 208-26. Fartygsnamn, IMO-nummer, projektiltyp och ansvarig aktör är inte fastställda.
+- **ADNOC L&S:** Reuters 18 november återger bolagets uppgift om ett onamngivet fartyg, en saknad och elva skadade. Seatrade/Riviera tillskriver Vanguard identifieringen Navig8 Messi; skriv inte detta som UKMTO:s eller ADNOC:s egen identifiering.
+- **Tara Gas:** Reuters uppger separat att Oman räddat 24 personer och sökte efter en saknad; två uppges ha behövt sjukhusvård enligt indisk myndighetsuppgift. Möjlig koppling mellan Tara Gas och UKMTO 211 är inte fastställd eftersom UKMTO inte namnger fartyget och positionsuppgifterna inte är identiska.
+- **Iranska minepåståenden:** uppgift om tre tankfartyg som träffats av minor är en partsuppgift utan identifierade fartyg, verifierade positioner eller oberoende bekräftelse. Koppla inte påståendet till UKMTO 211/212.
+- Källnoteringar i PR #74: editorial/evidence-notes/2026-11-19-hormuz-ukmto212.md; editorial/evidence-notes/2026-11-19-hormuz-ukmto211-tanker-crosscheck.md; editorial/evidence-notes/2026-11-19-hormuz-adnoc-unnamed-vessel.md; editorial/evidence-notes/2026-11-19-hormuz-iran-mine-claims.md.
+
+### Varna/Svarta havet – GAS HUSKY
+
+- PR #74:s uppdatering skiljer Bulgariens NAVWARN 854/26 den 17 november 10:50 UTC (GAS HUSKY med 45 graders slagsida, drivande och navigationsfara) från Reuters senare rapport den 18 november om att fartyget sjunkit.
+- Transportministeriet uppgav att samtliga 19 besättningsmedlemmar räddats. Reuters återgav guvernörens uppgift om fyra träffar; vapentyp, operatör och ansvarig aktör är inte fastställda i de granskade myndighetsuppgifterna.
+- Detta är ett daterat tillägg till samma GAS HUSKY-händelse, inte en ny olycka. Källor: https://www.vtmis.bg/wx/wx_eng.htm · https://www.mtc.government.bg/bg/category/1/spasen-e-celiyat-ekipazh-na-mk-gas-husky · https://www.reuters.com/world/lpg-tanker-that-sank-off-bulgaria-tuesday-was-hit-by-projectiles-official-says-2026-11-18/
+
+**Portföljbeslut:** Frölunda-paketet är separat research och får inte ersätta huvudspår 2 i den formella artikelkön. Hormuz- och GAS HUSKY-uppgifterna är daterade tillägg. Huvudspår 3 förblir parkerat.
+
+
+## Kontrollrunda – 21 november 2026, 02:45 EET
+
+- **PR #71:** artikeltext och dossier uppdaterade i samma Draft-gren. Aktuell head 8fe41388e4ba46ecc3d1c88b8902fe4a120c0e3b. PR har 0 review submissions, 0 inline review threads och en äldre issue-kommentar från 17 november som inte utgör godkännande.
+- **Spanien:** ministerrådet godkände datacenterdekretet 20 november. MITECO och La Moncloa redovisar 80 procent timvis korrelerad förnybar el med additionalitet för stora datacenter över 10 MW, vatten-/energieffektivitetskrav, rapportering, kompensationer och en avgränsad digital suveränitetsdel för offentliga system i högsta säkerhetskategori. BOE-publicering och ikraftträdande har inte fastställts i kontrollen 21 november. La Moncloa redovisar samtidigt en bindande elnätsplan till 2030 med investeringar över 17 miljarder euro och 47 GW ny efterfrågan; detta är en nationell plan, inte reserverad datacenterkapacitet.
+- **Oberoende motbilder:** Reuters 20 november återger PP:s löfte att riva upp reglerna, Spain DC:s kritik och utvecklares uppgifter om att vissa projekt kan bli olönsamma; AWS och Microsoft uppger att deras planer är oförändrade. Inga faktiska projektflyttar är fastställda.
+- **GitHub:** API-kontroll av samtliga öppna PR:er gav 63 resultat och 0 PR:er utanför Draft.
+- **Render:** statisk tjänst är live på dep-dbt4qddg1s2s738p7bmg / commit a43f1579058824a36ccad6245d4616551505431e; backend är live på dep-dblq3nafngtc73c0l87g / commit 6a835783553565f239864a9da7160d9f79f692b2. Båda är autoDeploy=yes från main.
+- **Postgres:** available men ipAllowList tom. Read-only SELECT 1 nekades med Render-meddelandet att externa anslutningar blockeras eftersom IP-allowlisten är tom. Ingen skrivning.
+- **Route:** curl gav DNS-resolution failure; webbläsarhämtning gav URL ej tillgänglig. Ingen HTTP-status eller sidinnehåll har verifierats.
+- **Frontend:** src/app.js på main behåller trevägsmismatch för europas-ai-infrastruktur: Meta/Ofcom-kort, Google Wyoming/Crusoe/AEP-body och PR #71:s europeiska AI-text. Ingen kodändring.
+- **Status:** inga merges, cherry-picks, deployer, DB-ändringar, frontendändringar eller publiceringar i denna kontroll. PR #71 är enda aktiva huvudartikel; PR #38 förblir parkerad.
+
+
+
+## Uppföljning – 21 november 2026, 02:52 EET
+
+PR #71:s faktaruta kompletterades med Spanien: tröskeln över 10 MW, 80 procents timvis korrelerad förnybar el och uttrycklig not om att ministerrådets godkännande 20 november ännu inte har kunnat knytas till en publicerad BOE-text eller ikraftträdandedag. Aktuell PR-head är 87e78d8f569e8e5e5b9d1c2ea2d0dbe726be2b4e; 17 commits före main, 0 bakom, 2 filer. PR #71 förblir Open/Draft.
+
+
+## Uppföljning – Spanien, 21 november 2026
+
+El País 20 november har kontrollerats i fulltext. Artikelutkastet och dossieret har preciserats: energiministerns uppgift är 15 GW datacenterprojekt med beviljade nätåtkomsttillstånd (6 GW transmissionsnät, 9 GW distributionsnät) och 20 GW i kö. Spain DC:s uppgifter om 66,9 miljarder euro i potentiella investeringar till 2030 och 0,8 procent av elförbrukningen är märkta som branschens egna uppskattningar. Spain DC:s aviserade domstolsutmaning och begäran om interimistisk suspension återges som avsikt, inte som verifierat inlämnat mål. Uppgiften om över 600 samrådsinvändningar har tagits bort ur dossieret eftersom den inte stöds av den kontrollerade El País-artikeln.
+
+PR #71:s nya head är 87e78d8f569e8e5e5b9d1c2ea2d0dbe726be2b4e; 19 commits före main, 0 bakom, 2 ändrade filer. PR #71 förblir Open/Draft.
+
+
+Efter den kompletterande El País-kontrollen uppdaterades även dossierfilen. PR #71:s aktuella head är därmed 87e78d8f569e8e5e5b9d1c2ea2d0dbe726be2b4e, 19 commits före main och 0 bakom. PR #71 förblir Open/Draft; ingen artikelbunden approval finns för denna head.
+
+
+## Nyhetskontroll – 24 november 2026
+
+### Hormuz och sjöfarten
+- The Jerusalem Post återger 24 november ett IRGC/IRNA-påstående om tre tankfartyg som ska ha träffats av minor och börjat brinna under passage genom Hormuz. Fartygen är inte namngivna; positioner, IMO-nummer och oberoende skadebekräftelse saknas. JPost uppger att CENTCOM inte hade svarat. Ingen matchande ny UKMTO-varning/advisory identifierades i kontrollen. Behandla detta som en partsuppgift, inte som tre verifierade fartygsattacker.
+- Evidensnot: https://github.com/selotisk-source/Folktribunalen/blob/research/2026-11-22-news-watch/editorial/evidence-notes/2026-11-24-hormuz-irgc-three-tanker-claim.md
+- Källa: https://www.jpost.com/middle-east/iran-news/article-915899
+
+### USA:s kongress och BAAJA
+- Senaten antog H.R. 2347, i den ändrade form som senatens floor log identifierar som BAAJA, 62–33 den 19 november. Den ursprungliga H.R. 2347-titeln i roll-call-listan ska hållas åtskild från ersättningstexten SA 6883. BAAJA är inte lag. Mike Levin och Sean Casten meddelade 23 november att de inte stöder nuvarande text utan ändringar; de lyfter bland annat miljöskydd, Tribal sovereignty och rättslig prövning. Ingen bekräftad House-omröstning har identifierats i kontrollen.
+- Evidensnot: https://github.com/selotisk-source/Folktribunalen/blob/research/2026-11-22-news-watch/editorial/evidence-notes/2026-11-24-baaja-house-negotiation.md
+- Källor: https://www.senate.gov/legislative/LIS/floor_activity/11_19_2026_Senate_Floor.htm · https://levin.house.gov/media/press-releases/rep-levin-calls-for-changes-to-senate-passed-energy-permitting-bill · https://casten.house.gov/media/press-releases/casten-statement-on-senate-permitting-reform
+
+### Palantir – Alex Karp och Form 144
+- Två separata Form 144-notiser daterade 20 november anger 90 000 respektive 585 000 föreslagna aktier. Tillsammans: 675 000 aktier och cirka 99,7 MUSD enligt notiserna. 90 000-notisen anger en Rule 10b5-1-plan antagen 12 mars 2026; 585 000-notisen har en annan kommentar om flerdagarsförsäljning/förhandsanmälan och anger inget planadoptionsdatum. Form 144 bevisar inte att aktierna sålts. Form 4-kontroll återstår.
+- Evidensnot: https://github.com/selotisk-source/Folktribunalen/blob/research/2026-11-22-news-watch/editorial/evidence-notes/2026-11-24-palantir-karp-form144-double-notice.md
+- Primärfiling 90 000: https://www.sec.gov/Archives/edgar/data/1321655/000195004726011389/0001950047-26-011389-index.htm. SEC-katalogen listar accession 0001950047-26-011411 för 585 000-notisen; värdena är även transkriberade av StockTitan.
+
+### Gripen över Polen
+- Polens BBN bekräftar tre nedfallsplatser den 20 november och identifierar en Kh-101 vid Nowy Lipowiec; två andra objekt är preliminärt en ytterligare robot och en jetdriven drönare. Uppgiften om ett villkorat eldtillstånd till svensk Gripen-pilot och utebliven avfyrning på grund av väder återges av Kyiv Independent med hänvisning till den polske operativa befälhavaren; separat svensk myndighetsbekräftelse har inte hittats. Inget påstående om att Gripen sköt ned ett mål.
+- Evidensnot: https://github.com/selotisk-source/Folktribunalen/blob/research/2026-11-22-news-watch/editorial/evidence-notes/2026-11-24-gripen-poland-incident-followup.md
+- Källor: https://www.bbn.gov.pl/pl/wydarzenia/10584%2CNaruszenie-polskiej-przestrzeni-powietrznej-Komentarz-Szefa-BBN.html · https://kyivindependent.com/swedish-gripen-pilot-unable-to-shoot-down-suspected-russian-missile-over-poland-due-to-poor-weather-commander-says/
+
+### PR- och artikelstatus
+- PR #79:s researchgren research/2026-11-22-news-watch är 17 commits före main, 0 bakom och innehåller 10 evidensnoter; fyra nya noter daterade 24 november har lagts till. PR #79 förblir research/Draft och är inte en publiceringsartikel.
+- PR #71 är fortsatt enda aktiva huvudartikel. Chefredaktören har godkänt exakt d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a; nuvarande PR-head 1a5b802932e3a50d755519045ed0ec970a8308fc ligger fyra commits senare och omfattas inte av godkännandet. Publicering är blockerad av tom Postgres-IP-allowlist, DNS-fel till båda Render-domänerna och avsaknad av DB-koppling i statisk frontend. PR #38 förblir parkerad.
+- Ingen merge, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.
+
+## Daglig kontroll – 25 november 2026, 03:15 EET
+
+### Aktiv huvudartikel och versionsbundet beslut
+- **PR #71 – Europas AI-infrastruktur:** Open/Draft, aktuell head `1a5b802932e3a50d755519045ed0ec970a8308fc`, bas `main` på `04e00e97b35bb984d783bab652011a3d7441a0cd`, 53 commits och två ändrade filer enligt GitHub PR-metadata.
+- GitHub PR-kommentarerna innehåller ett dokumenterat chefredaktörsbeslut den 24 november för exakt äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a`. Den nuvarande headen är senare och omfattas inte. PR #71 förblir Draft. Aktuell review-kontroll: 0 review submissions och 0 inline review threads. Den senare PR-kommentaren dokumenterar versionsgränsen och är inte ett nytt godkännande av head `1a5b802...`.
+- **PR #73 – masterplan/hyllningsmodul:** Open/Draft, head `6cffb091ba4d406a9d968c11eeef45d5b9afc560`. Denna statusuppdatering görs endast på PR #73:s dokumentationsgren; main ändras inte.
+- PR #38 – Synkronicitetsprotokollet – ligger fortsatt parkerad tills huvudspår 2 har en giltig versionsgodkänd publiceringsväg och faktisk LIVE-kontroll.
+
+### Render – ny läsning i My Workspace
+- Workspace: My Workspace, `tea-dbjt81flk1mc73a82rg0`.
+- Statisk tjänst `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): ej suspenderad, auto-deploy från `main`. Senaste listade deployment är fortsatt `dep-dbt4qddg1s2s738p7bmg`, status `live`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 2026 00:24:32 UTC.
+- Redaktionell backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): ej suspenderad, auto-deploy från `main`. Senaste listade deployment är fortsatt `dep-dblq3nafngtc73c0l87g`, status `live`, commit `6a835783553565f239864a9da7160d9f79f692b2`, färdig 4 november 2026 21:22:06 UTC.
+- Render-listningen bekräftar tjänsternas nuvarande metadata och historiska senaste live-deployer; den bevisar inte att deras HTTP-endpoints svarar.
+- Postgres: tidigare läst metadata i PR #71 anger `available`, `ipAllowList=[]` och expiry 4 december 2026 21:18:55 UTC. Ingen ny SQL-fråga kördes i denna kontroll; tidigare `SELECT 1` nekades av den tomma allowlisten. Ingen databasändring.
+- Publik route `https://folktribunalen.onrender.com/` och backend `https://folktribunalen-editorial.onrender.com/api/health` kunde inte hämtas via webbläsarkontrollen (URL not accessible). Ingen HTTP-status, rubrik, ingress eller fulltext har erhållits. Route är inte LIVE-kontrollerad.
+
+### Sidospår – Storsjö/Cladonia, utan ny huvudartikel
+- PR #4 är Open/Draft. PR #32 är ett separat utkastspår; ingen av dem aktiveras som huvudartikel.
+- SVT-sidan ”Debatt och upprop efter Palantir-vd:ns köp i Härjedalen” hämtades i fulltext. Sidans publiceringsdatum är **9 november 2026**, trots att sökindexets kortutdrag gav intryck av en nyare publicering. Den ska därför inte registreras som en nyhet från 25 november.
+- Fulltexten återger ett upprop med över 30 000 underskrifter, kommunalrådets uppgift att ett möte med Cladonia skjutits upp, samt ett mejlsvar från bolaget om allemansrätt, samebyarnas renbete, servitut/ledningsrätter, jaktupplåtelser, skogsbruksplan, ingen planerad vinteravverkning och upprustning av befintliga stugor/vägar. Alla bolagsuttalanden är partsuppgifter återgivna av SVT, inte kontrollerade avtalsvillkor eller myndighetsbeslut.
+- Källan tillför ingen daterad ny utveckling jämfört med redan dokumenterade SVT-uppgifter. Den kan användas som primär publiceringskälla för vad SVT rapporterade den 9 november, men inte som ny evidens om vad som hänt den 25 november.
+- Källa: https://www.svt.se/nyheter/lokalt/jamtland/debatt-och-upprop-efter-palantir-vdns-kop-i-harjedalen
+
+### Arbetsbeslut
+- PR #71 förblir enda aktiva huvudartikel och Draft. Inget godkännande av nuvarande head har dokumenterats.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har gjorts.
+- Nästa sidospår i rotationslistan kvarstår Storsjö/Cladonia; nästa huvudartikel kvarstår PR #38 efter avslutad huvudspår-2-cykel.
+
+
+## Daily Desk – 25 november 2026
+
+### Dagens rotation: Storsjö kapell / Cladonia
+
+Föregående sidospår var Frölunda (PR #74, 24 november). Dagens minst nyligen avancerade dokumenterade kultur-/markspår är Storsjö/Cladonia, med senaste konkreta uppdateringar i PR #4 och #32 den 12–13 november. PR #4 och #32 är båda Open/Draft; PR #32 är dagens arbetsgren.
+
+**Ny evidensnot:** `editorial/evidence/2026-11-25-storsjo-v-markforvarv-politisk-reaktion.md` på PR #32.
+- Aftonbladet publicerade 20 november en debattartikel av Vänsterpartiets Birger Lahti och Elin Hoffner om skärpt granskning av stora markförvärv.
+- Klassificering: daterad uppdatering till befintligt artikelutkast.
+- Källan dokumenterar en politisk ståndpunkt, inte ett myndighetsbeslut, ett lagförslag eller ett konstaterande om olaglighet/säkerhetsrisk i det aktuella förvärvet.
+- Omni återger debattartikeln 21 november. Tidigare SVT/SR-uppgifter om ISP, Länsstyrelsen och kommunmötet hålls separata från debattörernas argument.
+- Nästa bevisluckor: originalbeslut från ISP (27 augusti) och Länsstyrelsen (9 september), kommunens mötesanteckningar samt eventuella efterföljande riksdags-/regeringshandlingar.
+
+**Föreslagen artikelvinkel för ett avgränsat tillägg:** ”Markaffären blir också en fråga om politisk kontroll”. Ingen full omskrivning.
+
+### Huvudartikelkö och projektstatus
+- Aktiv huvudartikel: PR #71, Europas AI-infrastruktur, Open/Draft, head `1a5b802932e3a50d755519045ed0ec970a8308fc`. Separat godkännande av exakt aktuell commit saknas.
+- Nästa huvudartikel: PR #38, Synkronicitetsprotokollet, fortsatt parkerad tills huvudspår 2 har korrekt publicerats via admin och publik route har kontrollerats.
+- Frölunda PR #74: föregående leverans, Draft.
+- Cypern PR #81: föregående dessförinnan, Draft.
+- Varna/Svarta havet PR #80: senaste WFP-noten kvarstår; ingen ny Varna-specifik utveckling har lagts till i dagens leverans.
+- Skaga kapell PR #69, Sofia PR #77/#78, Böckernas väg till Athos PR #76, strategiska råvaror, finans, kyrkor, Libanon, Fennoskandien/Storsjö och övriga dokumenterade serier ligger kvar enligt tabellerna ovan. Ingen parkerad huvudartikel har aktiverats.
+
+### Hormuz
+Endast separat bevakningsström. Ingen ny, källkontrollerad signal som motiverar en kompletterande evidensnot har lagts till i denna körning. Hormuz har inte påverkat rotationsordningen.
+
+### Teknik, åtkomst och publiceringsspärr
+- GitHub: PR #32 kontrollerad Open/Draft före och efter ny evidenscommit; PR #71 och #73 kontrollerade Open/Draft. Inga review submissions på PR #32 eller #71 i denna kontroll.
+- Hermes: senaste dokumenterade tjänsteinventering visade ingen Hermes-tjänst. Ingen ny Hermes-endpoint har kunnat bekräftas i denna körning; tillgänglighet kvarstår som blockerad/oklar.
+- Källåtkomst: Aftonbladets debattartikel, Omni, Sveriges Radio och SVT kunde hämtas. ISP:s och Länsstyrelsens originalbeslut samt kommunens mötesanteckningar saknas fortfarande.
+- Redaktionell backend/databas: ingen ny end-to-end-kontroll genomfördes. Senast dokumenterade blockerare kvarstår: Render-arbetsyta/endpointkontroll ej fullföljd och Postgres allowlist/anslutning blockerade.
+- Publik artikelroute: ingen ny HTTP-status eller kontroll av rubrik, ingress och fulltext genomfördes. PR #71 är inte LIVE-kontrollerad.
+
+**PR-spärr:** Alla artikel- och research-PR:er ska förbli Draft. Ingen PR-statusändring, merge, cherry-pick, deploy, DB-/frontendändring eller publicering har gjorts. Historiska avvikelser PR #56 och #66 kvarstår endast som dokumenterade avvikelser; inga nya deployer.
+
+### Nästa rotation
+Nästa sidospår efter dagens Storsjö/Cladonia-leverans väljs på nytt efter minst nyligen avancerade status och dokumenterad projektbrief. Den formella huvudartikelkön är oförändrad: PR #71 aktiv, PR #38 nästa men parkerad.
+
+### Återkommande hyllning
+Denna utgåva ska behålla de sex återkommande namnen: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-avsnittet ska länka till National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks material om Levski's Notebook (https://www.nationallibrary.bg/levski/). Arkivbelagda uppgifter ska hållas åtskilda från hyllning och tolkning; inga citat utan originalkontroll.
+
+
+### Supplemental Hormuz-not – 25 november 2026
+- PR #79 har fått en separat evidensnot: `editorial/evidence-notes/2026-11-25-hormuz-ukmto-219-imo-141.md`, commit `9d5383b65463cd65a6be482ee3ae78eea06ed2a4`.
+- UKMTO Warning 219-26 är daterad 24 november och avser en verifierad, tidsfördröjt rapporterad händelse 23 november 20:25 UTC: tre österutgående fartyg träffade av okända projektiler, samtliga besättningar redovisade och fartygen fortsatte; skador/miljöpåverkan okända.
+- IMO:s bekräftade översikt anger 141 incidenter och 25 dödsfall bland sjöfolk per 23 november. Detta är en regional aggregatpost, inte en räkning enbart av incidenter i själva sundet.
+- Klassificering: daterad uppdatering till befintlig Hormuz-bevakning. Supplementalnot endast; ingen ändring av portföljrotation eller huvudartikelkö.
+
+### Nästa sidospår efter Storsjö
+PR-metadata visar att Libanonspåret senast uppdaterades 11 november (PR #39) och 13 november (PR #22), äldre än Skaga (17 nov), Böckernas väg till Athos (20 nov), Sofia/ODJURET (21 nov), Varna (22–24 nov), Cypern (23 nov) och Frölunda (24 nov). Därför är **Libanon** nästa sidospår enligt minst nyligen avancerad status. Använd de befintliga PR #22/#39-briefarna; skapa inte en ny vinkel innan deras dokumenterade scope har lästs. Finans PR #49 (12 nov) och strategiska råvaror PR #65 (13 nov) ligger därefter bland de äldre portföljspåren.
+
+
+## Daily Desk – 26 november 2026
+
+### Aktiv huvudartikel – PR #71
+- **Status:** Open / Draft. Endast huvudartikel i formell kö; PR #38 – Synkronicitetsprotokollet – fortsatt parkerad.
+- **Exakt aktuell head efter dagens uppdatering:** `e604b54471a563b019251a2ae6fe567b84e73364`. PR #71 har 42 commits och två ändrade filer. GitHub returnerade först `mergeable=false`; efter uppdatering av PR-metadata returnerade slutkontrollen `mergeable=true`. Ingen merge har genomförts.
+- **Godkännande:** PR #71:s GitHub-tidslinje innehåller ett dokumenterat chefredaktörsbeslut av äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a`. Beslutet omfattar inte dagens uppdaterade head. Inga GitHub review submissions eller inline review threads finns; PR-kommentarerna är faktakontroll och versionsavgränsning, inte ett godkännande av aktuell head.
+- **Dagens artikeluppdatering:** nytt avsnitt om CRA:s Prague Gateway baserat på Corilis Digital Infrastructure delårsrapport till 30 september, publicerad 24 november. Artikeln har nu 54 primärkällor och fortsatt 27 oberoende/kompletterande rapporteringskällor. Bolagets uppgifter om 50 MW nätkraft, 22 MW 2N-redundans/17,3 MW redundant IT, 45 MW avsiktsförklaringar och första modul omkring mitten av 2028 märks som bolagsuppgifter. Ingen Gigafactory-tilldelning eller formell anbudsinlämning hävdas.
+- **Artikelgren:** `editorial/europe-ai-infrastructure-review-2026-11-17`. Artikel och dossier är uppdaterade och inlästa från GitHub efter skrivning.
+
+### Sidospår – Storsjö/Cladonia
+- PR #32 kontrollerades: Open/Draft, 20 commits, tre ändrade filer. Ingen ny evidensnot lades till i denna körning; 25 november-noteringen om SVT:s publiceringsdatum och partsuppgifterna ligger kvar.
+- Nästa sidospår enligt senaste dokumenterade rotation är Libanon (PR #22/#39), men detta är endast bevakningsordning. Ingen ny huvudartikel eller sidospårs-PR skapades i denna körning.
+
+### GitHub och PR-spärr
+- PR #71: Open/Draft; exakt head ovan.
+- PR #73: Open/Draft; masterplanen uppdateras endast på dess befintliga dokumentationsgren.
+- PR #32: Open/Draft.
+- PR #71:s kommentarhistorik kontrollerades. Det finns ett äldre versionsbundet godkännande för `d7a9d7e...`, men inte för aktuell head. Ingen PR-status ändrades. Ingen merge, cherry-pick, databasändring, frontendändring eller publicering.
+
+### Render – faktisk metadata- och deploymentkontroll 26 november
+Render-arbetsytan My Workspace (`tea-dbjt81flk1mc73a82rg0`) valdes och tjänster/deployer lästes:
+- **Statisk webbplats:** `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`, branch `main`, auto-deploy vid commit, inte suspenderad. Senaste listade live-deploy `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026 00:24:32 UTC.
+- **Redaktionell backend:** `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`, branch `main`, auto-deploy vid commit, inte suspenderad. Senaste listade live-deploy `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026 21:22:06 UTC.
+- **Postgres:** separat `list_postgres_instances` och `get_postgres` 26 november bekräftade `available`, Free-plan, `ipAllowList=[]`, expiry `2026-12-04T21:18:55.067Z`. En ny read-only `SELECT 1 AS connection_test` nekades eftersom externa anslutningar blockeras av tom allowlist; hosted Render MCP saknar en allowlistbar klient-IP. Ingen allowliständring eller databasändring.
+- Render-listan visar att båda tjänsterna auto-deploy från `main`. Dagens ändringar ligger endast på PR-grenar, inte på main; ingen deploy har utlösts av dagens GitHub-skrivningar.
+
+### Publik route – kontroll 26 november
+Webbläsarhämtning försöktes för:
+- `https://folktribunalen.onrender.com/`
+- `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`
+- `https://folktribunalen-editorial.onrender.com/api/health`
+
+Alla tre returnerade URL-not-accessible i webbläsarverktyget. Det ger ingen HTTP-status eller sidtext. Publik route är inte LIVE-kontrollerad; ingen rubrik, ingress eller fulltext kan därför bekräftas.
+
+### Publiceringsarkitektur och blockerare
+- Senaste dokumenterade kodgranskning visar att publika frontend hämtar artikelkort och brödtext från statiska arrayer i `src/app.js`, inte från redaktionella DB-API:t.
+- Admin-UI och backend binder inte en publicering till exakt godkänd GitHub-commit och admin-UI:t importerar inte PR-fulltexten. Ingen godkänd, testad publiceringskedja från PR #71 till publika sidan är etablerad.
+- Extern DB-anslutning har tidigare blockerats av tom IP-allowlist. Ingen allowlist har öppnats.
+- Fortsätt i utkast och dokumentera blockeraren; använd inte statisk frontendändring eller annan publiceringsväg som genväg.
+
+### Återkommande hyllning
+Varje utgåva behåller Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski. Levski-källorna ska fortsatt länkas i varje utgåva:
+- https://vlevskimuseum-bg.org/en/documentary-heritage/
+- https://www.nationallibrary.bg/levski/
+Arkivbelagda uppgifter hålls åtskilda från hyllning och tolkning; inga citat utan originalkontroll.
+
+### Arbetsbeslut
+- PR #71 är fortsatt enda aktiva huvudartikel.
+- PR #38 får inte startas före separat godkännande, fungerande ansluten publiceringsväg och faktisk LIVE-kontroll av huvudspår 2.
+- Inga PR:er har konverterats från Draft. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
+
+
+---
+
+## Daglig arbetskontroll – 26 november 2026, 08:18 EET
+
+### Versions- och publiceringsspärr – huvudspår 2
+
+- Artikel: *Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?*
+- Senast dokumenterat versionsbundet chefredaktörsgodkännande: commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a`. Godkännandet gäller endast denna commit.
+- Senast dokumenterade PR-head i masterplanen: `1a5b802932e3a50d755519045ed0ec970a8308fc`, senare än godkänd commit. Den headen är inte godkänd.
+- GitHub-verktygets issuesökning gav ingen PR-lista i denna körning; därför kan aktuell PR-state/head inte nybekräftas via den sökningen. Senast verifierade repositorynotering 25 november var PR #71 Open/Draft, utan review submissions. Behandla detta som senast dokumenterad status, inte en ny kontroll.
+- Ingen merge, deploy, databasändring, frontendändring eller LIVE-publicering har gjorts. Ingen HTTP-status eller publik fulltext har erhållits.
+- Nästa huvudartikel PR #38 förblir parkerad tills den godkända versionen av artikel 2 har publicerats via redaktionens adminväg och publik route har kontrollerats.
+
+### Nyhetskontroll – 26 november
+
+**Hormuz och sjöfarten**
+- UKMTO Warning 220-26 är en verifierad, tidsfördröjd rapport om en tanker som träffades av okänd projektil i Hormuzsundet den 22 november kl. 20:32 UTC. Fartyget fortsatte sin färd; besättningen var redovisad; skador och miljöpåverkan var okända. UKMTO:s incidentlista gav 0 rapporter när sidan öppnades i denna kontroll, så PDF-varningen används som primär källa.
+- Reuters rapporterade 25 november att Irans revolutionsgardes flotta hävdade att två tankfartyg träffat minor, exploderat och brunnit. Det är en iransk partsuppgift. Ingen koppling till UKMTO 220-26 eller oberoende fartygsidentifiering är fastställd.
+- Källor: https://www.ukmto.org/-/media/ukmto/products/20261124-ukmto_warning_220-26.pdf ; https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/
+
+**Palantir – Form 4, korrigering av insiderbevakningen**
+- SEC:s Form 4 för Alex Karp, inlämnad 24 november med rapportperiod 23 november, visar att RSU-rättigheter vestades och att aktier konverterades och såldes automatiskt för att täcka skatteinnehållning enligt Rule 10b5-1-plan. Formuläret anger bland annat försäljningstransaktioner den 23 november; det ska inte beskrivas som ett fritt, diskretionärt marknadssälj utan att fotnoterna redovisas.
+- SEC:s Form 4 för Sankar Shyam, inlämnad 24 november, beskriver automatiska försäljningar för skatteinnehållning i samband med RSU-vesting och enligt Rule 10b5-1-plan.
+- SEC:s Form 4 för David Glazer, inlämnad 24 november, anger motsvarande automatisk försäljning för skatteinnehållning.
+- Viktig rättelse: äldre nyhetsnoter som summerade Form 144-förslag som om de vore genomförda försäljningar ska hållas åtskilda från Form 4-transaktioner. Form 144 är en avsikts-/förhandsnotis; Form 4 redovisar transaktioner. Även Form 4-fotnoter måste läsas innan transaktionens ekonomiska innebörd beskrivs.
+- Källor: https://www.sec.gov/Archives/edgar/data/1321655/000182395126000013/xslF345X06/wk-form4_1795568742.xml ; https://www.sec.gov/Archives/edgar/data/1321655/000182415926000021/xslF345X06/wk-form4_1795568778.xml ; https://www.sec.gov/Archives/edgar/data/1321655/000182394026000014/xslF345X06/wk-form4_1795568616.xml
+
+**USA:s kongress – BAAJA**
+- Senatens ändrade H.R. 2347 passerade senaten 62–33 den 19 november. Den 24 november skickades meddelandet om senatens åtgärd till representanthuset.
+- House Rules Committee har annonserat möte måndag 30 november kl. 16.00 ET om senatens amendment till H.R. 2347. Förslaget är inte lag. Beskriv det som senatens ändrade text på väg för behandling i representanthuset, inte som antagen lag.
+- Källor: https://www.civicgate.org/bill/hr-2347-119 ; https://rules.house.gov/media/announcement/meeting-announcement-november-30-2026 ; https://rules.house.gov/bill/119/hr-2347
+
+**Europeisk AI-infrastruktur**
+- Reuters rapporterade 25 november om kommissionens förslag till Quantum Act och ett riktat kapitalinstrument på 50 miljarder euro. Detta är ett förslag inom kvantteknik, inte en beviljad datacenterbudget eller ett beslut om AI-gigafabriker. Det kan användas som separat framtidstekniknot, inte blandas in i artikel 2:s datacenterkapacitetsmått.
+- Reuters 19 november uppgav att OVHcloud lanserat 55 europeiskt hostade moln-/AI-produkter och att bolaget anger 110 MW tillgänglig datacenterkapacitet. Det är bolagets uppgift om tillgänglig kapacitet, inte oberoende mätt IT-last.
+- Källor: https://www.reuters.com/world/china/europe-plans-50-billion-sovereign-tech-equity-fund-boost-quantum-technology-2026-11-25/ ; https://www.reuters.com/business/ovhcloud-launches-ai-cloud-products-hosted-europe-2026-11-19/
+
+**Gripen över Polen**
+- Senaste kontrollerade svenska primärkälla är Försvarsmaktens meddelande 20 november om en flera timmar lång luftförsvarsinsats med svenska Gripen, polska F-16 och nederländskt tankflyg. Ingen ny svensk primäruppgift om en ny separat insats identifierades i denna kontroll.
+- Källa: https://www.forsvarsmakten.se/kontakt/press-och-media/svenska-jas-gripen-i-luftforsvarsinsats-over/
+
+### Sidospårsleverans – Storsjö kapell i Härjedalen / Cladonia
+
+**Ny researchstatus, ej färdig artikel:**
+- Flera publicerade uppgifter har behandlat 15 000 hektar som en enda affär. En ny dokumentledtråd från en offentlig genomgång av länsstyrelsehandlingar pekar på två köpekontrakt undertecknade 4 augusti 2026: ett större förvärv om 14 504 hektar för 235 miljoner kronor och ett mindre om 302,9 hektar för 5 miljoner kronor. Sammanlagd areal enligt den redovisningen blir 14 806,9 hektar och sammanlagd köpeskilling 240 miljoner kronor.
+- Denna uppdelning och hänvisningarna till Länsstyrelsens diarienummer 5618-2026 och 5617-2026 samt lantmäteriförrättning Z26371 är ännu en dokumentledtråd, inte primärverifierad av redaktionen: originalbesluten, köpekontrakten, förrättningsakten och lagfartsuppgifterna måste hämtas in innan siffrorna skrivs som slutligt fastställda.
+- Fastighetsvärlden rapporterade 19 oktober att den större transaktionen avser Berg Storsjö 12:9 samt delar av ytterligare 14 fastigheter och att de två mindre fastigheterna är Berg Storsjö 18:3 och 18:5. Detta ger en oberoende journalistisk kontroll av fastighetsbeteckningarna, men inte ersättning för förrättningsakten.
+- Länsstyrelsens tillståndsdatum förekommer som 7 respektive 9 september i olika sekundära redogörelser. Datumkonflikten lämnas öppen tills de två besluten har hämtats.
+- ISP:s beslut om anmälan enligt lagen om granskning av utländska direktinvesteringar uppges ha fattats 27 augusti och lämnats utan åtgärd; Göteborgs universitet återger SVT:s rapportering. Beslutets fulltext ska hämtas och läsas innan artikelns säkerhetsanalys formuleras.
+- Lokal användning: kommunen uppgav efter möte med bolagsföreträdare 11 november att inga stora planer presenterades; kommundirektören uppgav att datacenter eller mineralutvinning inte presenterades. Detta är kommunföreträdares återgivning av mötet, inte bindande framtida användningsvillkor.
+- Jakträtt: sekundärrapportering anger att två jaktlag förlorat upplåtelser och att ett tredje påverkas senare. Avtal, uppsägningar, datum och berörda jaktområden måste kontrolleras mot upplåtelsehandlingar och berörda jaktlag.
+- Fornsök har inte ännu körts som en geografisk overlay mot en juridiskt säker fastighetsgeometri. Inga specifika gravar, bronsålderslämningar eller depåfynd får tillskrivas markområdet innan koordinater och registerposter har matchats.
+- Lantmäteriet framhåller att registerkartans gränser inte har rättsverkan och att förrättningsakten med förrättningskarta gäller vid konflikt. Det styr den fortsatta kartmetoden.
+- Platsavgränsning: Storsjö kapell i Härjedalen hålls strikt åtskilt från Storsjön vid Östersund/Frösön.
+
+**Källor och kontrollpunkter**
+- SVT Jämtland, 28 september, uppdaterad 12 oktober: https://www.svt.se/nyheter/lokalt/jamtland/techmiljardar-koper-skog-i-storsjo-kapell-i-bergs-kommun
+- Fastighetsvärlden, 19 oktober: https://www.fastighetsvarlden.se/notiser/palantirs-vd-kopt-ytterligare-i-harjedalen/
+- Skogsaktuellt, 28 september: https://www.skogsaktuellt.se/artikel/2240722/techmiljardr-kper-15-000-hektar-skog-i-hrjedalen.html
+- Bergs kommunmöte, återgivet 11 november: https://dagensbarometer.se/ekonomi/15-000-hektar-skog-i-harjedalen-karps-bolag-traffade-bergs-kommun
+- Lantmäteriet om fastighetsregistret och förrättningsakten: https://www.lantmateriet.se/sv/fastighet-och-mark/information-om-fastigheter//Fastighetsregistret
+- Riksantikvarieämbetets Fornsök: https://app.raa.se/
+- Göteborgs universitet om lagstiftning och ISP-prövningen, 2026: https://www.gu.se/nyheter/hur-mycket-av-sverige-kan-en-utlandsk-miljardar-kopa-det-har-sager-svensk-lag
+
+### Arbetsstatus och ordning
+
+- Huvudspår 2 är fortfarande enda aktiva huvudartikel. Endast commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat versionsbundet godkännande; senare versioner får inte föras vidare.
+- Publiceringsvägen är fortsatt blockerad enligt senast dokumenterade status: ingen bekräftad import av GitHub-text till redaktionell admin, Postgres extern åtkomst med tom allowlist och tidigare DNS-fel för publik route. Dessa hinder har inte nytestats i denna körning.
+- PR #38/Synkronicitetsprotokollet förblir nästa huvudartikel men får inte aktiveras före artikel 2:s faktiska LIVE-kontroll.
+- Dagens sidospår har fört Cladonia/Storsjö kapell framåt med en dokumentbaserad kontrollplan och identifierade datum-/arealkonflikter. Det är inte en komplett artikel och inte i godkännandekön.
+- Återkommande hyllning kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-notisen ska fortsatt baseras på National Museum Vasil Levski och Bulgariens nationalbibliotek; inga okontrollerade citat.
+
+
+## Daglig redaktionskontroll – 27 november 2026, EuroHPC-korrigering
+
+**Viktig rättelse i huvudspår 2:** EuroHPC JU:s officiella upphandlingssida har en ny uppdatering daterad **25 november 2026**. Lot 2 (storskaliga AI-gigafabriker) har förlängts från 3 december till **30 december 2026 kl. 17.00 Europe/Luxembourg**. Lot 1 kvarstår till **4 februari 2027 kl. 17.00**. Sista dag för frågor om Lot 2 är **9 december 2026**. Status visas som Open. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+Tidigare uppgifter i denna masterplan och äldre daterade dossiernoter om Lot 2 den 3 december är historiska och supersederade. De får inte återanvändas som aktuell frist. Artikelutkastet och dossiern i PR #71 har korrigerats; den ändringen skapar en ny version och kräver nytt separat chefredaktörsgodkännande. PR #71 förblir Draft. Ingen merge, deploy, DB-ändring, frontendändring eller publicering.
+
+**Versionsläge:** PR #71 hade head `7c4c9efc43cd75fb2911c28f5b05a2846d25ec14` före denna korrigering. PR #73 hade head `bc70b65574d8c31818fe28b02f46d1b715a3be4e`. Nya commit-SHA:n ska hämtas efter filuppdatering och redovisas som nya Draft-versioner.
+
+**Övrig portföljkontroll:** PR #71, #73, #77 och #69 rapporteras Open/Draft. Review submissions kontrollerade för #71, #73 och #77: inga. PR #38 förblir parkerad eftersom artikel 2 saknar godkännande för aktuell version och LIVE-kontroll. Sofia-spåret (#77) har ett researchpaket med nio evidensnoter; det är sidospårsresearch, inte en andra aktiv huvudartikel.
+
+**Publiceringsspärr:** PR #71:s tidigare godkännande omfattade endast commit `e604b54471a563b019251a2ae6fe567b84e73364`. Det gäller inte tidigare head `7c4c9efc43cd75fb2911c28f5b05a2846d25ec14` och inte heller den korrigerade version som nu skapas. Endast uttryckligt godkännande av exakt ny commit kan föra den vidare. PR förblir Draft.
+
+
+**Slutlig head-kontroll 27 november 2026, 08:45 EET:** efter en ytterligare precisering av artikelns EuroHPC-stycke är PR #71:s aktuella Draft-head `e61491b9241997cdb28da757d37401f766b90096` (47 commits, två filer). Denna head ersätter tidigare noterade `71fc990a51a7a218919db00c75817787a89d73b1`. PR #73:s masterplan-head efter dagens dokumentationsuppdatering är `590839f426a83c90739c2813ed98bd2a9c816977`. Båda PR:erna är Open/Draft. Ingen review submission finns för #71. Det tidigare chefredaktörsgodkännandet gäller inte den nya headen.
+
+
+---
+
+## Daglig arbetskontroll – 28 november 2026, 03:16 EET
+
+### Aktiv huvudartikel – PR #71
+- **Artikel:** *Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?*
+- **Aktuell artikelversion:** commit `ad021df5dbb2f2db4f3ce29a62e2fc9e1cf1cfb6`; PR-head efter dossieruppdateringen `9e31b5ce85c7fb765d3c633afb6f79a39d168386`.
+- **Nytt case:** Belgien/Aiseau-Presles. Artikeltexten redogör för Valloniens stopporder 26 november, med tydlig skillnad mellan ursprungligt bygglov och återkallad ändring, partsuppgifter från Greenpeace, rapportering från Belga/AFP/The Guardian samt att misstanke inte är dom. Dossiern listar de fem centrala originalhandlingar som fortfarande saknas.
+- **EuroHPC:** officiell sida direktkontrollerad 28 november. Status Open; Lot 2 30 december 2026 kl. 17.00, Lot 1 4 februari 2027 kl. 17.00, frågor Lot 2 senast 9 december. Äldre 3-decemberdatum är supersederade.
+- **PR-state:** Open/Draft, 49 commits, två ändrade filer. Inga review submissions eller review threads. Aktuell version saknar versionsbundet chefredaktörsgodkännande; tidigare godkännande täckte endast äldre commit `e604b54471a563b019251a2ae6fe567b84e73364`.
+- **Artikelstruktur:** tolv huvudavsnitt, slutsats, faktaruta, primärkällor/partsuppgifter och oberoende rapportering; fulltext, faktakontroll, bildförslag och öppna frågor finns i dossiern. Ingen publiceringsåtgärd.
+
+### GitHub, Render och faktisk route
+- **PR #71:** https://github.com/selotisk-source/Folktribunalen/pull/71 – Open/Draft, head `9e31b5ce85c7fb765d3c633afb6f79a39d168386`.
+- **PR #73:** denna masterplanändring ligger kvar i separat Draft-PR; ingen merge.
+- **Statisk Render-tjänst:** `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`, inte suspenderad, auto-deploy från main. Senaste listade Live-deploy: `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, färdig 16 november 2026 00:24:32 UTC.
+- **Redaktionell backend:** `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`, inte suspenderad, auto-deploy från main. Senaste listade Live-deploy: `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, färdig 4 november 2026 21:22:06 UTC.
+- **Postgres:** status `available`, Free-plan, `ipAllowList=[]`, expiry `2026-12-04T21:18:55Z`. Ingen databasfråga eller ändring gjord.
+- **Route-test 28 november:** `curl` mot startsidan, artikelrouten och backend `/api/health` gav DNS-fel `Could not resolve host`, HTTP `000`. Ingen HTTP-status, rubrik, ingress eller fulltext kunde hämtas. LIVE-kontroll saknas.
+- **Arkitekturspärr:** publika frontend läser statiska arrayer i `src/app.js`; admin kan inte importera PR-fulltext eller binda publicering till exakt commit. Databasstatus och adminväg utgör inte en fungerande publiceringskedja till den publika frontenden.
+
+### Redaktionella beslut och övriga spår
+- PR #71 förblir Draft. Ingen merge, cherry-pick, deploy, DB-ändring, frontendändring eller publicering.
+- PR #38 – Synkronicitetsprotokollet – fortsatt parkerad. Ingen nästa huvudartikel startas före versionsbundet godkännande, fungerande ansluten publiceringsväg och faktisk LIVE-kontroll av artikel 2.
+- PR #69 (Skaga/Hormuz research), PR #77 (Sofia-evidensnoter) och övriga sidospår hålls som research/Draft; inga parallella huvudartiklar.
+- Övriga huvudspår behåller tidigare ordning och status. Cladonia/Storsjö, Religion/Folket/Tradition, Hormuz, Skaga och Sofia är fortsatt research- eller sidospår, inte aktiv huvudartikel.
+- Återkommande hyllning i varje utgåva: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski. Levski-underlag: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Arkivuppgifter skiljs från hyllning/tolkning; inga citat utan originalkontroll.
+
+**Status:** Artikel 2 är fortsatt enda aktiva huvudartikel och komplett utkast i Draft. Faktauppdatering 28 november införd. Godkännande av aktuell commit saknas. Publicering och LIVE-kontroll ej utförda.
+
+
+### Redaktionell korrigering – källklassificering, 28 november 2026
+- I PR #71 flyttades Greenpeace Belgiums pressmeddelande till primär-/partsuppgiftsdelen; det ligger inte längre under oberoende rapportering. Greenpeace är part i ärendet och används inte som oberoende bevis för tillståndsöverträdelse.
+- PR #71:s nya aktuella head efter denna korrigering är `4a49d4d1ab8e740aeaa76e7fb0d08dd07c43eec8`. Ingen versionsbunden chefredaktörsbekräftelse finns för denna head.
+- PR #71 och PR #73 förblir Open/Draft. Inga review submissions/threads på PR #71. Ingen merge, deploy, DB-ändring, frontendändring eller publicering.
+
+
+### Slutlig versionskontroll – 28 november 2026
+- Efter dossierns källklassificeringsnotering är PR #71:s aktuella head `c493f86a04392440797bd8ec24c43cdf5ca3e65d` (51 commits, två ändrade filer). Senaste artikeltextcommit är `4a49d4d1ab8e740aeaa76e7fb0d08dd07c43eec8`; efterföljande commit uppdaterade dossiern.
+- PR #71 är Open/Draft, inga review submissions eller review threads. Det finns inget separat godkännande av denna head.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+
+
+### Källförteckning – numrering korrigerad, 28 november 2026
+- De tre nya oberoende rapporterna om Aiseau-Presles är numrerade 31–33; tidigare poster 28–30 för Uniper/EBRD behålls. Greenpeace är fortsatt separat klassificerad som partsuppgift.
+- PR #71 efter artikel- och dossierkorrigering: head `00da6a75045ddf696740512f8bb4f3ee89a644ae` (53 commits, två ändrade filer). Senaste artikeltextcommit `e7f5d5c9a74f48c8b31e79ca8e42974754972cb2`.
+- PR #71 Open/Draft; inget nytt versionsbundet chefredaktörsgodkännande. Ingen merge eller publiceringsåtgärd.
+
+
+## Daily desk – 29 november 2026, 08:47 EET
+
+### Ny huvudnyhet: Polen tecknar femårigt Palantir-avtal
+
+**Primärkälla:** Polens försvarsministerium publicerade 27 november att ett avtal undertecknats med Palantir Technologies Poland om programvara för ett AI-baserat beslutsstödsystem till de polska väpnade styrkorna. Systemet ska sammanföra och analysera data från flera källor, skapa en lägesbild och presentera handlingsalternativ för befälhavare. Ministeriets pressmeddelande anger inte kontraktsvärdet eller avtalets löptid.  
+Källa: https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje
+
+**Oberoende rapportering:** Reuters rapporterade 27 november att försvarsminister Władysław Kosiniak-Kamysz uppgav ett värde om cirka 300 miljoner USD över fem år. Polskie Radio återger ministeriets och försvarsmaktens uttalanden och uppger att avtalet gäller Maven AI-programvara, med utrullning över försvarsgrenarna.  
+Källor: https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/  
+https://www.polskieradio.pl/395/7784/artykul/3757898%2Cpoland-signs-300m-deal-with-palantir-over-5-years-vows-army-keeps-the-keys
+
+**Redaktionell faktadisciplin:**
+- Skilj mellan vad det polska försvarsministeriets skriftliga pressmeddelande bekräftar och vad ministern uppgav om pris och löptid.
+- Ministeriets företrädare säger att centrala servrar, nycklar och information ska förbli under polska väpnade styrkors exklusiva kontroll. Detta är ett offentligt myndighetsuttalande, inte en oberoende teknisk revision av arkitektur, åtkomst, underleverantörer, telemetri, support eller uppdateringskedjor.
+- Systemet beskrivs som beslutsstöd och analys. Skriv inte att det själv fattar eller verkställer militära beslut.
+- Exakt kontraktstext, bilagor, datalokaliseringskrav, exit-/portabilitetsvillkor, revisionsrätt, modell- och mjukvaruuppdateringar, ansvar vid fel, interoperabilitet och användningsbegränsningar är ännu inte offentligt granskade i detta researchpaket.
+- Avtalet ska följas i huvudspår 1 (Palantir och offentlig makt), inte öppna en parallell huvudartikel. Det berör även europeisk försvarsteknisk suveränitet och bör länkas till huvudspår 2 först när analysen skiljer militär beslutsstödsprogramvara från datacenterkapacitet.
+
+**Föreslagen artikelvinkel:** *Vem håller i nycklarna? Polen tecknar femårigt AI-avtal med Palantir*  
+**Artikeltyp:** Nyhetsanalys / dokumentgranskning.  
+**Ingress:** Polen har tecknat ett femårigt avtal med Palantir om AI-baserat beslutsstöd för försvarsmakten. Regeringen säger att servrar, nycklar och information ska förbli under polsk kontroll. Den avgörande frågan är vad kontroll betyder i praktiken – från dataåtkomst och programuppdateringar till revision, avtalets upphörande och möjligheten att byta leverantör.  
+**Bildförslag:** Foto från den officiella signeringsceremonin hos Polens försvarsministerium; alternativt neutral bild av polska försvarsmaktens ledningsmiljö. Kontrollera fotografens kreditering och återanvändningsvillkor.  
+**Öppna frågor:** Hämta avtalet och bilagor; identifiera exakt produkt-/modulomfattning; fastställ vilka myndigheter/förband som blir användare; granska datakategorier och säkerhetsklassning; kontrollera upphandlingsförfarande, kontraktsvärde och betalningsprofil; få oberoende teknisk bedömning av kontroll- och exitvillkor.  
+**Status:** Researchnot färdig; komplett artikelutkast och faktakontroll återstår. Ingen separat artikel-PR skapad i denna körning. Ingen godkännandekö ännu.
+
+### Aktiv huvudartikel – PR #71
+
+- PR #71 är Open/Draft. Den senaste PR-body anger head `7af1283e12294f7dfbad8fd4a922da974cec72f9`; äldre godkännanden omfattar inte denna version. Ingen review submission har registrerats. PR:n förblir Draft.
+- EuroHPC Lot 2-deadline är 30 december 2026 kl. 17.00; Lot 1 4 februari 2027 kl. 17.00; frågor om Lot 2 senast 9 december. Officiell upphandlingssida: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Portugalbeslutet 26 november om strategisk status och nätanslutning upp till 260 MVA är en nationell kandidaturåtgärd, inte bevis på formell anbudsinlämning, EuroHPC-tilldelning eller driftsatt kapacitet.
+- Belgien/Aiseau-Presles: skilj myndigheternas stoppinstruktion från Googles partsuppgift om auktoriserat arbete; ingen brottslighet är fastställd.
+
+### GitHub – öppna PR:er kontrollerade 29 november
+
+- PR #71 – Europas AI-infrastruktur: Open/Draft.
+- PR #73 – masterplan: Open/Draft.
+- PR #85 – Skaga kronologi: Open/Draft.
+- PR #77 – Sofia: Open/Draft.
+- PR #84 – Hormuz: Open/Draft.
+- PR #87 – Cypern/Larnaca arkeologiska platser: ny Open/Draft-researchnot, inte huvudartikel.
+- PR #38 – Synkronicitetsprotokollet: Open/Draft och parkerad.
+- Inga av dessa har godkänts för merge genom denna körning. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts.
+
+### Publiceringsspärr – senaste kända läge
+
+Render-metadata i den senaste dokumenterade kontrollen: frontend och backend har äldre LIVE-deployments, men DNS/HTTP-route gav tidigare DNS-fel och Postgres hade tom IP-allowlist. Dessa är historiska mätvärden från kontrollen 29 november 02:23 EET; ingen ny HTTP- eller databasanslutning har genomförts i denna körning. Publicering får inte ske förrän adminvägen fungerar och den exakt godkända committen kan importeras och verifieras på den publika sidan.
+
+### Portföljstatus – huvudordning
+
+1. Palantir och offentlig makt – LIVE enligt tidigare route-test; ny Polen-affär tillför viktig uppföljning.
+2. Europas AI-datacenter – enda aktiva huvudartikel, PR #71 Draft.
+3. Synkronicitetsprotokollet – PR #38 parkerad tills artikel 2 är LIVE-kontrollerad.
+4. Sofia – staden under staden – PR #77 research.
+5. Europas strategiska råvaror – PR #83 research.
+6. NVIDIA och aktiepant – research; faktisk pantsättning måste beläggas separat från GPU-finansiering.
+7. Libanons kristna historia – PR #82 och relaterade Draft-delar.
+8. Kyrkorna som överlevde imperierna – huvudartikel återstår.
+9. Fennoskandien – huvudartikel återstår.
+
+Separata serier: ODJURET UR DJUPET, Cladonia/Storsjö kapell i Härjedalen, Skaga kapell, Böckernas väg till Athos och Från skrift till storebror fortsätter som sidospår. Storsjö kapell i Härjedalen får inte sammanblandas med Storsjön vid Östersund/Frösön.
+
+### Återkommande hyllning
+
+Varje utgåva ska fortsatt omfatta Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-notisen ska länka till National Museum Vasil Levski och Bulgariens nationalbibliotek:
+- https://vlevskimuseum-bg.org/en/documentary-heritage/
+- https://www.nationallibrary.bg/levski/
+
+**Arbetsbeslut:** PR #71 är fortsatt enda aktiva huvudartikel och Draft. Polen–Palantir-avtalet blir en ny evidensnot inom huvudspår 1. PR #38 förblir parkerad. Ingen publicering eller produktionsändring utförs utan separat versionsbundet chefredaktörsgodkännande.
+
+
+## Daglig redaktionskontroll – 30 november 2026, 08:04 EET
+
+### Källkontroll och nyhetsläge
+- **EuroHPC AI-gigafabriker (primärkälla direktöppnad 30 nov):** anropet EUROHPC-2026-CEI-AIGF-01 visas som Open. Uppdateringen 25 november anger Lot 2-frist 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1 4 februari 2027 kl. 17.00; frågor om Lot 2 senast 9 december. Alla tidigare draft- och inlämnade anbud i det gamla systemet ska återskapas och lämnas via de nya länkarna. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Källkonflikt i sekundärbevakning:** flera sekundära artiklar och aggregatorer visar fortfarande äldre/inkorrekta kombinationer av Lot 1/Lot 2-datum. Den direktöppnade EuroHPC-sidan styr. Äldre uppgift om Lot 2 den 3 december är supersederad; använd inte sekundära sammanställningar utan kontroll mot aktuell upphandlingssida.
+- **Palantir–Polen (27 nov):** Reuters rapporterar femårigt avtal om cirka USD 300m enligt försvarsministern. Polens försvarsministeriums pressmeddelande bekräftar avtalet och dess avsedda funktion, men värde/löptid ska attribueras till ministern/Reuters. Uppgiften om att Polen behåller servrar, nycklar och data är ett offentligt ministeruttalande, inte en oberoende teknisk revision. Källor: https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/ ; https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje
+- **Hormuz:** Financial Times rapporterar 30 nov om återkommande attacker mot fartyg och ökade riskpremier, men denna bevakning är sekundär och ska jämföras med JMIC/UKMTO incidentnotiser och IMO:s sammanställning innan konkreta antal eller ansvar tillskrivs. https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790
+
+### PR- och godkännandekontroll
+- GitHub-sökning 30 nov visar PR #71 och #73 som öppna. PR #71:s body anger aktuell head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf`; PR #73:s body anger aktuell head `2435b0cad01ef582fc728a1af3f7806b4117d6d6`. PR #71 är 56 commits/två filer enligt PR-body.
+- Review-submission-listor för PR #71 och #73 returnerade inga review submissions. Inline review-thread-listor returnerade inga trådar. Detta är en kontroll av formella GitHub-reviewobjekt, inte ett påstående om att inga kommentarer eller externa beslut finns.
+- Båda PR:erna ska förbli Open/Draft. Ingen Ready for review, merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+- Tidigare chefredaktörsgodkännande för artikel 2 gäller endast den då uttryckligen angivna committen och omfattar inte aktuell head `a43be5c13f45aa1e6fb0f52a69cedf4c10ff85bf`. Aktuell version kräver nytt uttryckligt versionsbundet godkännande.
+
+### Portfölj och arbetsordning
+- Aktiv huvudartikel: PR #71 – *Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?* Komplett artikel/dossier finns i PR. Dagens EuroHPC-kontroll bekräftar redan införda datum; ingen sakändring i manus behövs utifrån dagens kontroll.
+- Nästa huvudartikel: PR #38 – *Synkronicitetsprotokollet*, fortsatt parkerad tills PR #71 har separat godkännande av exakt aktuell commit, publicerats genom fungerande redaktionell adminväg och verifierats LIVE med HTTP-status samt rubrik, ingress och fulltext.
+- Övriga huvudspår kvarstår: Palantir/offentlig makt (ny Polen-affär som evidensnot i samma spår); Sofia (PR #77); strategiska råvaror (PR #83); NVIDIA/aktiepant (bevisning om faktisk pantsättning saknas); Libanon (PR #82 och relaterade utkast); kyrkorna som överlevde imperierna (huvudartikel återstår); Fennoskandien (huvudartikel återstår).
+- Separata projekt kvarstår som sidospår/Draft: ODJURET UR DJUPET; Cladonia/Storsjö kapell i Härjedalen; Skaga kapell; Böckernas väg till Athos; Från skrift till storebror; Cypern/Larnaca; Frölunda; Varna/Svarta havet; Hormuz. Storsjö kapell i Härjedalen ska hållas geografiskt och källmässigt åtskilt från Storsjön vid Östersund/Frösön.
+- Återkommande hyllning i varje utgåva: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-materialet ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek: https://vlevskimuseum-bg.org/en/documentary-heritage/ ; https://www.nationallibrary.bg/levski/.
+
+### Teknisk publiceringsstatus
+- Senaste dokumenterade Render-metadata: statisk frontend och backend har äldre LIVE-deployments från 16 respektive 4 november och auto-deploy från main. Postgres metadata-status available, Free-plan, tom `ipAllowList`, expiry 4 december 2026 21:18:55 UTC.
+- Senaste faktiskt dokumenterade route-test gav DNS-fel/HTTP 000 för startsida, artikelroute och backend `/api/health`. Detta har inte nytestats 30 november; ingen ny HTTP-status kan rapporteras.
+- Arkitekturspärr kvarstår i dokumentationen: frontend läser statiska artikelarrayer; admin importerar inte PR-fulltext och binder inte publicering till exakt godkänd commit. Ingen fungerande end-to-end publiceringskedja är påvisad.
+- Ingen merge, deploy, DB-ändring, frontendändring eller publicering genomförd.
+
+### Återstående arbetssteg
+1. Återupprätta och testa den anslutna admin-/databasvägen samt verifiera att den kan importera exakt godkänd commit.
+2. Invänta separat godkännande av PR #71:s aktuella head.
+3. Efter godkännande: publicera enbart den godkända versionen via redaktionens adminväg och kontrollera faktisk HTTP-status, rubrik, ingress och fulltext.
+4. Först därefter aktiveras PR #38 som nästa huvudartikel.
+
+
+## Senaste arbetskontroll – 2 december 2026, 08:22 EET
+
+### Versions- och publiceringskontroll
+- PR #71 är Open/Draft, head `39e1ff56d9342651e934b8efff57e639b674a0dd`, 62 commits och två ändrade filer enligt PR-metadata. Artikeltextcommit enligt PR-beskrivningen: `027ce7309b312f737232bf0012ba3cfae77add42`. Den aktuella revisionen saknar separat chefredaktörsgodkännande. Äldre godkännande av `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` gäller inte senare ändringar.
+- PR #73 är Open/Draft, head `256fc1ba0f6ec59fb4ac036624bc18fa85c8facc`. Denna uppdatering är fortsatt dokumentation i Draft.
+- PR #85, #87, #84, #78, #77, #83, #82, #61 och #38 kontrollerades: samtliga Open/Draft. PR #38 Synkronicitetsprotokollet är fortsatt parkerad.
+- Ingen merge, cherry-pick till main, deploy, databasändring, frontendändring eller LIVE-publicering utfördes.
+
+### Publik och teknisk status
+- Senaste dokumenterade faktiska HTTP-kontroll: 1 december ca 08:15 EET — startsida HTTP 200; AI-artikelroute HTTP 200 men Meta/Ofcom-rubrik/underrubrik kopplad till AI-infrastruktur-ingress/brödtext; backend `/api/health` HTTP 503.
+- Curl-kontroll 2 december gav DNS-upplösningsfel (exit 6) för startsida, AI-route och backend. Ingen ny HTTP-status kunde fastställas.
+- Render-listning 2 december: statisk webbplats och backend aktiva/ej suspenderade, auto-deploy från main. Backend IP-allowlist `0.0.0.0/0`. Postgres anges som available men dess egen `ipAllowList=[]`; utgång 4 december 2026 kl. 21:18:55 UTC (23:18:55 Sofia-tid).
+- Frontendens artikeldata ligger i statiska arrayer i `src/app.js`; admin importerar inte PR-fulltext och binder inte publicering till godkänd commit. Databas- och adminvägen är därför inte en fungerande publiceringskedja.
+- Nästa tekniska arbete: fastställ DNS/HTTP igen, återställ backendens health, hantera Postgres-allowlist/utgång och bygg/verifiera en adminimport som bevarar exakt godkänd commit. Inga ändringar görs före versionsbundet godkännande där sådant krävs.
+
+### Aktiv huvudartikel – spår 2
+**Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?**
+- Komplett artikel med ingress, tolv huvudavsnitt, slutsats, faktaruta och källförteckning; dossier med bildförslag, faktakontroll, öppna frågor och route-evidens.
+- Lombardiet: artikeltexten skiljer ANSA:s beskrivning (minst 60 procent av årligt elbehov från förnybara källor) från Reuters formulering (upp till 60 procent av el som inte produceras på plats via avtal om förnybar el). Slutlig lagtext/BURL-publicering och ikraftträdandedag saknas; formuleringarna får inte slås ihop.
+- EuroHPC: Lot 2 sista anbudsdag 30 december 2026 kl. 17.00; Lot 1 4 februari 2027 kl. 17.00. Lot 2-förlängningen har oberoende rapportering från Agence Europe 27 november. Ingen tilldelning har identifierats.
+- Nästa steg: kontrollera slutlig Lombardiet-lagtext/BURL och gör en sista artikel-/dossierjämförelse. Lägg aktuell commit i chefredaktörens godkännandekö utan att ändra Draft-status.
+- PR #38 förblir parkerad tills PR #71 fått separat godkännande av exakt aktuell commit, gått via ansluten adminväg och kontrollerats LIVE med korrekt rubrik, ingress och fulltext.
+
+### Huvudspår och sidoprojekt – statuskontroll 2 december
+- **1 Palantir/offentlig makt:** huvudartikel NHS LIVE enligt tidigare kontrollerad route; Polen-avtalet 27 november är kompletterande research. Skillnaden mellan 25 novembers uppgift om att bindande avtal saknades och 27 novembers besked om avtal med Palantir Technologies Poland ska redovisas med datum, juridisk part och dokumenttyp.
+- **2 Europas AI-infrastruktur:** aktiv huvudartikel, PR #71 Open/Draft.
+- **3 Synkronicitetsprotokollet:** PR #38 Open/Draft, parkerad; utkastet skiljer upplevelse av meningsfulla sammanträffanden, algoritmisk serendipitet och obelagd acausalitet.
+- **4 Sofia – staden under staden:** PR #77 Open/Draft; nio evidensnoter, komplett huvudartikel återstår.
+- **5 Strategiska råvaror:** PR #83 Open/Draft som daterad evidensnot till befintligt tungstenutkast; skilj tungstenprojektet från separat, icke-bindande SuperCritical-term sheet. Huvudartikel återstår.
+- **6 NVIDIA och aktiepant:** PR #14, #23 och #47 enligt tidigare portfölj; dokumenterad kedja för faktisk pantsättning av NVIDIA-aktier saknas. Skilj aktiepant från GPU-/serverfinansiering.
+- **7 Libanon:** PR #82 Open/Draft om UNIFIL:s överlämning och mandat; huvudartikeln om Geagea, Gemayel-familjen, Syrien och kyrkan återstår.
+- **8 Kyrkorna som överlevde imperierna:** ingen komplett huvudartikel; Wiesbaden, Warszawa och Prag kräver separata byggnads- och församlingskällor. Sofia/Varna är möjliga fortsättningar.
+- **9 Fennoskandien:** PR #61 Open/Draft om SOU 2026:58/markrätt är ett separat granskningsutkast; bred huvudartikel om urberg, skog och häst återstår.
+- **ODJURET UR DJUPET:** PR #78 Open/Draft. Symbolisk parallell mellan Uppenbarelsebokens odjur och Storsjöodjuret; ingen historisk påverkan får påstås utan belägg.
+- **Cladonia/Storsjö kapell i Härjedalen:** PR #4 och #32, research/Draft. Fastighetsgränser, lagfart, fornlämningar och lokala rättigheter behöver primärkontroll. Håll åtskilt från Storsjön vid Östersund/Frösön.
+- **Skaga kapell:** PR #85 Open/Draft, kronologi/dendrokronologi. Åttadelad serie kvarstår; sägner skiljs från dokumenterad byggnadshistoria.
+- **Böckernas väg till Athos:** PR #26 och #76, Draft/research; fullständig sammanhållen artikel återstår.
+- **Från skrift till storebror:** PR #21, #41, #45 och #54, delutkast; sammanhållen huvudtext återstår.
+- **Hormuz:** PR #84 Open/Draft; JMIC/UKMTO/IMO-händelser hålls åtskilda från obekräftade partsuppgifter.
+- **Cypern/Larnaca:** PR #87 Open/Draft, separat arkeologisk evidensnot; inte aktiv huvudartikel.
+- **Frölunda:** PR #74 enligt tidigare logg; ortnamnsbelägg och Västra/Östra Frölunda hålls åtskilda.
+- **Varna/Svarta havet:** PR #80 enligt tidigare logg; separat regionalt spår.
+
+### Återkommande hyllning
+Behåll Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-texten ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek; inga citat tillskrivs utan kontroll mot originalhandling.
+
+
+## Nyhetsuppdatering – 2 december 2026, 08:22 EET
+
+### Hormuz – ny partsuppgift och marknadsreaktion
+- Reuters 2 december rapporterar att Irans revolutionsgard säger att tre tankfartyg träffats av minor när de försökte lämna sundet via en rutt som Teheran betraktar som otillåten. Fartygen är inte identifierade i uppgiften. Klassificera detta som **iransk partsuppgift**, inte oberoende bekräftat antal träffade fartyg.
+- Reuters samma dag rapporterar Brent 95,08 USD/fat och WTI 86,74 USD/fat vid publicering, efter mer än 4 USD/fat uppgång föregående session. Reuters citerar analytiker som beskriver rörelsen som huvudsakligen geopolitisk riskpremie; det är analytikertolkning, inte fastställd kausal uppdelning.
+- En kommersiell tracker anger tre transiter den 29 november med IMF PortWatch som underlag. Använd inte tracker-sammanfattningen som ersättning för IMF:s originaldata; hämta och tidsstämpla originalserien innan kvantitativa slutsatser.
+- Källor: Reuters 2 december (https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-of-hormuz-2026-12-01/ ; https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-of-hormuz-2026-12-02/). Status: uppföljningsnot krävs; incidenterna får inte slås ihop utan fartygsidentiteter och tidslinje.
+
+### Palantir – Q3 2026
+- Reuters 2 november: Q3-intäkter 2,31 miljarder USD, cirka 96 procent högre år över år; US commercial 984 miljoner USD och US government 953 miljoner USD. Bolagets Q4-prognos var 2,649–2,653 miljarder USD; helårsprognos 8,530–8,534 miljarder USD.
+- Reuters noterar att US commercial contract value-tillväxten saktade till 11 procent år över år från över 153 procent föregående kvartal. Redovisa intäkter, kontraktsvärde och prognos som olika mått.
+- Källa: Reuters 2 november 2026, https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/. Nästa kontroll: jämför mot Palantirs 10-Q/earnings release och SEC-inlämning; Reuters-sammanfattningen är inte primärkälla.
+
+### AI-infrastruktur – möjlig OpenAI/SB Energy-affär
+- Reuters 2 december återger The Information om samtal om cirka 300 MW specialdesignade OpenAI Jalapeño-chip i ett datacenter som OpenAI skulle hyra av SoftBank-stödda SB Energy. Uppgiften är rapporterad som pågående diskussion, inte slutfört avtal. Håll den utanför fastslagna kapacitets- och investeringssummor tills parterna eller avtalshandlingar bekräftar.
+- Källa: Reuters 2 december 2026, https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/.
+
+### Gripen över Polen
+- Försvarsmakten 20 november bekräftar att svenska JAS 39 Gripen deltog under natten i luftförsvarsinsats över Polen efter upptäckt av oidentifierade objekt; svenska piloter följde flera mål. Polska F-16, nederländskt lufttankningsflyg och stridsledningsflyg deltog också. Flera kränkningar misstänktes, men myndighetens formulering fastställer inte identiteten på samtliga objekt.
+- Primärkälla: https://www.forsvarsmakten.se/aktuellt/nyheter/jas-gripen-i-luftforsvarsinsats-over-polen/ (20 november 2026).
+- Regeringsbeslutet 6 oktober om svenskt luftförsvarsbidrag från december är en separat rotations-/mandatuppgift och får inte blandas ihop med den specifika insatsen 20 november: https://government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/.
+
+### Redaktionell avgränsning
+Nyhetsuppgifterna ovan är daterade till 2 december och är evidensnoter, inte nya huvudartiklar. De ändrar inte huvudartikelordningen. Alla artikel-PR fortsätter i Draft tills chefredaktörens separata godkännande av exakt aktuell commit.
+
+
+## Arbetskontroll – 3 december 2026, 08:23 EET
+
+### Primärkontroll: EuroHPC AI Gigafactories
+EuroHPC:s officiella utlysningssida öppnades direkt på nytt den 3 december. Status anges som **Open**. Uppdateringen daterad 25 november styr:
+- **Lot 2:** 30 december 2026 kl. 17.00, Europe/Luxembourg.
+- **Lot 1:** 4 februari 2027 kl. 17.00, Europe/Luxembourg.
+- Sista dag för frågor om Lot 2: 9 december 2026.
+- Alla gamla utkast och redan inlämnade anbud i det tidigare systemet ska återskapas och lämnas via de nya länkarna. Ingen tilldelning eller vinnande konsortiegrupp framgår av sidan.
+
+Tidigare uppgift om 3 december som Lot 2-deadline är **supersederad** av den daterade uppdateringen 25 november. Denna uppgift ska inte återanvändas. Den officiella sidan visar uttryckligen 30 december och 4 februari. Oberoende rapportering från Agence Europe 27 november bekräftar Lot 2-förlängningen.
+Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+Oberoende källa: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+### Palantir–Polen
+Polens försvarsministerium bekräftar att avtal med **Palantir Technologies Poland** undertecknades i Warszawa den 27 november 2026 för programvara till ett AI-baserat beslutsstödsystem för försvarsmakten. Reuters rapporterar cirka 300 miljoner USD över fem år, med hänvisning till försvarsministern. Belopp och löptid ska därför attribueras till ministern/Reuters; myndighetens pressmeddelande bekräftar undertecknandet och syftet men ger inte samma fullständiga ekonomiska specifikation.
+Primärkälla: https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje
+Oberoende källa: https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/
+Ny oberoende försvarsrapportering 30 november identifierar systemet som Maven Smart System. Detaljer om dataåtkomst, support, uppdateringar, nyckelhantering, revision och exitvillkor är fortfarande öppna frågor. Detta är en kompletterande evidensnot inom huvudspår 1, inte en ny huvudartikel.
+
+### Hormuz – ny rapporterad incident
+Reuters 2 december återger iranska flottans och revolutionsgardets uppgifter om tankfartyg som ska ha träffats av minor och fattat eld. Reuters noterar att det är oklart om vissa uppgifter avser överlappande incidenter och att myndigheters redogörelser inte alltid överensstämmer. Klassificera uppgifterna som **iranska partsuppgifter** tills de matchats fartyg för fartyg mot UKMTO/JMIC/IMO, AIS, position och tidslinje. Lägg inte ihop de rapporterade talen till en bekräftad totalsiffra.
+Reuters: https://www.reuters.com/world/middle-east/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz-2026-12-02/
+Financial Times 3 december rapporterar om ökande dubbla ship-to-ship-överföringar och återger Braemar-uppskattningar; använd dessa som attribuerade branschuppgifter, inte officiell trafikstatistik:
+https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a
+
+### PR- och godkännandekontroll
+GitHub-kontrollen 3 december:
+- **PR #71:** Open / Draft; head `e08fd4dca2e1874b27eac20450554d3a9c82d02c`; 66 commits; två filer. Artikeltextcommit `bdd6453514d0fdb2fb263493b851a3e74b0565d6`; dossiercommit/head `e08fd4dca2e1874b27eac20450554d3a9c82d02c`.
+- **PR #73:** Open / Draft; tidigare head före denna uppdatering `efba6b5b60db799743b7c15ad2244f492901a277`; 95 commits och sju filer enligt PR-metadata.
+- **PR #38:** Open / Draft, parkerad; kanonisk text `editorial/drafts/2026-11-10-synkronicitet-feedbacksystem.md`.
+- Review submissions och inline review threads för PR #71 och #73 returnerade tomma listor i dagens kontroll.
+- Äldre versionsbundet godkännande av PR #71 gäller endast `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a`. Det gäller inte aktuell head. PR #71 ska förbli Draft.
+
+Övriga aktiva research-PR:er i portföljen: #74 Frölunda, #76 Athos, #77 Sofia, #78 ODJURET UR DJUPET, #80 Varna/Svarta havet, #81 Cypern, #82 Libanon, #83 strategiska råvaror, #84 Hormuz, #85 Skaga och #87 Larnaca. De är separata research-/sidospår och får inte flytta huvudartikelordningen.
+
+### Huvudspår – levande status
+1. **Palantir och offentlig makt:** befintlig NHS-artikel LIVE enligt tidigare kontrollerad route; Polen-avtalet 27 november tillför en ny evidensnot. Fullständig kontrakts- och åtkomstgranskning återstår.
+2. **Europas AI-infrastruktur:** enda aktiva huvudartikel, PR #71 Open/Draft. Komplett manus och dossier finns; slutlig kontroll av Lombardiets antagna lagtext/BURL och sista intern konsistenskontroll återstår.
+3. **Synkronicitetsprotokollet:** PR #38 Open/Draft, parkerad tills artikel 2 är separat godkänd, publicerad via admin och verifierad LIVE.
+4. **Sofia – staden under staden:** PR #77, nio evidensnoter; sammanhållen huvudartikel återstår.
+5. **Europas strategiska råvaror:** PR #83 är evidensnot till befintligt tungstenutkast; skilj tungstenprojekt från separat icke-bindande SuperCritical-term sheet. Huvudartikel återstår.
+6. **NVIDIA – aktier som säkerhet för lån:** PR #14, #23 och #47; faktisk pantsättning måste beläggas. Skilj aktiepant från GPU-/serverfinansiering och computeåtaganden.
+7. **Libanons kristna historia:** PR #82 om UNIFIL-övergången är kompletterande research. Huvudartikeln om Geagea, Gemayel-familjen, Syrien och kyrkan återstår.
+8. **Kyrkorna som överlevde imperierna:** huvudartikel återstår; Wiesbaden, Warszawa och Prag behöver separata byggnads-, församlings- och arkivkällor. Sofia och Varna är möjliga fortsättningar.
+9. **Fennoskandien:** PR #61 är ett avgränsat delcase om markrätt; huvudartikeln om urberg, skog och häst återstår.
+
+### Separata projekt och serier
+- **ODJURET UR DJUPET:** PR #78. Symbolisk parallell mellan Uppenbarelsebokens odjur och Storsjöodjuret; ingen historisk påverkan får påstås utan belägg.
+- **Cladonia/Storsjö kapell i Härjedalen:** PR #4 och #32. Markförvärv, fastighetsgränser, fornlämningar och lokala rättigheter kräver primärkontroll. Håll geografiskt åtskilt från Storsjön vid Östersund/Frösön.
+- **Skaga kapell:** PR #69 och #85. Åttadelad serie; dendrokronologiska provresultat skiljs från byggnadsdatering och sägner.
+- **Böckernas väg till Athos:** PR #26 och #76. MOmA/katalogstatus och osmanskt arkivmaterial; sammanhållen artikel återstår.
+- **Från skrift till storebror:** PR #21, #41, #45 och #54. Delutkast; sammanhållen huvudtext återstår.
+- **Cypern/Larnaca:** PR #87, separat research.
+- **Frölunda:** PR #74, separat ortnamns- och arkivspår.
+- **Varna/Svarta havet:** PR #80, undervattenskulturarv och sjöfart.
+- **Hormuz:** PR #84, daterade incidentnoter; håll varje händelse separat.
+
+### Återkommande hyllning
+Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-materialet ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek:
+- https://vlevskimuseum-bg.org/en/documentary-heritage/
+- https://www.nationallibrary.bg/levski/
+Inga citat tillskrivs utan kontroll mot originalhandling.
+
+### Teknisk publiceringsstatus
+- PR #71 och #73 förblir Open/Draft.
+- Senaste dokumenterade route-test 3 december ca 03:06 EET gav DNS-fel (curl exit 6) för publik startsida, AI-route och backend health. Tidigare HTTP-test 1 december: startsida 200, AI-route 200 med felaktig Meta/Ofcom-rubrik kopplad till AI-ingress/brödtext, backend health 503. Ingen ny HTTP-status kunde fastställas i denna körning.
+- Render metadata 3 december: frontend/backend aktiva, auto-deploy från main. Senaste frontend-deploy 16 november (`a43f1579058824a36ccad6245d4616551505431e`); AI-infrastrukturdeploymenten från samma datum deaktiverades. Backendens senaste LIVE-deploy 4 november (`6a835783553565f239864a9da7160d9f79f692b2`).
+- Postgres anges som available men `ipAllowList=[]`; read-only `SELECT 1` nekades. Registrerad utgång 4 december 2026 kl. 21:18:55 UTC (23:18:55 Sofia-tid).
+- Frontendens artikeldata ligger i statiska arrayer i `src/app.js`; adminimport som binder artikelpublicering till exakt godkänd GitHub-commit är inte påvisad.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering utförd.
+
+### Nästa arbetsordning
+1. Slutför slutlig faktakontroll av artikel 2, inklusive Lombardiets slutliga lagtext/BURL och dossierns källkonsistens.
+2. Lägg PR #71:s exakta aktuella head i chefredaktörens godkännandekö; håll PR Draft.
+3. Återställ DNS/backend och lös Postgres-allowlist samt databasens utgång.
+4. Efter separat godkännande av exakt commit: använd endast redaktionens adminväg och kontrollera HTTP-status, korrekt rubrik, ingress och fulltext.
+5. Aktivera först därefter PR #38 som nästa huvudartikel.
+
+
+### Fördjupad nyhetskontroll – USA:s kongress och Palantirs Q3 (3 december 2026)
+
+**USA:s kongress – väljarnas resultat kontra sittande mandat**
+- AP rapporterar att demokraterna säkrat minst 259 platser i representanthuset; tre valkretsar återstår att avgöra i den rapporteringen. Senaten går mot en 56–44-demokratisk majoritet i den tillträdande 120:e kongressen.
+- Den nya kongressen tillträder 3 januari 2027. Fram till dess kontrollerar den nuvarande kongressen fortfarande lagstiftningsarbetet; skriv inte att demokraterna redan innehar majoriteten i den sittande kongressen.
+- Chuck Schumer omvaldes 1 december till demokratisk ledare i senaten efter en intern omröstning 38–12 mot Chris Van Hollen. Detta är en intern caucus-ledaromröstning, inte en omröstning i hela senaten.
+- Reuters 3 december återger Hakeem Jeffries prioriteringar för den kommande representanthusmajoriteten: förslag om förbud mot aktiehandel för kongressledamöter, immigrationsreform och återställande av SNAP-medel. Detta är politiska avsikter, inte antagen lagstiftning.
+Källor: AP, 26 november (minst 259 platser, tre kvar): https://apnews.com/article/07b3ccbe60db7c1d3d3f3087d8fca721 ; Reuters, 3 december (Jeffries agenda): https://www.reuters.com/legal/government/stock-trade-ban-dreamer-migrants-food-stamp-benefits-topping-us-house-democrats-2026-12-03/ ; AP, 1 december (Schumer 38–12): https://apnews.com/article/cd7901af20eab71fd9a282c3a7d665c4
+
+**Palantir Q3 2026 – primärkällan hämtad**
+- Palantirs Form 10-Q för kvartalet som avslutades 30 september 2026 redovisar intäkter på USD 2 313,411 miljoner (unaudited), jämfört med USD 1 181,092 miljoner samma kvartal 2025. Detta är redovisad GAAP-intäkt, inte kontraktsvärde eller prognos.
+- Bolagets Q3 Business Update anger US commercial revenue USD 984m och US government revenue USD 953m; US commercial översteg därmed US government för första gången enligt bolagets egen presentation.
+- Reuters rapporterar att US commercial contract value-tillväxten saktade till 11% år över år från över 153% föregående kvartal. Håll detta mått åtskilt från intäkter och backlog.
+Primärkällor: Palantir Q3 2026 Form 10-Q: https://investors.palantir.com/files/2026%20Q3%20PLTR%2010-Q.pdf ; Palantir Q3 Business Update: https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf
+Oberoende rapportering: Reuters 2 november: https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/
+
+**Hormuz – trafikens anpassning**
+Financial Times 3 december rapporterar om dubbla ship-to-ship-överföringar för att minska exponeringen mot hot och om Braemars uppskattningar av volymer. Uppgifterna ska attribueras till FT/Braemar. De är inte officiell IMO-, UKMTO- eller JMIC-statistik och ska inte användas som sådan.
+Källa: https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a
+
+
+---
+
+## Arbetskontroll – 4 december 2026, 08:05 EET
+
+### Ny evidens och korrigeringar
+- **Hormuz:** UKMTO:s incidentlista visar UKMTO #229, daterad 2 december: LNG-tanker träffad av okänt projektilföremål under utgående passage genom sundet; besättningen uppges säker, skade- och miljöbedömning okända. UKMTO #228 avser en separat tankerincident 27 november norr om Khasab. Håll incidenterna åtskilda; projektilens ursprung/ansvar är inte fastställt. Primärkälla: https://www.ukmto.org/recent-incidents
+- **USA:s kongress:** NPR:s AP-baserade resultattavla uppdaterad 4 december 00:54 ET visar 260 D / 173 R i representanthuset och 54 D + 2 oberoende som grupperar sig med D / 44 R i senaten. Detta gäller den tillträdande kongressen; den nya kongressen börjar 3 januari 2027. Källa: https://apps.npr.org/2026-election-results/
+- **EuroHPC:** officiell upphandlingssida kontrollerad 4 december, status Open. Lot 2 deadline 30 december 2026 kl. 17.00; frågor om Lot 2 senast 9 december; Lot 1 deadline 4 februari 2027 kl. 17.00. Alla gamla utkast/inlämningar måste återskapas via nya länkar. Ingen tilldelning/vinnare har identifierats. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Palantir Q3:** behåll primärvärdena från Form 10-Q och bolagets Q3 Business Update i den tidigare evidensnoteringen. Skilj redovisad GAAP-intäkt från kontraktsvärde, backlog och prognos. Polen-avtalet 27 november med Palantir Technologies Poland är en kompletterande evidensnot; frågor om dataåtkomst, support, nyckelhantering, revision och exitvillkor är ännu öppna.
+
+### GitHub – faktisk kontroll
+- Masterplanen har hämtats från den befintliga arbetsgrenen `editorial/masterplan-status-2026-11-18-draft-gate`; aktuell blob före denna uppdatering var `3f3152c10f5838a6babbe5dd238fc4b82aa15ec4`.
+- Ny evidensnot har skapats i samma arbetsgren: `editorial/evidence-notes/2026-12-04-desk-update-hormuz-congress-eurohpc-render.md`.
+- PR #71 och #73: senast inlästa review-submission-listor och inline review threads var tomma. Den senast inlästa masterplanen anger PR #71 Open/Draft, head `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`, utan godkännande av aktuell version. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat versionsbundet chefredaktörsgodkännande. Ingen ny review har registrerats i denna körning. PR #71 ska hållas i Draft.
+- PR #73:s senaste inlästa arbetsgren är fortsatt den befintliga masterplan-grenen; ingen Ready-for-review-åtgärd eller merge har gjorts.
+
+### Render/Postgres – faktisk kontroll 4 december
+- Render listar `folktribunalen` (statisk webbplats) och `folktribunalen-editorial` (backend) som aktiva/ej suspenderade, med auto-deploy från `main`.
+- `folktribunalen-db` har status `available`, men `ipAllowList=[]`.
+- Read-only `SELECT 1` avvisades uttryckligen: databasen blockerar externa anslutningar eftersom IP-allowlisten är tom. Render anger att den hostade MCP-anslutningen saknar IP-adress som kan tillåtas; lokal Render MCP-anslutning krävs eller måste nätverksåtkomsten konfigureras av behörig administratör.
+- Registrerad Postgres-utgång: **4 december 2026 kl. 21:18:55 UTC / 23:18:55 Sofia-tid**. Detta är dagens driftprioritet. Ingen DB-skrivning, planändring eller annan databasändring har gjorts.
+- Tjänsternas status som aktiva bevisar inte att publik DNS, HTTP-route eller artikelinnehåll fungerar. Senaste dokumenterade route-test är 3 december 03:06 EET (DNS exit 6 för startsida, AI-route och backend health); ingen ny HTTP-status har fastställts 4 december.
+
+### Nio huvudspår – status
+1. **Palantir/offentlig makt:** NHS-huvudartikel LIVE enligt tidigare verifierad route; Polen-avtalet 27 november kompletterande research. Q3 primärdata från Form 10-Q och Business Update finns i dossier.
+2. **Europas AI-infrastruktur:** enda aktiva huvudartikel, PR #71 Open/Draft. Senast inlästa head i masterplanen `69aa097e38f29a4c3b797b56c6b1d9f451bb570e`; artikeltextcommit `c0df083970458113d00448f4104dde689e42d6cf`. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har godkännande. Slutlig Lombardiet-lagtext/BURL saknas; ange inte slutlig procentsats/rättsverkan. EuroHPC-deadlines ovan är uppdaterade.
+3. **Synkronicitetsprotokollet:** PR #38 Open/Draft, parkerad tills artikel 2 publicerats och verifierats LIVE.
+4. **Sofia – staden under staden:** PR #77, nio evidensnoter; sammanhållen huvudartikel återstår.
+5. **Strategiska råvaror:** PR #83 evidensnot till tungstenutkast; huvudartikel återstår.
+6. **NVIDIA och aktiepant:** PR #14, #23, #47; belägg för faktisk pantsättning av NVIDIA-aktier saknas. Skilj aktiepant från GPU-/serverfinansiering.
+7. **Libanons kristna historia:** PR #82 och äldre delutkast; huvudartikel om Geagea, Gemayel-familjen, Syrien och kyrkan återstår.
+8. **Kyrkorna som överlevde imperierna:** huvudartikel återstår; Wiesbaden, Warszawa och Prag behöver separata byggnads-/församlings-/arkivkällor. Sofia och Varna möjliga fortsättningar.
+9. **Fennoskandien:** PR #61 och delcase; bred huvudartikel om urberg, skog och häst återstår.
+
+### Separata projekt
+- **ODJURET UR DJUPET:** PR #78 Draft; symbolisk parallell, ingen obelagd historisk påverkan.
+- **Cladonia/Storsjö kapell i Härjedalen:** PR #4 och #32; fastighetsgränser, lagfart, fornlämningar och lokala rättigheter kräver primärkontroll. Håll åtskilt från Storsjön vid Östersund/Frösön.
+- **Skaga kapell:** PR #69 och #85; åtta delar, dendrokronologi och sägner åtskilda.
+- **Böckernas väg till Athos:** PR #26 och #76; sammanhållen artikel återstår.
+- **Från skrift till storebror:** PR #21, #41, #45 och #54; delutkast, sammanhållen text återstår.
+- **Cypern/Larnaca:** PR #87 research.
+- **Frölunda:** PR #74 research.
+- **Varna/Svarta havet:** PR #80 research.
+- **Hormuz:** PR #84; incidentnoter hålls separata.
+
+### Återkommande hyllning
+Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-underlaget ska fortsatt bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga citat tillskrivs utan kontroll mot originalhandling.
+
+### Spärr och nästa arbetsordning
+Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts. PR #71 hålls Draft; det äldre godkännandet gäller inte aktuell head. PR #38 förblir parkerad. Nästa steg är att lösa Postgres-anslutningen och säkerställa databasens fortsatta tillgänglighet före utgångstiden, därefter återställa DNS/HTTP och adminimport. Först efter separat godkännande av exakt artikelcommit får den gå via ansluten adminväg och kontrolleras LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
