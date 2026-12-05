@@ -1,3 +1,43 @@
+# Arbetskontroll – 5 december 2026, 03:09 EET
+
+## Aktiv huvudartikel: PR #71 – Europas AI-infrastruktur
+
+- **GitHub:** PR #71 är Open / Draft, inte mergad. Aktuell head efter dagens artikeluppdatering: `c6df658b4a62b739c4a83897281c8307c75f8f93`. Artikelns tidigare godkända bascommit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` är inte den aktuella versionen; ingen separat godkännandehandling för den nya head-versionen har identifierats. Review submissions: 0. Inline review threads: 0.
+- **Dagens artikelarbete:** den kompletta artikeln har uppdaterats i Draft-grenen med EuroHPC:s officiella Tender Specifications v3, referens Ares(2026)10962059, daterad 24 november 2026. Tillägget skiljer upphandlingsspecifikationens villkor från utlysningssidan och redovisar acceleratortrösklarna 75 000/100 000 H100-ekvivalenter, EU-kontrollerad coordinator, EU-baserad drift/datahantering samt undantagsgränsen för anchor customers. Ingen ändring har gjorts på main.
+- **EuroHPC – primärkontroll 5 december:** utlysningen visar Open; Lot 2 sista anbudsdag 30 december 2026 kl. 17.00, sista frågedag 9 december 2026; Lot 1 sista anbudsdag 4 februari 2027 kl. 17.00. Tidigare utkast/inlämningar i äldre system måste återskapas via nya länkar. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Lombardiet:** ANSA:s rapport 30 november anger minst 60 procent av nya datacenters årliga elbehov från förnybara källor. ANCI Lombardia uppgav 3 december att organisationen ännu inte hade fått den antagna ändringstexten. Därför kvarstår slutlig lagtext, BURL-publicering och ikraftträdande som öppna rättsliga kontrollpunkter. Källor: https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html · https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/
+- **PR-spärr:** PR #71 ska förbli Draft. Ingen Ready for review, merge, cherry-pick, deploy, databasändring, frontendändring eller publicering före separat uttryckligt chefredaktörsgodkännande av exakt aktuell head-version.
+
+## GitHub-status för masterplanen
+
+- **PR #73:** Open / Draft, head `c94705de619d66a97313b5058d956e26bc12fdcb` före denna uppdatering; inga review submissions registrerade. Denna arbetskontroll läggs på samma Draft-gren.
+- PR #71:s status kontrollerades direkt: Draft=true. En separat konvertering till Draft försöktes men API-anropet returnerade ett internt fel; efterföljande direkt GitHub-metadata bekräftade att PR redan är Draft. Ingen statusändring behövdes.
+- Ingen artikel-PR som kontrollerats i denna körning hade review submissions eller inline review threads.
+
+## Render och publik route – direktkontroll 5 december 2026, 03:09 EET
+
+- **Statisk tjänst:** `folktribunalen`, ID `srv-dblpumgm7kps73bv55e0`, status ej suspenderad, auto-deploy från `main`. Senaste Live-deploy i Render-listan: `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026 00:24 UTC, meddelande “Set Meta Ofcom as current lead story”.
+- **Redaktionell backend:** `folktribunalen-editorial`, ID `srv-dblq2r0n74is73cchqh0`, status ej suspenderad, auto-deploy från `main`. Senaste Live-deploy: `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- **Postgres:** `folktribunalen-db`, ID `dpg-dblq2fqfngtc73c0h9gg-a`, status **suspended**, suspender `billing`, plan free, `expiresAt=2026-12-04T21:18:55Z`, `ipAllowList=[]`. Databasen är alltså inte längre `available`; faktiska Render-metadata visar suspendering efter utgångstid. Ingen DB-anslutning eller skrivning har gjorts.
+- **Publik route-test:** 5 december 03:09 EET, curl mot startsidan, AI-artikelns hash-route och backend `/api/health`: alla DNS-fel “Could not resolve host”, HTTP 000, curl exit 6. Ingen aktuell HTTP-status eller sidtext kan fastställas.
+- **Route-/innehållshistorik:** senaste tidigare faktiska HTTP-kontroll 1 december: startsida 200; AI-route 200 men fel Meta/Ofcom-rubrik/ingresskombination; backend health 503. Ingen ny LIVE-kontroll har kunnat genomföras.
+- **Render-risk:** båda webbservicetjänsterna är kopplade till auto-deploy från `main`. En framtida dokumentationsmerge till main kan utlösa deployment; ingen sådan merge görs i denna körning.
+
+## Arbetsordning och blockerare
+
+1. Fortsätt faktakontroll och redigering endast i PR #71:s Draft-gren.
+2. Få Postgres återställd genom kontots billing-/planhantering och därefter bekräfta DB-åtkomst via den anslutna adminvägen.
+3. Återställ DNS/HTTP-upplösning och testa backendens health, autentisering och artikelstatus.
+4. Invänta separat chefredaktörsgodkännande som uttryckligen anger commit `c6df658b4a62b739c4a83897281c8307c75f8f93`.
+5. Efter godkännandet: endast ansluten adminväg; därefter faktisk HTTP-kontroll av status, rubrik, ingress och fulltext.
+6. Huvudspår 3 – Synkronicitetsprotokollet, PR #38 – förblir parkerat tills artikel 2:s godkända version är publicerad och dess publika route kontrollerad LIVE.
+
+## Återkommande hyllning i varje utgåva
+
+Behåll Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-underlaget ska länka till National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks digitala material om Levski's Notebook (https://www.nationallibrary.bg/levski/). Skilj arkivbelagda uppgifter från hyllning och tolkning; inga citat utan kontroll mot originaltext.
+
+---
+
 # Senaste arbetskontroll – 4 december 2026, 02:29 EET
 
 ## Aktiv huvudartikel – spår 2: Europas AI-infrastruktur
