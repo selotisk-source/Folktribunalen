@@ -1,3 +1,44 @@
+# Arbetskontroll – 5 december 2026, 08:55 EET
+
+## Dagens verifierade status
+
+### Aktiv huvudartikel – spår 2
+- PR #71 är Open / Draft, inte mergad. Aktuell head: `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. GitHub metadata: 70 commits, 2 ändrade filer, mergeable=true. Review submissions: 0; inline review threads: 0.
+- Komplett utkast och dossier finns i PR #71. Den aktuella versionen saknar chefredaktörens separata versionsbundna godkännande.
+- Endast commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat tidigare godkännande. Det godkännandet gäller inte aktuell head.
+- EuroHPC Tender Specifications v3 (Ares(2026)10962059, 24 november 2026) ingår, med acceleratortrösklar, EU-kontrollerad coordinator och krav på EU-baserad drift/datahantering. Officiell utlysningssida kontrollerad 5 december: Lot 2 sista anbudsdag 30 december 2026 kl. 17.00; frågor senast 9 december; Lot 1 sista anbudsdag 4 februari 2027 kl. 17.00. Status Open. Inga tilldelade konsortier identifierade.
+- Lombardiet: ANSA anger minst 60 procent av nya datacenters årliga elbehov från förnybara källor. ANCI Lombardia uppgav 3 december att organisationen ännu inte fått den antagna ändringstexten. Slutlig lagtext, BURL-publicering och ikraftträdande är fortfarande öppna kontrollpunkter. Ingen slutlig rättsverkan ska påstås.
+
+### Render och publiceringskedjan – faktisk kontroll 5 december
+- Postgres `folktribunalen-db`, ID `dpg-dblq2fqfngtc73c0h9gg-a`, är nu **suspended** med suspender `billing`. Metadata: free-plan, `expiresAt=2026-12-04T21:18:55.067Z`, `ipAllowList=[]`. Databasen är inte längre available. Render anger billing som suspenderande orsak. Resume via tjänsteåtgärd kan inte lösa billing-suspendering; workspace billing måste rättas i Render Dashboard.
+- Båda webbservicetjänsterna är ej suspenderade och auto-deployar från `main`: statisk `folktribunalen` (`srv-dblpumgm7kps73bv55e0`) och backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`).
+- Senaste Live-deploy statisk: `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026. Senaste Live backend: `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- DNS/curl-kontroll 5 december 03:09 EET mot startsida, AI-route och backend health gav DNS-fel, HTTP 000 / curl exit 6. Ingen aktuell HTTP-status eller LIVE-innehållskontroll.
+- Databasen kan inte återställas av automationen: Render har markerat den som billing-suspended. Exakt blockerande steg är kontots billing-/planhantering i Render Dashboard; därefter krävs ny kontroll av databasstatus och anslutning. Ingen SQL eller DB-write har gjorts.
+- Tjänsterna är konfigurerade med auto-deploy från `main`. Dokumentation hålls därför i Draft-PR och ingen merge till main görs.
+
+### Nyhetsbevakning – 5 december
+- UKMTO:s incidentregister visar **UKMTO #230**, daterad 4 december: rapport om tankerbrand i maskinrummet 9 nautiska mil öster om Fujairah. Orsaken är obekräftad; några besättningsmedlemmar uppges skadade; lokala myndigheter bistår; ingen miljöpåverkan rapporterad vid publicering. Detta är separat från UKMTO #229 (LNG-tanker träffad av okänt projektilföremål i Hormuz 2 december). Källa: https://www.ukmto.org/recent-incidents
+- AIS-aggregatorn hormuz.now visar noll AIS-synliga kommersiella passager hittills den 5 december vid 00:24 UTC; dagen är ofullständig och AIS missar fartyg som stänger av transpondern. Detta är inte bevis för att sundet är stängt. Källa: https://hormuz.now/traffic/2026-12-05
+- Palantirs officiella pressmeddelandelista visar fortsatt Q3-resultatpubliceringen 2 november som senaste kvartalsrapport i den listan; nyare 1 december-release gäller FIS-samarbete, inte nytt kvartalsresultat. Källa: https://www.palantir.com/newsroom/press-releases
+- Gripen över Polen: Försvarsmaktens 20 november-redogörelse anger svenska Gripen, polska F-16 och nederländskt tankflyg under en flera timmar lång insats efter upptäckt av oidentifierade objekt. Misstänkta luftrumskränkningar är inte detsamma som identifierade fientliga flygplan. Källa: https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-jas-gripen-in-allied-air-defence-operations-over-poland-3479554
+
+### PR-spärr
+- PR #71: Open / Draft; aktuell head `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; inga review submissions eller inline review threads.
+- PR #73: Open / Draft; denna uppdatering förs in på samma dokumentationsgren.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+### Nästa arbetsordning
+1. Kontots ägare återställer Render billing/plan för Postgres i Dashboard; därefter kontrolleras att databasen åter är available och anslutbar.
+2. Återställ DNS/HTTP och kontrollera backendens health/auth.
+3. Slutför artikel 2:s kvarvarande Lombardiet-kontroll och lägg aktuell head i chefredaktörens godkännandekö.
+4. Invänta separat uttryckligt godkännande av exakt commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`.
+5. Efter godkännande används endast ansluten redaktionell adminväg; kontrollera HTTP-status, korrekt rubrik, ingress och fulltext.
+6. Först därefter aktiveras PR #38.
+
+---
+
 # Arbetskontroll – 5 december 2026, 03:09 EET
 
 ## Aktiv huvudartikel: PR #71 – Europas AI-infrastruktur
