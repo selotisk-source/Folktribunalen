@@ -11,7 +11,7 @@ Sofia — city beneath the city / Samuil research. Continued the existing PR #77
 3. This desk log.
 
 ## Editorial conclusion
-The new laboratory reporting is significant but does not justify saying DNA has proved identity. The reported tests establish biological sex and a radiocarbon interval said to be compatible with 1014; the full laboratory reports and sample documentation remain unavailable. DNA comparison with three other burials is pending. The published radiocarbon ranges conflict (993–1300 in the BNT 4 December interview transcript; 993–1030 in other 5 December reports) and must not be silently harmonized. The discovery context at St Achilleios in Greece must remain distinct from the later ceremonial return/display in Sofia.
+The new laboratory reporting is significant but does not justify saying DNA has proved identity. The reported tests establish biological sex and a radiocarbon interval said to be compatible with 1014; the full laboratory reports and sample documentation remain unavailable. DNA comparison with three other burials is pending. The opened BNT 4 December article gives 993–1030. An earlier search extract showed 993–1300, but that figure was not confirmed in the article text and has been removed from the evidence claim. The discovery context at St Achilleios in Greece must remain distinct from the later ceremonial return/display in Sofia.
 
 ## Main article queue
 - Main article 1: Palantir/NHS, previously recorded LIVE; public route requires current re-check before any fresh claim.
