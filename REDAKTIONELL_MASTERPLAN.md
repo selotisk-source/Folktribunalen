@@ -1332,3 +1332,67 @@ Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sank
 
 ### Spärr och nästa arbetsordning
 Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts. PR #71 hålls Draft; det äldre godkännandet gäller inte aktuell head. PR #38 förblir parkerad. Nästa steg är att lösa Postgres-anslutningen och säkerställa databasens fortsatta tillgänglighet före utgångstiden, därefter återställa DNS/HTTP och adminimport. Först efter separat godkännande av exakt artikelcommit får den gå via ansluten adminväg och kontrolleras LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+
+# Arbetskontroll – 6 december 2026, 08:55 EET
+
+## Aktiv huvudartikel – spår 2
+
+- PR #71 är Open / Draft (GitHub issue metadata: draft=true); aktuell head enligt PR-body: `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Review submissions: 0; inline review threads: 0.
+- Artikeltexten har hämtats från exakt angiven head-SHA. Fil: `editorial/drafts/2026-11-13-europe-ai-infrastructure.md`. Den innehåller rubrik, ingress, sammanhängande huvudtext, primärkällor, oberoende rapportering, bildförslag, faktakontroll och öppna frågor. Dossierfilen har också hämtats från samma SHA: `editorial/dossiers/2026-11-19-europe-ai-infrastructure-editorial-dossier.md`.
+- Aktuell version saknar separat chefredaktörsgodkännande. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat tidigare godkännande. Den nuvarande versionen ska förbli Draft.
+- PR #73 är Open / Draft (draft=true); review submissions: 0; inline review threads: 0.
+
+## Primärkontroll – EuroHPC, 6 december
+
+EuroHPC:s officiella utlysning är fortsatt Open. Lot 2 sista anbudsdag är 30 december 2026 kl. 17.00 (Europe/Luxembourg); sista frågedag för Lot 2 är 9 december 2026. Lot 1 sista anbudsdag är 4 februari 2027 kl. 17.00. Alla äldre utkast/inlämningar i tidigare system måste återskapas via de nya inlämningslänkarna. Ingen tilldelning/vinnare anges på den officiella sidan.
+
+Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+Oberoende komplettering: Agence Europe, 27 november 2026: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+EU-kommissionens konsultation om minimiprestanda för datacenter stänger 14 december 2026. Detta är konsultation och förberedelse inför ett planerat lagstiftningsförslag under andra kvartalet 2027, inte gällande minimikrav.
+Primärkälla: https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en
+
+## Nyhetsbevakning – 6 december
+
+- **Hormuz:** UKMTO:s incidentregister visar #230, daterad 4 december, öster om Fujairah. UKMTO har senare omklassificerat branden i tankerns maskinrum till Attack efter verifierad rapport om okänt projektilföremål. Orsakens ansvariga aktör är inte fastställd i UKMTO-notisen. #229 är en separat händelse 2 december: LNG-tanker träffad av okänt projektilföremål under utgående passage genom Hormuz; besättningen rapporterades säker. Källa: https://www.ukmto.org/recent-incidents
+- **Gripen/Polen:** Sveriges regeringsbesked 6 oktober anger att Sverige från december avser bidra med en luftförsvarsenhet för skydd av NATO:s logistiska nav i Polen och beskriver Gripen-insatsen som andra svenska deltagandet med stridsflyg i stödet till NATO:s operation. Detta är separat från Försvarsmaktens rapport om insatsen 20 november. Källor: https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/ och https://www.government.se/press-releases/2026/09/sweden-to-provide-combat-aircraft-for-nato-operation-in-poland/
+- **Palantir:** SEC:s Form 10-Q för perioden som slutade 30 september 2026 är primärkälla för Q3. Använd inte sekundära sammanfattningar som ersättning för rapportens segmentnoter. Källa: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm
+- **USA:s kongress:** maktskiftet i den tillträdande kongressen inträffar 3 januari 2027; skilj valresultat/prognos från den sittande kongressens mandatfördelning. Ingen ny lagstiftningsstatus för BAAJA verifierades i dagens körning.
+
+## Render – direkt kontrollerad 6 december
+
+- Postgres `folktribunalen-db`, ID `dpg-dblq2fqfngtc73c0h9gg-a`: status `suspended`; suspenderer `billing`; plan `free`; expiresAt `2026-12-04T21:18:55.067Z`; IP-allowlist `[]`. Render-metadata bekräftar billing-suspendering. Exakt blockerande steg: kontots ägare behöver återställa billing/plan i Render Dashboard. Vanlig resume-åtgärd löser inte billing-suspendering. Ingen DB-anslutning eller skrivning har gjorts.
+- Statisk tjänst `folktribunalen`, ID `srv-dblpumgm7kps73bv55e0`: ej suspenderad, auto-deploy från `main`; senaste Live-deploy 16 november, commit `a43f1579058824a36ccad6245d4616551505431e`.
+- Redaktionell backend `folktribunalen-editorial`, ID `srv-dblq2r0n74is73cchqh0`: ej suspenderad, auto-deploy från `main`; senaste Live-deploy 4 november, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Curl/DNS-test 6 december 03:06 EET mot startsida, AI-route och backend health gav DNS-fel `Could not resolve host`, curl exit 6 / HTTP 000. Ingen aktuell HTTP-status eller LIVE-innehållskontroll.
+- Tjänsterna auto-deployar från `main`; ingen merge till main görs för dokumentation eller research.
+
+## Levande huvudspår
+
+1. Palantir och offentlig makt – tidigare huvudartikel LIVE enligt äldre verifiering; Polen-avtalet och Q3 är kompletterande evidensspår.
+2. **Europas AI-infrastruktur – enda aktiva huvudartikel, PR #71 Draft.** Komplett utkast och dossier finns. Kvar: slutlig Lombardiet-lagtext/BURL-kontroll, slutlig faktakontroll och separat godkännande av exakt aktuell commit.
+3. Synkronicitetsprotokollet – PR #38 Draft, parkerad tills artikel 2 har godkänts, publicerats via admin och kontrollerats LIVE.
+4. Sofia – staden under staden – PR #77 researchpaket; sammanhållen huvudartikel återstår.
+5. Europas strategiska råvaror – PR #83 evidensnot; huvudartikel återstår.
+6. NVIDIA och aktier som säkerhet – PR #14, #23 och #47; belägg för faktisk pantsättning av NVIDIA-aktier återstår. Skilj aktiepant från GPU-/serverfinansiering.
+7. Libanons kristna historia – PR #82 och kompletterande delresearch; huvudartikel om Geagea, Gemayel-familjen, Syrien och kyrkan återstår.
+8. Kyrkorna som överlevde imperierna – huvudartikel återstår; primärmaterial för Wiesbaden, Warszawa och Prag behövs.
+9. Fennoskandien – PR #61 delcase; sammanhållen huvudartikel om urberg, skog och häst återstår.
+
+Separata projekt: ODJURET UR DJUPET PR #78; Cladonia/Storsjö kapell PR #4 och #32; Skaga kapell PR #69 och #85; Böckernas väg till Athos PR #26 och #76; Från skrift till storebror PR #21, #41, #45 och #54; Hormuz PR #84; Cypern/Larnaca PR #87; Frölunda PR #74; Varna/Svarta havet PR #80. Storsjö kapell i Härjedalen hålls strikt åtskilt från Storsjön vid Östersund/Frösön. Odjuren i ODJURET UR DJUPET behandlas som symbolisk parallell, inte belagd historisk påverkan.
+
+## Återkommande hyllning
+
+Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-underlaget ska länka till National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks material om Levski's Notebook (https://www.nationallibrary.bg/levski/). Arkivbelagda uppgifter skiljs från hyllning och tolkning; inga citat tillskrivs utan originalkontroll.
+
+## Spärr och nästa arbetsordning
+
+1. Kontots ägare återställer Render billing/plan för Postgres i Dashboard; därefter kontrolleras att databasen åter är available och anslutbar.
+2. Återställ DNS/HTTP och kontrollera backendens health/auth/article-flöde.
+3. Fortsätt endast faktakontroll och redigering i PR #71:s Draft-version.
+4. Kontrollera Lombardiets slutliga antagna lagtext, BURL-publicering och ikraftträdande innan juridiska slutsatser.
+5. Invänta separat chefredaktörsgodkännande av exakt aktuell PR #71-head. Efter godkännandet får endast godkänd version gå via ansluten adminväg.
+6. Kontrollera därefter faktisk HTTP-status, korrekt rubrik, ingress och fulltext innan PR #38 får aktiveras.
+
+**Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.**
