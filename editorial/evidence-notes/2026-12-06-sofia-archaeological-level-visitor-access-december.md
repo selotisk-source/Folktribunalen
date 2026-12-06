@@ -14,7 +14,7 @@ Sources:
 - Confirmed as published notice: temporary visitor closure for 1–7 December.
 - Not established: cause beyond the museum's phrase “force majeure circumstances”.
 - Not established: whether closure affects research access, conservation work or only public visiting.
-- Not established as of 6 December: whether both sites reopen on 8 December.
+- The museum's notice explicitly schedules both sites to reopen with normal hours from 8 December 2026; this is a published schedule, not an independent on-site confirmation.
 
 ### Editorial use
 This is a dated visitor-access update, not evidence of damage, archaeological discovery or permanent closure.
