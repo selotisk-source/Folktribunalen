@@ -1,3 +1,79 @@
+# Arbetskontroll – 6 december 2026, 03:06 EET
+
+## Aktiv huvudartikel – Europas AI-infrastruktur (PR #71)
+
+- GitHub PR #71: Open / Draft; aktuell head enligt PR-beskrivningen `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Två ändrade filer, 70 commits enligt senast hämtade PR-metadata. Review submissions: 0; inline review threads: 0.
+- Exakt aktuell head saknar separat chefredaktörsgodkännande. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har dokumenterat tidigare godkännande. Ingen statusändring, merge, cherry-pick eller artikelpublicering.
+- Artikelns fullständiga text hämtades från exakt head-SHA. Den innehåller ingress, sammanhängande huvudtext, primärkällor, oberoende rapportering, bildförslag, faktakontroll, öppna frågor och Draft-status. Ingen artikeltext ändrades i denna körning.
+- PR #73 (masterplan): Open / Draft. Review submissions: 0; inline review threads: 0. Denna uppdatering förs till samma dokumentationsgren.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad. Ingen parallell huvudartikel startas.
+
+## Ny primärkontroll – EuroHPC, 6 december
+
+EuroHPC:s officiella utlysningssida är fortsatt **Open**. Uppdateringen 25 november anger:
+- Lot 2: sista anbudsdag **30 december 2026 kl. 17.00, Europe/Luxembourg**.
+- Lot 2: sista dag för frågor **9 december 2026**.
+- Lot 1: sista anbudsdag **4 februari 2027 kl. 17.00, Europe/Luxembourg**.
+- Gamla utkast och redan inlämnade anbud i det tidigare systemet ska återskapas och skickas in via de nya länkarna; äldre inlämning får inte behandlas som giltig.
+- Ingen tilldelning eller vinnare har identifierats i den officiella utlysningssidan.
+
+Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+Officiella Tender Specifications v3, avsnitt 11–12: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+Oberoende komplettering om Lot 2-förlängningen: Agence Europe, 27 november 2026: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+## EU:s datacenterprestanda – kommande kontrollpunkt
+
+EU-kommissionens offentliga konsultation om minimiprestanda för datacenter är öppen till **14 december 2026**. Kommissionen anger att inkomna synpunkter ska bidra till förberedelserna för ett lagstiftningsförslag planerat till andra kvartalet 2027. Detta är en konsultation och ett planerat förslag, inte gällande minimikrav.
+Primärkälla: https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en
+
+## Render – direkt kontrollerad 6 december
+
+- Statisk tjänst `folktribunalen`, ID `srv-dblpumgm7kps73bv55e0`: ej suspenderad; auto-deploy från `main`. Senaste Live-deploy `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026. Detta är fortfarande Meta/Ofcom-committen, inte AI-infrastrukturversionen.
+- Redaktionell backend `folktribunalen-editorial`, ID `srv-dblq2r0n74is73cchqh0`: ej suspenderad; auto-deploy från `main`. Senaste Live-deploy `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- Postgres `folktribunalen-db`, ID `dpg-dblq2fqfngtc73c0h9gg-a`: **suspended**, suspender `billing`; free-plan `expiresAt=2026-12-04T21:18:55.067Z`; `ipAllowList=[]`. Render-metadata bekräftar billing-suspendering. Exakt blockerande steg: kontots ägare måste återställa billing/plan i Render Dashboard. Resume via tjänsteåtgärd löser inte billing-suspendering. Ingen DB-anslutning eller skrivning har gjorts.
+- Båda webbservicetjänsterna är kopplade till auto-deploy från `main`; därför hålls masterplan och research i Draft-PR och ingen merge till main görs.
+
+## Publik route – direkt test 6 december 03:06 EET
+
+Curl mot:
+1. `https://folktribunalen.onrender.com/`
+2. `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`
+3. `https://folktribunalen-editorial.onrender.com/api/health`
+
+Samtliga misslyckades med DNS-fel `Could not resolve host`, curl exit 6, HTTP 000. Ingen aktuell HTTP-status eller sidtext kan fastställas. Webbläsaröppning av de tre adresserna misslyckades också. Den publika artikeln är inte LIVE-kontrollerad. Senaste tidigare dokumenterade HTTP-resultat 1 december: startsida 200; AI-route 200 med fel Meta/Ofcom-rubrik kopplad till AI-ingress/brödtext; backend health 503.
+
+## Återkommande hyllning
+
+Varje utgåva ska ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och **Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873)**. Levski-underlaget ska länka till National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks material om Levski's Notebook (https://www.nationallibrary.bg/levski/). Arkivbelagda uppgifter ska skiljas från hyllning och tolkning; inga citat tillskrivs utan kontroll mot originaltext.
+
+## Levande huvudspår
+
+1. Palantir och den offentliga makten – tidigare publicerad artikel; senare NHS-/Polen-uppdateringar hålls som separata evidensspår.
+2. **Europas AI-infrastruktur – enda aktiva huvudartikel, PR #71 Draft.** Komplett utkast finns; kvarstår slutlig Lombardiet-lagtext/BURL-kontroll, uppdatering av faktakontroll och separat godkännande av exakt aktuell commit.
+3. Synkronicitetsprotokollet – PR #38 Draft, parkerad tills artikel 2 har godkänts, publicerats via admin och kontrollerats LIVE.
+4. Sofia – staden under staden – PR #77 researchpaket; sammanhållen huvudartikel återstår.
+5. Europas strategiska råvaror – PR #83 evidensnot; huvudartikel återstår.
+6. NVIDIA och aktier som säkerhet – PR #14, #23 och #47; belägg för faktisk pantsättning återstår.
+7. Libanons kristna historia – PR #82 kompletterande UNIFIL-research; huvudartikel återstår.
+8. Kyrkorna som överlevde imperierna – huvudartikel återstår; primärmaterial för Wiesbaden, Warszawa och Prag behövs.
+9. Fennoskandien – PR #61 delcase; bred huvudartikel om urberg, skog och häst återstår.
+
+Separata researchspår, inklusive Skaga, ODJURET UR DJUPET, Varna/Svarta havet, Cypern, Frölunda, Hormuz och Religion/Folket/Tradition, förblir research/evidensnoter och ändrar inte huvudartikelordningen.
+
+## Spärr och nästa arbetsordning
+
+1. Fortsätt endast med faktakontroll och redigering i PR #71:s Draft-version.
+2. Kontrollera Lombardiets slutliga antagna lagtext, BURL-publicering och ikraftträdande innan någon slutlig rättslig slutsats.
+3. Följ EuroHPC:s frågefrist 9 december och kommissionens datacenterkonsultation 14 december.
+4. Kontots ägare återställer Render billing/plan för Postgres; därefter krävs ny kontroll av databasstatus och adminåtkomst.
+5. Återställ DNS/HTTP och testa backendens health/auth/article-flöde.
+6. Invänta separat chefredaktörsgodkännande av exakt aktuell PR #71-head. Efter godkännandet får endast den godkända versionen gå via ansluten adminväg.
+7. Kontrollera därefter faktisk HTTP-status, korrekt rubrik, ingress och fulltext innan PR #38 får aktiveras.
+
+**Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts.**
+
+---
+
 # Arbetskontroll – 5 december 2026, 08:55 EET
 
 ## Dagens verifierade status
