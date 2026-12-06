@@ -17,14 +17,14 @@ Sources:
 
 ### Critical limits
 1. The underlying laboratory reports, sample identifiers, calibration curve, confidence interval and proteomic methods were not obtained in this run.
-2. BNT's 4 December interview gives a radiocarbon interval of 993–1300 in its transcript. Other Bulgarian reports from 5 December give 993–1030. Keep this discrepancy open until the original laboratory report and calibration details are obtained.
+2. BNT's full 4 December interview gives a radiocarbon interval of 993–1030 (see the article text and direct quotation). A 993–1300 range appeared in an earlier secondary search extract, but is not supported by the opened BNT article and should not be repeated as a verified result. The original laboratory report and calibration details are still needed.
 3. Biological sex and a date compatible with 1014 do not, by themselves, uniquely identify an individual as Samuil.
 4. BNT reports that DNA comparisons are planned for remains from three other graves considered possible maternal- and paternal-line relatives. Those analyses are pending; no genetic kinship result is established.
 5. The archaeological discovery context is the Church of St Achilleios on an island in Lake Prespa, Greece. The later ceremonial return and present sarcophagus/display in Sofia's Basilica of St Sofia are separate events and locations.
 6. Physical-anthropological observations, including the reported left-elbow injury, should be attributed to the researchers until the full report is obtained. A proposed link to the Battle of Spercheios remains interpretation, not demonstrated cause.
 
 ### Editorial wording
-Preferred: “New laboratory analyses strengthen the identification hypothesis for the remains associated with Tsar Samuil: the reported biological-sex result and radiocarbon dating are compatible with the historical account. The published laboratory data are not yet available for independent review, and DNA comparisons with other burials remain pending.”
+Preferred: “New laboratory analyses strengthen the identification hypothesis for the remains associated with Tsar Samuil: the reported biological-sex result and radiocarbon dating are compatible with the historical account. The published laboratory data are not yet available for independent review, and DNA comparisons with other burials remain pending. The reported BNT interval is 993–1030.”
 
 Avoid saying DNA proved identity or that laboratory testing conclusively authenticated the king.
 
