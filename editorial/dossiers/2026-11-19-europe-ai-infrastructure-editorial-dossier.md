@@ -1,6 +1,6 @@
 # Redaktionellt dossier – Europas AI-infrastruktur
 
-**Senast uppdaterat:** 26 november 2026 – tillägg om Prague Gateway baserat på Corilis delårsrapport 24 november  
+**Senast uppdaterat:** 7 december 2026 – EuroHPC v3-frågefrister och redaktionell dublettkontroll  
 **Aktiv huvudartikel:** Huvudspår 2 – *Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?*  
 **Artikeltyp:** Undersökande granskning  
 **PR:** [#71 – Draft](https://github.com/selotisk-source/Folktribunalen/pull/71)  
@@ -852,3 +852,14 @@ Dessa formuleringar är materiellt olika. En möjlig förklaring är att ändrin
 
 ### Beslut
 Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts. PR #71 förblir Draft. Ingen LIVE-kontroll har kunnat genomföras. PR #38 förblir parkerad; nästa huvudartikel får inte starta innan PR #71 har separat versionsbundet godkännande, publicerats via ansluten adminväg och kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+
+## Arbetskontroll – 7 december 2026
+
+- Artikeltexten har fått en redaktionell rättelse: en dubblerad mening om EuroHPC:s återinlämning av gamla anbud har tagits bort. Sakuppgiften finns kvar en gång.
+- Faktakontrollens datum har uppdaterats till 7 december 2026.
+- EuroHPC Tender Specifications v3 (24 november 2026) skiljer mellan frågor om förtydliganden och anbudsfrister: frågor Lot 2 senast 9 december 2026; frågor Lot 1 senast 27 januari 2027; anbud Lot 2 senast 30 december 2026 kl. 17.00; anbud Lot 1 senast 4 februari 2027 kl. 17.00. Dessa datum får inte blandas ihop.
+- Den officiella utlysningssidan visar fortfarande Open. Tidigare utkast/inlämningar i gamla eSubmission-systemet måste återskapas via de nya länkarna.
+- Lombardiet: slutlig antagen lagtext, BURL-publicering och ikraftträdande har inte fastställts i detta underlag. Den juridiska reservationen ska kvarstå.
+- Artikeltext och dossier är fortsatt utkast. Ingen version har fått nytt chefredaktörsgodkännande.
+- Aktuell artikelcommit efter rättelsen: `b135c7a673d5ff0e37000154f80273846ad07e88`. PR #71 ska förbli Open / Draft.
