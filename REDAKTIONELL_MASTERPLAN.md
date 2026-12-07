@@ -1,7 +1,7 @@
 ## Arbetskontroll – 7 december 2026, 02:55 EET
 
 - Läste först aktuell `REDAKTIONELL_MASTERPLAN.md` på `main` (blob `e72c80096b9bb100745ec06ba11c6816cad25e3e`) och därefter Draft-versionen på PR #73 (blob `38ad94f1859548a66b39b85cd1ece957c3626447`).
-- **Aktiv huvudartikel:** PR #71, Europas AI-infrastruktur. GitHub bekräftar Open/Draft, head före dagens ändring `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; review submissions och inline review threads tomma. Denna version saknar separat chefredaktörsgodkännande.
+- **Aktiv huvudartikel:** PR #71, Europas AI-infrastruktur. GitHub bekräftar Open/Draft, aktuell artikelhead efter dagens ändring `2472c8340e2626db2267b1b9084eff08434a2606`; review submissions och inline review threads tomma. Denna version saknar separat chefredaktörsgodkännande.
 - Dagens artikeländring görs enbart i PR #71:s befintliga Draft-gren: EuroHPC Tender Specifications v3 anger att sista datum för frågor om förtydliganden är 9 december 2026 för Lot 2 och 27 januari 2027 för Lot 1. Detta är skilt från anbudsfristerna: Lot 2 30 december 2026 kl. 17.00 och Lot 1 4 februari 2027 kl. 17.00. Den tidigare redaktionella noteringen angav bara Lot 2-fristen för frågor och var därmed ofullständig.
 - EuroHPC:s officiella upphandlingssida visar fortfarande status Open; alla tidigare utkast/inlämningar i gamla eSubmission-systemet måste återskapas via de nya länkarna. Ingen tilldelning eller vinnare har fastställts i den kontrollerade officiella sidan.
 - EU-kommissionens konsultationsregister visar att samrådet om minimiprestandastandarder för datacenter fortfarande är öppet med deadline 14 december 2026 kl. 23.59 CET. Kommissionens initiativdokument anger planerad lagstiftningsframställning Q2 2027; det är planering, inte antagen rätt.
