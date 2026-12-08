@@ -1,3 +1,49 @@
+# Aktuell arbetskontroll – 8 december 2026, 03:21 EET
+
+**Denna kontroll supersederar tidigare statusögonblicksbilder.** Masterplanen på `main` lästes först; därefter hämtades denna Draft-gren. Ingen ändring har gjorts på `main`.
+
+## Aktiv huvudartikel
+- **Spår 2 – Europas AI-infrastruktur:** PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71), Open / Draft, inte mergad.
+- GitHubs aktuella PR-metadata: head `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`; 73 commits, 2 ändrade filer, mergeable=true.
+- Kanonisk artikeltext `editorial/drafts/2026-11-13-europe-ai-infrastructure.md` hämtades från exakt head. Blob SHA: `f06faf6746db8e769eb890cb9c9a34f36eed1922`. Den innehåller rubrik, ingress, komplett huvudtext, primärkällor, oberoende rapportering, faktakontroll, bildförslag, öppna frågor och Draft-status.
+- PR #71 är Draft=true. Review submissions: 0. Inline review threads: 0. Endast äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a` har tidigare dokumenterat godkännande; aktuell head saknar separat artikelbundet godkännande.
+- Ett försök att återställa PR till Draft returnerade ett connectorfel. Efterföljande oberoende GitHub-metadatahämtning bekräftade dock att PR redan är Draft=true; ingen statusändring behövdes.
+- Öppna sakfrågor kvarstår: Lombardiets slutliga lagtext/BURL/ikraftträdande; kontroll av EuroHPC-frågefrist Lot 2 den 9 december; faktisk inlämning från AI Gigafactory Northern; slutliga upphandlingsbeslut; bildrättigheter; korrekt kort-/slug-metadata på den publika sidan.
+
+## Ny research 8 december
+- EuroHPC:s officiella call-sida visar status Open. Tender Specifications v3: frågor Lot 2 9 december 2026; frågor Lot 1 27 januari 2027; anbud Lot 2 30 december 2026 kl. 17.00; anbud Lot 1 4 februari 2027 kl. 17.00, Luxemburg. Tidigare eSubmission-utkast/inlämningar måste återskapas genom de nya länkarna. Källor: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en och https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+- Agence Europe rapporterade 27 november om Lot 2-förlängningen: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+- ANSA rapporterade 30 november att Lombardiets regionalråd godkänt datacenterändringar, bland annat en rapporterad 60-procentsandel för förnybar el. Slutlig lagtext, BURL-publicering och ikraftträdande kunde inte fastställas i denna kontroll. Behandla rättsverkan som öppen: https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge_lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+- Evidensnot skapad i denna Draft-gren: `editorial/evidence-notes/2026-12-08-eurohpc-and-lombardy-status.md`. Commit: `9d4decd456abc9cd88d7b431c86cef32567fca2f`.
+
+## Render – live läsning 8 december
+Workspace `My Workspace` (`tea-dbjt81flk1mc73a82rg0`) identifierades via workspace-listan och resurser lästes med uttryckligt workspace-ID.
+- Static site `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): `not_suspended`, auto-deploy från `main`. Senaste Live deployment `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november, “Set Meta Ofcom as current lead story”.
+- Tidigare AI-infrastrukturdeployment `dep-dbt4nouc6qcc73anq15g` är `deactivated`, commit `0df0bf37902287b6bab130d727ec1b862a7bb262`.
+- Editorial backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): `not_suspended`, auto-deploy från `main`. Senaste Live `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november.
+- Postgres `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`): `suspended`, suspender `billing`, Free, `ipAllowList=[]`, expiresAt 4 december 2026 21:18:55 UTC. Kontoägaren måste åtgärda billing i Render Dashboard. Ingen DB-anslutning eller skrivning har gjorts.
+- Render-deploylistor lästes för frontend och backend; inga nya deployments efter ovanstående Live-versioner framkom i de fem senaste posterna.
+
+## Publik route – faktiskt test 8 december
+Container-curl utfördes mot startsida, AI-artikelns hash-route och backend `/api/health`. Alla tre misslyckades med DNS-fel `Could not resolve host`, HTTP 000 / curl exit 6. Webbläsaröppning av startsidan gav URL-not-accessible. Ingen aktuell HTTP-status eller sidtext kunde erhållas; ingen LIVE-kontroll är genomförd.
+
+## Övriga huvudspår och serier
+- Spår 1 Palantir/offentlig makt: tidigare publicerad; senaste historiska route-kontroll dokumenterad HTTP 200 den 13 november. Eventuella uppdateringar hålls separata.
+- Spår 3 Synkronicitetsprotokollet: PR #38 parkerad. Får inte aktiveras före spår 2:s versionsbundna godkännande, adminpublicering och LIVE-kontroll.
+- Spår 4 Sofia – staden under staden: PR #77, research/delunderlag.
+- Spår 5 strategiska råvaror: PR #83 och delcase, research.
+- Spår 6 NVIDIA/aktiepant: PR #14/#23/#47; faktisk dokumenterad aktiepantkedja saknas.
+- Spår 7 Libanons kristna historia: PR #82 och äldre delutkast.
+- Spår 8 kyrkorna som överlevde imperierna: ingen komplett huvudartikel.
+- Spår 9 Fennoskandien: PR #61 och delcase; sammanhållen huvudartikel återstår.
+- Separata serier: ODJURET UR DJUPET PR #78; Skaga PR #69/#85; Böckernas väg till Athos PR #26/#76; Från skrift till storebror PR #21/#41/#45/#54; Cladonia/Storsjö kapell PR #4/#32. De är inte parallella huvudartiklar.
+- Återkommande hyllningar i varje utgåva: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski. Levski-underlaget ska länka till National Museum Vasil Levski och Bulgariens nationalbibliotek; arkivbelagda uppgifter skiljs från hyllning/tolkning och inga citat tillskrivs utan originalkontroll.
+
+## Spärr och nästa steg
+PR #71 och #73 förblir Open / Draft. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering. Nästa steg är att fortsätta faktakontrollen av exakt aktuell artikelhead, hämta Lombardiets officiella sluttext/BURL, kontrollera EuroHPC:s Q&A-frist den 9 december, och invänta separat chefredaktörsgodkännande av exakt aktuell commit. Efter godkännande får endast den godkända versionen gå via ansluten adminväg; därefter krävs faktisk HTTP-status samt korrekt rubrik, ingress och fulltext innan spår 3 får starta.
+
+---
+
 # Aktuell arbetskontroll – 7 december 2026, 08:20 EET
 
 **Detta avsnitt supersederar äldre statusögonblicksbilder längre ned.**
