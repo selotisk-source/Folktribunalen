@@ -1,3 +1,21 @@
+# Senaste desk-kontroll – 8 december 2026, 08:16 EET
+
+**Daglig logg:** [2026-12-08-daily-desk.md](editorial/desk-logs/2026-12-08-daily-desk.md), commit `630f4f3730f5b7ddc015736e08721ec88886c65c`.
+
+- Rättelse av historik: huvudspår 2:s basversion godkändes 15 november (PR-kommentar 6898229000) och PR #64 mergades samma dag, merge-commit `45a9b8c2cc295b708afddcb739eb180318fd3052`. Den äldre formuleringen att artikel 2 som helhet aldrig godkänts är fel. Basversionens publika route har däremot inte LIVE-verifierats och har dokumenterad kort-/slug-mismatch. PR #71 är en senare materiellt uppdaterad revision, Open/Draft, head `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`, utan eget versionsbundet godkännande.
+- GitHub 8 december: PR #71 och #73 båda Open/Draft. Reviews och inline review threads: noll för båda.
+- EuroHPC Tender Specifications v3: frågor Lot 2 9 december; Lot 1 27 januari 2027; anbud Lot 2 30 december kl. 17.00; Lot 1 4 februari kl. 17.00 (Luxemburg). Utlysningen Open; inga tilldelningar identifierade.
+- UKMTO 7 december: #236 tanker träffad av okänt projektilföremål i Hormuz, besättning säker, ingen skada/miljöpåverkan rapporterad vid notering; #237 utgående LNG-tanker nordost om Khasab träffad, brand ej helt släckt vid notering, besättning säker; #235 separat advisory om LPG-tanker och militära styrkor. Ansvarig aktör ej fastställd.
+- NPR/AP 7 december: representanthuset 260 D, 173 R, två ej avgjorda; senaten 54 D, två oberoende som grupperar sig med D, 44 R. Gäller tillträdande kongress; maktskifte 3 januari 2027.
+- Palantirs newsroom: Q3 2026 från 2 november är senaste kvartalsrapport; FIS 1 december är separat partnerskapsmeddelande.
+- Gripen: Försvarsmaktens 20 november-redogörelse om insats med polska F-16 och nederländskt tankflyg; regeringens Patriot-besked från 6 oktober är separat bidrag.
+- Render senaste lästa status: frontend/backend ej suspenderade, senaste Live 16 nov/4 nov; Postgres billing-suspenderad, `ipAllowList=[]`. Kontoägaren behöver återställa billing. Curl 8 december gav DNS exit 6/HTTP 000 för startsida, AI-route och backend health. Ingen aktuell HTTP-status.
+- PR #71:s artikel och dossier är kompletta som Draft, men slutlig Lombardiet-lagtext/BURL, bildrättigheter och faktisk EuroHPC-inlämning från AI Gigafactory Northern återstår. Ingen ny artikel aktiveras före artikel 2:s godkända version är publicerad och LIVE-kontrollerad.
+
+Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+---
+
 # Aktuell arbetskontroll – 8 december 2026, 03:21 EET
 
 **Denna kontroll supersederar tidigare statusögonblicksbilder.** Masterplanen på `main` lästes först; därefter hämtades denna Draft-gren. Ingen ändring har gjorts på `main`.
