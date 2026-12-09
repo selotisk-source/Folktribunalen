@@ -1,3 +1,78 @@
+# Senaste arbetskontroll – 9 december 2026, 08:56 EET
+
+**Denna notering supersederar äldre statusögonblicksbilder längre ned i dokumentet.** Masterplanen uppdateras i PR #73:s Draft-gren, inte på `main`.
+
+## Aktiv huvudartikel och godkännandekö
+
+- **Huvudspår 2 – Europas AI-infrastruktur:** PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71) är Open / Draft. Aktuell head: `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`. Artikeltexten är ett komplett redaktionellt utkast med ingress, fulltext, primärkällor, oberoende rapportering, bildförslag, faktakontroll och öppna frågor.
+- GitHub-kontroll 9 december: **0 review submissions och 0 inline review comments** på PR #71. Den aktuella headen saknar separat uttryckligt chefredaktörsgodkännande. Äldre godkännande gäller inte automatiskt denna materiellt uppdaterade version.
+- PR #71 förblir Draft. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+- **Huvudspår 3 – Synkronicitetsprotokollet:** PR #38 är fortsatt parkerad. Starta inte nästa huvudartikel förrän #71 har ett separat artikelbundet godkännande, har gått via redaktionens anslutna adminväg och den publika sidan har kontrollerats med faktisk HTTP-status, korrekt rubrik, ingress och fulltext.
+- PR #73 (denna masterplandokumentation) är Open / Draft. PR #88 är Open / Draft och innehåller en separat desk-/researchleverans, inte en ny huvudartikel.
+- Övriga öppna PR:er kontrollerades i GitHub-listan och visas som Draft. Ingen PR behövde återställas från Ready for review i denna kontroll.
+
+## Dagens faktakontroll – EuroHPC
+
+EuroHPC JU:s officiella utlysningssida för EUROHPC-2026-CEI-AIGF-01 visar status **Open**. Sista dag för frågor om förtydliganden för Lot 2 är **9 december 2026**. Anbudsfristen för Lot 2 är **30 december 2026 kl. 17.00, Europe/Luxembourg**. Lot 1:s anbudsfrist är **4 februari 2027 kl. 17.00, Europe/Luxembourg**. Den officiella sidan anger att Lot 2-datumet uppdaterades 25 november.
+- Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Tender Specifications v3, 24 november 2026: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+- Oberoende rapportering: Agence Europe, 27 november 2026: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+- **Tolkning:** 9 december är frågefrist, inte anbudsfrist. Den säger inget om huruvida ett konsortium lämnat in anbud eller fått tilldelning. Ingen vinnare identifieras på den officiella utlysningssidan vid dagens kontroll.
+- Evidensnot: `editorial/evidence-notes/2026-12-09-eurohpc-lot2-clarification-deadline.md`.
+
+## Daglig desk och separata researchspår
+
+PR #88:s researchpaket 9 december gäller Frölunda ortnamnshistoria och en separat kompletterande Hormuz-not. Det är en desk-leverans, inte en ny huvudartikel. PR #88 är Draft och ska förbli Draft.
+- Frölunda: OGB III (1932), s. 27 och 32, kompletterar formserien; 1496-belägget och OGB:s uttryckliga reservation om 1313-formen måste återges med källkritisk precision. Isofs nuvarande tolkning ska redovisas separat från äldre forskningshistorik.
+- Hormuz: UKMTO 236-26 och 237-26 (7 december) samt IMO-register per 8 december dokumenteras i en separat evidensnot. UKMTO 238 gäller Jemen och får inte blandas in i Hormuz. Saknade fartygsidentiteter och ej fastställd ansvarig aktör ska förbli öppna frågor.
+- Portföljrotationen efter Cypernleveransen 7 december är Frölunda; nästa sidospår enligt deskplanen är Varna/Svarta havet. Detta ändrar inte huvudartikelordningen.
+
+## Teknik och publiceringsblockerare
+
+- Senaste dokumenterade tekniska kontroll: Postgres `folktribunalen-db` billing-suspenderad, tom IP-allowlist. Kontots ägare behöver återställa billing/plan i Render Dashboard; vanlig resume-åtgärd löser inte billing-suspendering.
+- Senaste dokumenterade publika kontroll gav DNS-fel / curl exit 6 / HTTP 000 för startsida, AI-route och backend health (8 december). Ingen ny publik HTTP-kontroll har gjorts i denna körning.
+- Backend/adminens end-to-end-inloggning och artikelstatusflöde är inte visade fungera. Databasbaserad godkännandekö kan inte användas förrän billing/anslutning återställts och testats.
+- Kort-/slug-mismatch för AI-artikeln är fortfarande en dokumenterad äldre avvikelse: fel Meta/Ofcom-rubrik/ingress har tidigare visats med AI-brödtext. Ingen frontendändring får göras före artikelbundet godkännande och fungerande ansluten adminväg.
+- Ingen Render-resurs har ändrats och ingen deployment har startats i denna körning.
+
+## Levande statuslista – nio huvudspår
+
+1. **Palantir och den offentliga makten:** PR #55 är historiskt mergad och tidigare route HTTP 200 dokumenterad 13 november. Palantir/NHS-tillägg och senare Polen/Q3-spår är separata uppdateringar; ingen ny LIVE-kontroll i denna körning.
+2. **Europas AI-infrastruktur:** PR #71 Draft; komplett utkast; aktuell head ej godkänd. Enda aktiva huvudartikel.
+3. **Synkronicitetsprotokollet:** PR #38 Draft; parkerad tills spår 2 är godkänt och LIVE-kontrollerat.
+4. **Sofia – staden under staden:** PR #77 researchpaket; sammanhängande huvudartikel och arkeologisk/byggnadshistorisk källsyntes återstår.
+5. **Europas strategiska råvaror:** PR #83 och kompletterande råvaru-PR:er Draft; egen sammanhängande huvudartikel återstår. Håll Skyline/CRMN och SuperCritical som skilda bolags-/projektsamband tills dokumentation visar annat.
+6. **NVIDIA – när aktier blir säkerhet för lån:** PR #14, #23 och #47 Draft; belägg för faktisk pantsättning av NVIDIA-aktier saknas fortfarande. Skilj aktiepant från GPU-/serverfinansiering.
+7. **Libanons kristna historia:** PR #82 och #22/#39 Draft-delspår; sammanhängande huvudartikel om Geagea, Gemayel-familjen, Syrien och kyrkan återstår.
+8. **Kyrkorna som överlevde imperierna:** Wiesbaden, Warszawa och Prag; komplett huvudartikel saknas. Sofia/Varna är möjliga fortsättningar, inte fastställda delar.
+9. **Fennoskandien – urberget, skogen och hästen:** delcase i PR #4/#32/#37/#43/#61; sammanhängande kulturhistorisk/ekonomisk artikel återstår.
+
+## Separata projekt och serier
+
+- **ODJURET UR DJUPET:** PR #78 Draft. Uppenbarelsebokens odjur ur havet, Storsjöodjuret, Frösöstenen och Peter Thiels egna föreläsningar om Antikrist. Den symboliska parallellen är central; ingen historisk påverkan påstås utan belägg.
+- **Storsjö kapell i Härjedalen / Cladonia / Alex Karp:** PR #4 och #32 Draft. Cirka 15 000 hektar och ägaruppgiften är inte fastställda i fastighetsregister. Fastighetsgränser ska jämföras med Fornsök, gravar, bronsålderslämningar, depåfynd, samfälligheter och lokala rättigheter. Håll platsen strikt åtskild från Storsjön vid Östersund/Frösön.
+- **Skaga kapell:** åttadelad serie. PR #69 och #85 Draft; researchpaket, kronologi och evidensnoter finns, men komplett del 1 och originalarkivkontroll återstår.
+- **Böckernas väg till Athos:** PR #26 och #76 Draft; separata arkiv-/katalogspår. Återskapa inte saknade äldre utkast ur minnet.
+- **Från skrift till storebror:** PR #21, #41, #45 och #54 Draft-delspår; en sammanhängande huvudartikel återstår.
+- **Nyhetsbevakning:** Hormuz, USA:s kongress, Palantirs kvartalsrapport/AI-infrastruktur och svenska Gripen över Polen hålls i separata evidenskedjor. Partsuppgifter ska attribueras; datum, juridisk status och faktisk drift ska kontrolleras.
+
+## Återkommande hyllning
+
+Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-underlaget ska länka till National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks material om Levski's Notebook (https://www.nationallibrary.bg/levski/). Inga citat tillskrivs utan kontroll av originalkällan.
+
+## Beslut och nästa steg
+
+1. Behåll PR #71 som enda aktiva huvudartikel och Draft.
+2. Följ upp om EuroHPC publicerar nya Q&A-svar efter Lot 2-frågefristen 9 december; ändra inte anbudsfristerna utan officiell uppdatering.
+3. Fortsätt faktakontroll av Lombardiets slutliga lagtext/BURL, AI Gigafactory Northern faktisk anbudsinlämning, Discoverer++ tilldelningsstatus och bildrättigheter.
+4. Redovisa Render billing som blockerare; ingen admin- eller DB-publicering förrän anslutningen faktiskt fungerar.
+5. Invänta separat chefredaktörsgodkännande av exakt PR #71-head. Efter godkännandet endast ansluten adminväg, följt av faktisk HTTP-/innehållskontroll.
+6. Först därefter öppnas PR #38 som nästa huvudartikel.
+
+**Denna kontroll har inte godkänt, mergat eller publicerat någon artikel.**
+ 
+---
+
 # Senaste arbetskontroll – 9 december 2026, 02:31 EET
 
 **Denna kontroll gäller Draft-arbetsgrenen för masterplanen. Ingen ändring har gjorts på `main`.**
