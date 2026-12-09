@@ -1,3 +1,44 @@
+# Senaste arbetskontroll – 9 december 2026, 02:31 EET
+
+**Denna kontroll gäller Draft-arbetsgrenen för masterplanen. Ingen ändring har gjorts på `main`.**
+
+## Aktiv huvudartikel – spår 2
+
+- **Artikel:** *Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?*
+- **PR #71:** [Open / Draft](https://github.com/selotisk-source/Folktribunalen/pull/71), inte mergad, `draft=true`, `mergeable=true`.
+- **Aktuell PR-head:** `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`; 73 commits, 2 ändrade filer.
+- **Versionsbundet godkännande:** PR-kommentaren från 9 december registrerar chefredaktörens ”Go” för exakt äldre head `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Den aktuella headen `cf40048e1d2b42220d6ab8c379545f5c06efbb4b` är senare och omfattas inte av det godkännandet. Den äldre godkända versionen och den nuvarande revisionen får inte blandas ihop.
+- **Review-kontroll:** GitHub returnerade 0 review submissions och 0 inline review threads. PR är redan Draft; ingen statusrättelse behövdes.
+- **Artikelinnehåll:** exakt aktuell artikeltext hämtades från head `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`. Den innehåller rubrik, ingress, huvudtext, primärkällor, oberoende rapportering, bildförslag, faktakontroll, öppna frågor och uttrycklig Draft-status. Artikelns redaktionella faktakontroll är daterad 7 december; dagens källkontroll dokumenteras här tills en ny fullständig artikelrevision kan granskas.
+- **Nästa huvudartikel:** Synkronicitetsprotokollet (PR #38) förblir parkerat. Det får inte aktiveras före korrekt artikelbundet godkännande av exakt aktuell version, publicering via ansluten adminväg och faktisk LIVE-kontroll.
+
+## Ny primärkällekontroll – 9 december
+
+1. **EuroHPC AI Gigafactory-upphandling:** den officiella upphandlingssidan visar fortsatt status **Open**. Frågefristen för Lot 2 är **9 december 2026**; anbudsfristen för Lot 2 är **30 december 2026 kl. 17.00 (Europe/Luxembourg)**. Lot 1 har anbudsfrist **4 februari 2027 kl. 17.00 (Europe/Luxembourg)**. Utlysningen anger även att tidigare utkast/inlämningar inte beaktas och måste återskapas via de nya länkarna. Ingen tilldelning eller vinnare framgår av den öppnade officiella sidan. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+2. **EU:s minimiprestandastandarder för datacenter:** Europeiska kommissionens konsultationsregister visar att samrådet fortfarande är **Open** och stänger **14 december 2026 kl. 23.59 CET**. Kommissionens energisida anger att ett lagstiftningsförslag planeras till andra kvartalet 2027. Detta är ett pågående samråd, inte gällande minimikrav. Källor: https://energy.ec.europa.eu/resources/consultations_en och https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+3. **Lombardiet:** den riktade sökningen i regionens officiella material gav inte den slutliga antagna ändringstexten eller en BURL-publicering som säkert fastställer den rättsliga lydelsen och ikraftträdandet. Behåll därför reservationen i artikeln: ANSA/Reuters sammanfattningar och den tidigare kommissionsredogörelsen är inte tillräckliga för att fastställa exakt slutlig rättsverkan.
+
+## Publik route och infrastruktur
+
+- Nytt direkt curl-test utfördes 9 december mot startsidan, AI-artikelns hash-route och backend `/api/health`.
+- Samtliga tre försök misslyckades med DNS-felet `Could not resolve host`, curl exit 6 och HTTP 000. Ingen HTTP-status, sidrubrik, ingress eller fulltext kunde hämtas. Artikeln är därför **inte LIVE-kontrollerad**.
+- Senast dokumenterade Render-status från 8 december kvarstår som historisk, inte nykontrollerad: frontend och backend var då ej suspenderade och auto-deploy från `main`; Postgres var suspenderad av billing med tom `ipAllowList`. Kontoägarens billingåtgärd i Render Dashboard är fortfarande den dokumenterade blockeraren för DB-åtkomst. Ingen ny Render-åtkomstkontroll eller DB-anslutning gjordes i denna körning.
+- Den dokumenterade arkitekturmismatchen kvarstår som blockerande: den statiska frontendens artikelinnehåll ligger i kodens arrayer och adminvägen binder inte fulltext och publiceringsstatus till exakt godkänd GitHub-commit. Ingen alternativ publiceringsväg får användas.
+
+## Genomförda åtgärder och spärr
+
+- Läste först aktuell `REDAKTIONELL_MASTERPLAN.md` på `main`, därefter Draft-arbetsversionen.
+- Läste aktuell PR #71-metadata, PR-kommentarer, review submissions och inline review threads.
+- Hämtade artikeltexten från exakt aktuell PR-head.
+- Kontrollerade EuroHPC:s och kommissionens officiella sidor.
+- Testade de tre publika/backend-URL:erna med curl.
+- Uppdaterade endast denna masterplanfil på PR #73:s Draft-gren. Ingen ändring på `main`.
+- **Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering.**
+
+**Aktuell status:** PR #71 Open/Draft; aktuell head `cf40048e1d2b42220d6ab8c379545f5c06efbb4b` saknar versionsbundet chefredaktörsgodkännande. Publiceringskedjan är blockerad av DNS/HTTP-fel och den dokumenterade admin-/DB-mismatchen. Fortsätt endast med faktakontroll och evidensarbete i Draft tills ett separat godkännande omfattar exakt aktuell version och ansluten publiceringsväg fungerar.
+
+---
+
 # Senaste desk-kontroll – 8 december 2026, 08:16 EET
 
 **Daglig logg:** [2026-12-08-daily-desk.md](editorial/desk-logs/2026-12-08-daily-desk.md), commit `630f4f3730f5b7ddc015736e08721ec88886c65c`.
