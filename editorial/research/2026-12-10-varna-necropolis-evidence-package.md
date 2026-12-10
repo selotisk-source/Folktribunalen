@@ -87,3 +87,25 @@ Varna-nekropolen kan placeras i ett bredare sammanhang av koppar, stenmaterial, 
 - Undvik generiska bilder av guldtackor eller moderna smycken; visa endast föremål med dokumenterad koppling till nekropolen.
 
 **Redaktionell rekommendation:** Behåll detta som Varna/Svarta havets regionalhistoriska researchpaket. Det är inte en ny huvudartikel och ändrar inte den godkända huvudartikelordningen.
+
+
+## Vetenskaplig fördjupning tillagd 10 december 2026
+
+En viktig metodkälla har identifierats efter att researchpaketet först skrevs:
+
+- Yavor Boyadzhiev, *Life in 5th millennium BC (based on information from the dead)*, NAIM–BAS, vol. 53 (2025), publicerad 7 januari 2026. Författaren sammanfattar över 40 års arbete med kalkolitiska gravfält, inklusive Varna I, och granskar hur avvikelser kan uppstå mellan utgrävning, fältregistrering, bearbetning och slutpublikation. Abstractet varnar uttryckligen för att förvrängd eller ofullständig grundinformation kan användas för att bekräfta senare hypoteser. Boken analyserar Varna I:s begravningsritual utifrån alla gravar som undersökts fram till 2020 och diskuterar även problemen med radiokoldateringar.
+  Källa: https://publications.naim.bg/index.php/aer/article/view/579
+
+- Krauß, Schmid, Kirschenheuter m.fl., “Chronology and development of the Chalcolithic necropolis of Varna I”, *Documenta Praehistorica* 44 (2017), DOI 10.4312/dp.44.17. Studien använder en databas över gravinventarier, symbolgravar och depåfynd samt korrespondensanalys och en 14C-modell för att undersöka kronologisk och rumslig utveckling. Den är en central oberoende vetenskaplig jämförelsekälla, men dess modell ska inte blandas ihop med de bredare dateringsintervall som turistportaler publicerar.
+  Källa: https://doi.org/10.4312/dp.44.17
+
+- Vid konferensen *The Prehistoric Archaeology of Southeast Europe: Perspectives from a New Millennium*, Sofia, 26–27 november 2026, presenterades ett bidrag om kalkolitiska guldfynd från mer än tjugo platser i södra Bulgarien. Abstractet betonar att många fynd kommer från tillfälliga fynd eller osäkra arkeologiska kontexter och att detta skapar problem för datering, funktion och tolkning. Detta stärker artikelns regionala jämförelse: Varna ska inte behandlas som om varje guldfynd i Bulgarien har samma proveniens eller kronologi.
+  Program och abstract: https://prehistoricconference2026.naim.bg/wp-content/uploads/2026/11/Program-Abstracts.pdf
+
+### Redaktionell konsekvens
+Den slutliga artikeln bör ha ett särskilt avsnitt om hur arkeologisk kunskap byggs: utgrävningskontext → fältjournal → katalog → dateringsmodell → musei-/turistkommunikation. Boyadzhievs metodkritik gör det särskilt viktigt att inte välja den mest spektakulära totalsiffran eller det bredaste dateringsintervallet utan att kontrollera definitioner och proveniens.
+
+### Uppdaterad faktastatus
+- **Starkare vetenskapligt underlag:** det finns nu en nyare metodologisk syntes från NAIM–BAS som uttryckligen granskar informationsförlust och felkällor i studiet av kalkolitiska gravfält.
+- **Fortfarande olöst:** exakt varför offentliga institutionssidor anger 294, 301 respektive 327; vad som räknas i respektive totalsiffra; samt vilket dateringsintervall som bäst representerar hela nekropolen.
+- **Nästa konkreta kontroll:** jämför Boyadzhievs genomgång och Krauß m.fl:s gravdatabas med 2023 års katalog *Българска археология 2023 г.* och begär den aktuella inventarielistan från Varna Regional Museum of History.
