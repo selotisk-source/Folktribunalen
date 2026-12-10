@@ -1,3 +1,48 @@
+# Senaste arbetskontroll – 10 december 2026, 03:14 EET
+
+**Denna kontroll supersederar tidigare statusrader.** Uppdateringen görs endast på PR #73:s Draft-gren. Ingen artikelkod eller publiceringsväg har ändrats.
+
+## Aktiv huvudartikel – Europas AI-infrastruktur
+
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): **Open / Draft**, ej mergad, ej godkänd för aktuell version.
+- Aktuell head bekräftad via GitHub: `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`; 73 commits, 2 ändrade filer, mergeable=true.
+- PR-beskrivningen och versionshistoriken anger att godkännanden av äldre commits (bland annat `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a`) inte gäller denna head. PR-kommentarerna innehåller inget uttryckligt godkännande av exakt `cf40048...`.
+- Inga review submissions eller inline review comments finns i den hämtade PR-tidslinjen. PR är Draft; ingen statusrättelse behövdes.
+- Artikelmanuset hämtades från exakt head och har komplett rubrik, ingress, huvudtext, primärkällor, oberoende källor, bildförslag, faktakontroll, öppna frågor och Draft-status.
+- Ingen saktextändring gjordes i artikeln denna körning: dagens EuroHPC-kontroll bekräftar att Lot 2:s frågefrist har passerat, men den fristen var redan korrekt återgiven i texten. Uppdateringen dokumenteras i evidensnot.
+
+## Dagens faktakontroll
+
+**EuroHPC AI Gigafactories:** Den officiella utlysningssidan visar fortfarande status Open. Lot 2:s sista dag för frågor var **9 december 2026** och har nu passerat. Det är inte anbudsfristen. Lot 2:s anbudsfrist är **30 december 2026 kl. 17.00, Europe/Luxembourg**. Lot 1:s anbudsfrist är **4 februari 2027 kl. 17.00, Europe/Luxembourg**. Ingen vinnare eller tilldelning anges på den officiella sidan. [EuroHPC JU](https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en) · [Tender Specifications v3, s. 65](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf#page=65). Oberoende upphandlingsrapportering: [Agence Europe, 27 november 2026](https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december). `<Cite>`-underlag i körlogg: EuroHPC official and Tender Specifications v3; no award notice identified.
+
+**Lombardiet:** Dagens sökning återfann fortfarande endast regionens översikt över L.R. 11/2026 och tidigare genomförandebeslut, inte den slutliga texten för ändringarna som rapporterades 30 november. Exakt lydelse, BURL-publicering och ikraftträdande för ändringen är därför fortsatt **obekräftade**. [Regione Lombardia – Procedimento Unico Centri Dati](https://www.regione.lombardia.it/ambiente-e-territorio/autorizzazione-ambientali/autorizzazione-integrata-ambientale-aia/procedimento-unico-centri-dati).
+
+**EU:s datacenterstandarder:** tidigare dokumenterad konsultationsfrist 14 december 2026 behöver följas; ingen ny rättsakt eller antaget bindande minimikrav har fastställts i denna kontroll.
+
+## Publik route och infrastruktur
+
+Direkt curl-test 10 december 2026 kl. 03:14 EET mot:
+- `https://folktribunalen.onrender.com/`
+- `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`
+- `https://folktribunalen-editorial.onrender.com/api/health`
+
+Samtliga misslyckades med DNS-fel `Could not resolve host`, curl exit 6 och HTTP 000. Ingen sidtext eller LIVE-status kunde kontrolleras.
+
+Render-resursernas status hämtades inte på nytt i denna körning eftersom tillgänglig arbetsyta inte hade en bekräftad workspaceId att använda. Senaste dokumenterade uppgifter om frontend, backend och billing-suspenderad Postgres är därför historiska, inte en ny Render-kontroll. Inget databasförsök eller någon ändring gjordes.
+
+## Dokumentations- och publiceringsspärr
+
+- PR #73 är Open / Draft, ej mergad; aktuell head före denna uppdatering: `bbb213c79538bc2e0bb2bfcedffc98087033992e`; GitHub anger mergeable=true.
+- PR #71 och #73 förblir Draft.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts.
+- PR #38 Synkronicitetsprotokollet förblir parkerad. Nästa huvudartikel får inte starta förrän exakt godkänd version av #71 har gått via den anslutna adminvägen och publik route har kontrollerats med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+## Övriga spår
+
+Befintlig portföljordning och statuslista gäller oförändrad. Parallell aktivitet begränsas till källinsamling och evidensnoteringar; ingen ny huvudartikel har startats. Återkommande hyllningar i varje utgåva kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski. Levski-underlaget ska fortsatt knytas till museets Documentary Heritage och nationalbibliotekets digitala anteckningsbok; arkivfakta skiljs från hyllning och tolkning, och inga citat tillskrivs utan originalkontroll.
+
+---
+
 # Senaste arbetskontroll – 9 december 2026, 08:56 EET
 
 **Denna notering supersederar äldre statusögonblicksbilder längre ned i dokumentet.** Masterplanen uppdateras i PR #73:s Draft-gren, inte på `main`.
