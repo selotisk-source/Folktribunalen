@@ -62,3 +62,21 @@ Bevara plats i varje utgåva för Johannes Gutenberg, Carl von Linné, Voltaire,
 - Aktiv huvudartikel: PR #71 – Europas AI-infrastruktur.
 - Nästa huvudartikel i godkänd ordning: PR #38 – Synkronicitetsprotokollet.
 - Hormuz: ingen supplemental not i dagens körning; ingen påverkan på rotationen.
+
+
+## Komplettering efter extern källkontroll – 10 december 2026
+
+En vetenskaplig metodkälla har lagts till i Varna-paketet efter den första desk-leveransen:
+
+- Yavor Boyadzhievs NAIM–BAS-monografi *Life in 5th millennium BC (based on information from the dead)*, vol. 53 (2025), publicerad 7 januari 2026, granskar över 40 års forskning och beskriver risker för informationsförvrängning mellan fältarbete, registrering och publicering. Den omfattar Varna I:s begravningsritual utifrån gravar undersökta till 2020 och tar upp radiokoldateringsproblem.
+- Krauß m.fl. 2017, *Chronology and development of the Chalcolithic necropolis of Varna I*, DOI 10.4312/dp.44.17, ger en separat vetenskaplig kronologisk modell byggd på gravinventarier, symbolgravar, depåfynd och 14C.
+- NAIM-konferensens program/abstract från 26–27 november 2026 visar en bredare regional diskussion om kalkolitiska guldfynd i södra Bulgarien och uttryckliga proveniens-/dateringsproblem.
+
+**Konsekvens:** researchpaketet har kompletterats med ett metodavsnitt om kedjan utgrävning–fältjournal–katalog–dateringsmodell–publik institutionskommunikation. Siffrorna 294/301/327 och dateringsintervallen är fortsatt olösta; ingen totalsiffra väljs som slutgiltig.
+
+Källor:
+- https://publications.naim.bg/index.php/aer/article/view/579
+- https://doi.org/10.4312/dp.44.17
+- https://prehistoricconference2026.naim.bg/wp-content/uploads/2026/11/Program-Abstracts.pdf
+
+Den 10 december-kontrollerade nyhetssidan hos Black Sea Basin Directorate visade fortfarande 4 december-notisen som senaste relevanta publicering i denna fråga. Resultat från proverna 3 december och vissa marinprover från 16/19 november var där fortfarande angivna som väntande; ingen ny kausal slutsats läggs till.
