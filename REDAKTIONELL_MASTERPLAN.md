@@ -1,3 +1,7 @@
+## Tillägg – PR #73:s mergebarhet efter dokumentationscommit, 10 december 2026, 03:16 EET
+
+Efter de två dokumentationscommitsen uppdaterade GitHub PR #73:s metadata till **Open / Draft, mergeable=false**. Detta supersederar värdet mergeable=true som noterades före de senaste commitsen. Ingen merge eller konfliktlösning har gjorts; orsaken är inte fastställd i denna kontroll. PR #73:s aktuella head efter dokumentationsarbetet är `c4f42de3ce00021ec7bcec0dee7858da8561de84`. PR #71 förblir Open / Draft på `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`.
+
 # Senaste arbetskontroll – 10 december 2026, 03:14 EET
 
 **Denna kontroll supersederar tidigare statusrader.** Uppdateringen görs endast på PR #73:s Draft-gren. Ingen artikelkod eller publiceringsväg har ändrats.
