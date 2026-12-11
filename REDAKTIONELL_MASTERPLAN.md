@@ -1,3 +1,9 @@
+# Rättelse – PR #73:s mergebarhet, 11 december 2026
+
+Efter evidensnotens commit hämtades PR #73:s metadata på nytt. GitHub visar nu **Open / Draft, mergeable=false** och head `d697a3bc5784e0a1c5233aa146bdff519387d9df`. Detta supersederar meningen i arbetskontrollen 02:37 som angav mergeable=true. Orsaken till mergeable=false är inte fastställd. Ingen rebase, konfliktlösning eller merge har gjorts.
+
+---
+
 # Senaste arbetskontroll – 11 december 2026, 02:37 EET
 
 **Denna kontroll är ny och supersederar äldre statusögonblicksbilder.** Ändringarna nedan görs endast på PR #73:s Draft-gren. Ingen artikelkod, main-branch eller publiceringsväg har ändrats.
