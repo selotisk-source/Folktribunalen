@@ -1705,3 +1705,42 @@ Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sank
 6. Kontrollera därefter faktisk HTTP-status, korrekt rubrik, ingress och fulltext innan PR #38 får aktiveras.
 
 **Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.**
+
+
+---
+
+## Arbetskontroll – 11 december 2026, 08:49 EET
+
+### Aktiv huvudartikel – PR #71
+- PR #71 är fortsatt **Open / Draft**, inte mergad. Aktuell head efter dagens faktauppdatering: `526309fafa032a0962c893b41e18e86625210754`.
+- Dagens redaktionella ändring: daterad uppdatering i artikelutkastet och dossieret om EuroHPC:s passerade Lot 2-frågefrist (9 december), oförändrade anbudsfrister (Lot 2 30 december 2026 kl. 17.00; Lot 1 4 februari 2027 kl. 17.00) samt EU-kommissionens datacenterstandardkonsultation som stänger 14 december 2026 kl. 23.59 CET.
+- Endast commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93` har dokumenterat versionsbundet chefredaktörsbeslut ”Go”. Denna och senare ändringar omfattas inte av det beslutet. Dagens head är därför **inte godkänd**.
+- Inga review submissions eller inline review comments finns i den senast hämtade kontrollen av PR #71. PR ska förbli Draft.
+- Öppna sakfrågor: slutlig Lombardiet-lagtext/BURL/ikraftträdande; bekräftelse om AI Gigafactory Northern faktiskt lämnat anbud; bildrättigheter; kontroll av den tidigare kort-/slug-mismatchen.
+
+### Nyhetsbevakning – färska kontroller 11 december
+- **Hormuz/sjöfart:** IMO:s sida över bekräftade incidenter anger 156 incidenter och 26 dödsfall bland sjöfolk per 10 december 2026. Listan omfattar bland annat UMM SLAL (7 dec), FOGAS (6 dec), DESH VIRAAT (5 dec), VISTA III och GAS ELIOT (4 dec). Detta är IMO:s bekräftade sammanställning, inte en uppgift om att samtliga incidenter inträffat i själva Hormuzsundet. UKMTO:s senaste register visar separata notiser #231–#233 daterade 5 december; dessa ska inte slås ihop till en enda händelse.
+- **USA:s kongress:** NPR:s AP-resultattavla uppdaterad 10 december visar tillträdande representanthus 260 D / 173 R och senat 54 D plus två oberoende som grupperar sig med D / 44 R. Det gäller 120:e kongressen som tillträder 3 januari 2027; den sittande kongressen har fortfarande republikanska majoriteter. Reuters rapporterade 10 december att representanthuset röstade 213–208 för en resolution som söker avsluta Iran-kriget utan fortsatt kongressauktorisation. Detta är en omröstning i den avgående kongressen och ska hållas isär från den kommande maktfördelningen.
+- **Palantir Q3 2026:** bolagets egen rapportering anger Q3-intäkter på 2,313 miljarder USD, +96 % år över år. Detta är bolagets rapporterade resultat; skilj GAAP-mått från justerade mått och amerikansk kommersiell vägledning från offentlig sektor. Ingen ny uppgift om faktisk aktiepantsättning har fastställts i denna desk.
+- **Gripen över Polen:** Försvarsmakten publicerade 20 november en redogörelse för en nattlig insats med svenska JAS 39 Gripen efter upptäckt av oidentifierade objekt. Texten beskriver flera följda mål och misstänkta luftrumskränkningar; den fastställer inte att samtliga objekt var fientliga eller att en specifik nedskjutning skedde. Detta är en konkret operativ uppgift, separat från regeringens tidigare besked om den två månader långa NATO-insatsen.
+- **EuroHPC:** upphandlingen är fortsatt Open; Lot 2:s frågefrist har passerat men anbudsfristen kvarstår 30 december. Ingen tilldelning identifierad.
+
+### Teknik och publiceringsspärr
+- Ingen ny Render-, databas-, admin- eller publik HTTP-kontroll genomfördes i denna körning. Senaste detaljerade teknikstatus i masterplanen är historisk: Postgres billing-suspenderad, tom IP-allowlist och tidigare DNS/HTTP-fel. Dessa uppgifter ska inte beskrivas som dagens testresultat.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.
+- PR #38 Synkronicitetsprotokollet förblir parkerad tills PR #71 har separat godkännande av exakt aktuell version, publicerats via ansluten adminväg och kontrollerats LIVE med rätt HTTP-status, rubrik, ingress och fulltext.
+
+### Portföljstatus
+De nio huvudspåren och separata serierna kvarstår enligt masterplanen. Inga nya huvudartiklar aktiveras parallellt. Varna/Svarta havet, Frölunda, Skaga och Hormuz fortsätter som daterade research-/evidensspår. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. ODJURET UR DJUPET behåller den symboliska parallellen utan påstående om historisk påverkan.
+
+### Primärkällor kontrollerade idag
+- EuroHPC JU: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- EU-kommissionens konsultationsregister: https://energy.ec.europa.eu/resources/consultations_en
+- IMO:s bekräftade incidentregister: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+- UKMTO: https://www.ukmto.org/recent-incidents
+- Palantir Investor Relations: https://investors.palantir.com/news-details/2026/Palantir-Reports
+- NPR/AP-valresultat: https://apps.npr.org/2026-election-results/
+- Reuters, 10 december, kongressens krigsbefogenhetsomröstning: https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/
+- Försvarsmakten, 20 november: https://www.forsvarsmakten.se/en/contact/press-and-media/swedish-jas-gripen-in-allied-air-defence-oper/
+
+**Status: PR #71 uppdaterad i Draft; inget LIVE-godkännande av dagens version.**
