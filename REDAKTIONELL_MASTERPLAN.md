@@ -1,3 +1,47 @@
+# Senaste arbetskontroll – 11 december 2026, 02:37 EET
+
+**Denna kontroll är ny och supersederar äldre statusögonblicksbilder.** Ändringarna nedan görs endast på PR #73:s Draft-gren. Ingen artikelkod, main-branch eller publiceringsväg har ändrats.
+
+## Aktiv huvudartikel – Europas AI-infrastruktur
+
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): Open / Draft, ej mergad.
+- Aktuell head bekräftad via GitHub: `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`; 73 commits, 2 ändrade filer, GitHub anger mergeable=true.
+- PR-tidslinjen innehåller ett uttryckligt ”Go” den 9 december, men det gäller **exakt äldre head `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`**. Det är inte ett godkännande av nuvarande `cf40048...`. Inget LIVE-publiceringsbeslut för aktuell head har dokumenterats.
+- Review submissions och inline review threads: 0. PR är korrekt Draft; ingen statusrättelse behövdes.
+- Artikeltexten hämtades från den angivna headen. Komplett struktur finns: rubrik, ingress, fulltext, primärkällor, oberoende rapportering, bildförslag, faktastatus, öppna frågor och Draft-status.
+- Ingen artikeltextändring gjordes i denna körning. De nya deadlinekontrollerna nedan är redan korrekt representerade i utkastet.
+
+## Faktakontroll 11 december
+
+**EuroHPC AI Gigafactories:** Den officiella utlysningssidan visar fortfarande status Open. Lot 2:s frågefrist 9 december har passerat; den är inte anbudsfristen. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00, Europe/Luxembourg. Lot 1:s anbudsfrist är 4 februari 2027 kl. 17.00, Europe/Luxembourg. Ingen tilldelning eller vinnare anges på den officiella sidan. Alla tidigare draft- och inlämnade anbud skulle återskapas via de nya länkarna. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en . Tender Specifications v3, s. 64–65: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf . Oberoende upphandlingsrapportering: Agence Europe, 27 november 2026: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december .
+
+**EU:s datacenterstandarder:** Europeiska kommissionens konsultationsregister visar fortfarande konsultationen ”Data centres in Europe – minimum performance standards” som Open. Sista dag är 14 december 2026 kl. 23.59 CET. Kommissionens sida anger att lagstiftningsförslag planeras till andra kvartalet 2027. Detta är en pågående konsultation och förberedelse, inte ett redan gällande nytt minimikrav. Källor: https://energy.ec.europa.eu/resources/consultations_en och https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en .
+
+**Lombardiet:** Den slutliga ändringstexten och BURL-publiceringen som krävs för att fastställa exakt lydelse, övergångsregler och ikraftträdande har inte identifierats. Juridisk slutsats om den slutliga procentsatsen eller omfattningen ska fortsatt hållas öppen.
+
+## Render – kontrollerat 11 december
+
+Render-arbetsytan My Workspace (ID `tea-dbjt81flk1mc73a82rg0`) användes för läsning.
+
+- Statisk frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: ej suspenderad; auto-deploy från `main`. Senaste Live deployment `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026, meddelande ”Set Meta Ofcom as current lead story”.
+- Redaktionell backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: ej suspenderad; auto-deploy från `main`. Senaste Live deployment `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- Postgres `folktribunalen-db`, ID `dpg-dblq2fqfngtc73c0h9gg-a`: **suspended**, suspender `billing`; Free-plan-databasen löpte ut 4 december 2026 21:18:55 UTC; `ipAllowList=[]`. Billing måste återställas av kontoägaren i Render Dashboard. Ingen resume- eller DB-write-åtgärd gjordes.
+
+## Publik route – faktiskt test 11 december
+
+Direkt curl mot startsidan, AI-artikelns hash-route och backend `/api/health` gav samtliga DNS-fel: `Could not resolve host`, curl exit 6, HTTP 000. Ingen HTML, rubrik, ingress eller fulltext kunde hämtas. Ingen LIVE-kontroll har genomförts.
+
+## Spärr och fortsatt ordning
+
+- PR #71 och #73 förblir Open / Draft.
+- PR #73:s mergeability kontrollerades på nytt: Open / Draft, mergeable=true vid denna kontroll. Tidigare notering om false är supersederad.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts.
+- Exakt blockerande steg: kontoägaren behöver återställa Render billing så att Postgres kan starta; därefter behöver DB-anslutning/allowlist och adminens artikelimport + commitbindning testas end-to-end. DNS måste samtidigt fungera innan publik HTTP-verifiering kan göras.
+- PR #38 Synkronicitetsprotokollet förblir parkerad. Ingen nästa huvudartikel startas före separat godkännande av exakt aktuell PR #71-head, publicering via ansluten adminväg och faktisk LIVE-kontroll av HTTP-status, korrekt rubrik, ingress och fulltext.
+- Övriga huvudspår, sidospår och återkommande hyllningar behåller den levande statuslistan nedan. Levski-underlaget ska fortsatt länkas till museets Documentary Heritage och nationalbibliotekets anteckningsbok; arkivfakta skiljs från hyllning och tolkning, utan okontrollerade citat.
+
+---
+
 ## Tillägg – PR #73:s mergebarhet efter dokumentationscommit, 10 december 2026, 03:16 EET
 
 Efter de två dokumentationscommitsen uppdaterade GitHub PR #73:s metadata till **Open / Draft, mergeable=false**. Detta supersederar värdet mergeable=true som noterades före de senaste commitsen. Ingen merge eller konfliktlösning har gjorts; orsaken är inte fastställd i denna kontroll. PR #73:s aktuella head efter dokumentationsarbetet är `c4f42de3ce00021ec7bcec0dee7858da8561de84`. PR #71 förblir Open / Draft på `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`.
