@@ -27,7 +27,7 @@ Palantirs Q3 2026-resultatrapport anger 2,313 miljarder USD i kvartalsintäkter,
 Försvarsmaktens publicering 20 november beskriver en nattlig Gripen-insats efter upptäckt av oidentifierade objekt, flera följda mål och misstänkta luftrumskränkningar. Den fastställer inte att samtliga objekt var fientliga eller att någon nedskjutning skedde.
 
 ## Publiceringsspärr
-Ingen ny Render-, databas-, admin- eller publik HTTP-kontroll genomfördes. Senaste detaljerade teknikstatus är historisk och får inte presenteras som dagens test. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts. PR #38 förblir parkerad tills PR #71 har separat godkännande av exakt aktuell commit, publicerats via ansluten adminväg och kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+Render kontrollerades 11 december i My Workspace: frontend `folktribunalen` och backend `folktribunalen-editorial` är `not_suspended` och auto-deploy från `main`; Postgres `folktribunalen-db` är `suspended` med `suspenders=[billing]`, tom IP-allowlist och utgångsmarkering 4 december 2026 21:18:55 UTC. Detta blockerar DB/admin-publiceringskedjan. Publik startsida och backend `/api/health` gick inte att öppna via webbkällkontrollen; ingen HTTP-status fastställd. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts. PR #38 förblir parkerad tills PR #71 har separat godkännande av exakt aktuell commit, publicerats via ansluten adminväg och kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
 
 ## Källor
 - EuroHPC JU: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
