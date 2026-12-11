@@ -1726,7 +1726,8 @@ Varje utgåva ska innehålla Johannes Gutenberg, Carl von Linné, Voltaire, Sank
 - **EuroHPC:** upphandlingen är fortsatt Open; Lot 2:s frågefrist har passerat men anbudsfristen kvarstår 30 december. Ingen tilldelning identifierad.
 
 ### Teknik och publiceringsspärr
-- Ingen ny Render-, databas-, admin- eller publik HTTP-kontroll genomfördes i denna körning. Senaste detaljerade teknikstatus i masterplanen är historisk: Postgres billing-suspenderad, tom IP-allowlist och tidigare DNS/HTTP-fel. Dessa uppgifter ska inte beskrivas som dagens testresultat.
+- Render kontrollerades 11 december i bekräftad arbetsyta My Workspace. Frontend `folktribunalen` och backend `folktribunalen-editorial` är `not_suspended`, båda auto-deploy från `main`. Postgres `folktribunalen-db` är fortfarande `suspended`, `suspenders=[billing]`, `ipAllowList=[]`, `expiresAt=2026-12-04T21:18:55.067Z`. Kontots billing är den exakta blockeraren för DB/admin-publiceringskedjan.
+- Publik startsida och backend `/api/health` kunde inte öppnas via aktuell webbkällkontroll; ingen HTTP-status har fastställts. Render-serviceaktivitet är inte bevis för att applikationens HTTP-endpoints fungerar.
 - Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.
 - PR #38 Synkronicitetsprotokollet förblir parkerad tills PR #71 har separat godkännande av exakt aktuell version, publicerats via ansluten adminväg och kontrollerats LIVE med rätt HTTP-status, rubrik, ingress och fulltext.
 
