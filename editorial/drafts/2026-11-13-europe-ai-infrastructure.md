@@ -806,7 +806,7 @@ Den avgörande frågan är inte bara hur mycket AI Europa kan bygga. Det är om 
 
 **Rättighetskontroll:** varje publicerad bild kräver verifierad upphovsperson, källa, licens eller skriftligt tillstånd. AI-genererade illustrationer får endast användas som tydligt märkta illustrationer, aldrig som dokumentära foton. Ingen bild är godkänd för publicering genom detta utkast.
 
-## Faktakontroll – redaktionell sammanställning 7 december 2026
+## Faktakontroll – redaktionell sammanställning 11 december 2026
 
 - **Dokumenterade fakta:** EuroHPC:s aktuella utlysning är Open; de angivna tidsfristerna är 30 december 2026 för Lot 2 och 4 februari 2027 för Lot 1. Tender Specifications v3 är daterad 24 november och har referens Ares(2026)10962059. V3:s acceleratortrösklar, EU Coordinator-krav och regler om kärninfrastrukturens datahantering har kontrollerats mot dokumentet.
 - **Myndighets-/bolagsuppgifter:** kapacitetslöften, planerade byggstarter, konsortiernas roller, finansieringsramar och avsikter att lämna anbud är attribuerade till respektive myndighet eller bolag. De är inte automatiskt bevis för färdig finansiering, faktisk nätanslutning, byggstart eller drift.
@@ -816,10 +816,22 @@ Den avgörande frågan är inte bara hur mycket AI Europa kan bygga. Det är om 
 - **Tolkning:** artikelns huvudtes är att elnät, finansiering, vatten, tillstånd och operativ kontroll ofta är mer begränsande än själva serverhallen. Detta är en syntes av de dokumenterade fallen, inte ett direkt citat eller en myndighets slutsats.
 - **Spekulation som inte ska publiceras som faktum:** att annonserad kapacitet kommer att byggas, att ett konsortium har vunnit EuroHPC-upphandlingen, att en viss svensk plats har valts, eller att alla AI-arbetslaster i en europeisk gigafabrik automatiskt omfattas av full EU-kontroll.
 
+### Daterad uppdatering – 11 december 2026
+
+EuroHPC:s officiella upphandlingssida kontrollerades på nytt den 11 december. Utlysningen är fortfarande markerad **Open**. Frågefristen för förtydliganden i Lot 2 passerade den **9 december 2026**; detta är inte samma sak som anbudsfristen. Anbud för Lot 2 ska fortfarande lämnas senast **30 december 2026 kl. 17.00 (Europe/Luxembourg)**. Lot 1 har sista anbudsdag **4 februari 2027 kl. 17.00**. Sidan redovisar inget tilldelningsbeslut eller någon offentlig vinnare. Alla äldre utkast och inlämningar i det tidigare eSubmission-systemet måste återskapas via de nya länkarna. (EuroHPC JU, upphandlingssida, kontrollerad 11 december 2026.)
+
+EU-kommissionens konsultationsregister visar samtidigt att konsultationen **Data centres in Europe – minimum performance standards** fortfarande är öppen och stänger **14 december 2026 kl. 23.59 CET**. Kommissionen anger att ett lagstiftningsförslag planeras till andra kvartalet 2027. Konsultationen är ett beredningssteg; den innebär inte att bindande minimiprestandakrav redan gäller. (Europeiska kommissionens DG Energy, konsultationsregister, kontrollerat 11 december 2026.)
+
+**Redaktionell följd:** artikelns upphandlingsstatus ska beskrivas som pågående men med passerad frågefrist för Lot 2. Ingen formulering får antyda att AI Gigafactory Northern har lämnat anbud eller tilldelats kontrakt utan en offentlig bekräftelse.
+
+Primärkällor:
+- https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- https://energy.ec.europa.eu/resources/consultations_en
+
 ## Öppna frågor före redaktionellt godkännande
 
 1. Hämta den slutliga antagna ändringstexten för Lombardiets PDL 219 från BURL och fastställ exakt procentsats, beräkningsbas, övergångsregler och ikraftträdandedag. ANSA:s sammanfattning och den tidigare kommissionsredogörelsen skiljer sig.
-2. Följ EuroHPC:s Q&A-frist 9 december och eventuella nya ändringar i Funding & Tenders Portal. Kontrollera efter 30 december om tilldelningsbeslut eller offentlig resultatnotis har publicerats; dra ingen slutsats om vinnare före detta.
+2. Kontrollera om EuroHPC har publicerat svar efter att Lot 2:s frågefrist passerade 9 december samt följ eventuella ändringar i Funding & Tenders Portal. Kontrollera efter 30 december om tilldelningsbeslut eller offentlig resultatnotis har publicerats; dra ingen slutsats om vinnare före detta.
 3. Fastställ om AI Gigafactory Northern faktiskt lämnat in anbud. Konsortiets avsikt från 16 november är inte bevis på inlämning.
 4. Kontrollera om Discoverer++ har fått offentlig tilldelningsnotis, kontrakt och bekräftad leverans-/installationsplan.
 5. Begär eller hitta mätdata för faktisk el- och vattenförbrukning där artikeln i dag använder anslutningskapacitet, projektmål eller bolagsuppskattningar.
