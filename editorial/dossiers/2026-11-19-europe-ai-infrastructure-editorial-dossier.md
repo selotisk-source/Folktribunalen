@@ -863,3 +863,23 @@ Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller public
 - Lombardiet: slutlig antagen lagtext, BURL-publicering och ikraftträdande har inte fastställts i detta underlag. Den juridiska reservationen ska kvarstå.
 - Artikeltext och dossier är fortsatt utkast. Ingen version har fått nytt chefredaktörsgodkännande.
 - Aktuell artikelcommit efter rättelsen: `b135c7a673d5ff0e37000154f80273846ad07e88`. PR #71 ska förbli Open / Draft.
+
+
+## Arbetskontroll – 11 december 2026
+
+### EuroHPC och EU:s datacenterstandarder
+- EuroHPC:s officiella upphandlingssida kontrollerades 11 december: status **Open**. Lot 2:s frågefrist för förtydliganden passerade 9 december 2026. Sista anbudsdag Lot 2 är fortsatt 30 december 2026 kl. 17.00 (Europe/Luxembourg); Lot 1 är 4 februari 2027 kl. 17.00. Sidan visar inget tilldelningsbeslut eller någon offentlig vinnare.
+- EuroHPC uppger att tidigare utkast och redan inlämnade anbud i det gamla eSubmission-systemet inte kommer att beaktas och måste återskapas via nya länkar.
+- EU-kommissionens konsultationsregister kontrollerades 11 december: konsultationen om minimiprestandastandarder för datacenter är Open till 14 december 2026 kl. 23.59 CET. Kommissionens aktuella informationssida anger planerad publicering av lagstiftningsförslag under andra kvartalet 2027. Detta är inte gällande minimikrav.
+- Ingen offentlig bekräftelse har identifierats på att AI Gigafactory Northern faktiskt har lämnat anbud eller tilldelats kontrakt. Konsortiets avsiktsbesked från 16 november får inte uppgraderas till inlämnad ansökan.
+
+### Version och publiceringsspärr
+- Artikeltexten i PR #71 uppdaterades med en daterad 11 december-not om EuroHPC:s passerade frågefrist, oförändrade anbudsfrister och EU-konsultationens slutdatum.
+- Ny artikeltextcommit: `b6ba7c0e95eb651faf728bf9fbdb7b829318d3d1`.
+- PR #71 ska förbli Open / Draft. Endast commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93` har det tidigare uttryckliga versionsbundna ”Go”-godkännandet; senare versioner, inklusive denna, omfattas inte av det beslutet.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+Primärkällor:
+- https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- https://energy.ec.europa.eu/resources/consultations_en
+- https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
