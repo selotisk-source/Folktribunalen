@@ -36,12 +36,12 @@ Ny not: `editorial/evidence-notes/2026-12-11-skaga-dendrochronology-source-recon
 
 ## Hormuz
 
-Ingen ny deduplicerad signal kontrollerades eller dokumenterades i denna körning. Hormuz skapade ingen ny not och ändrade inte rotationen.
+UKMTO:s offentliga incidentöversikt och senaste öppnade varning kontrollerades. Senaste identifierade Hormuz-not i den öppnade källmängden är UKMTO #236 från 7 december; #229 gäller 2 december. Ingen ny incident efter #236 kunde beläggas i den kontrollerade översikten. Ingen ny evidensnot skapades eftersom ingen ny deduplicerad signal identifierades. Hormuz förblev supplemental och ändrade inte rotationen.
 
 ## PR- och publiceringsspärr
 
 - PR #69 är befintlig research-PR och ska förbli Draft.
-- PR #71 är Open/Draft enligt dess versionsstatus; aktuell head `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`. Inga review submissions returnerades av GitHub för PR #71.
+- PR #71 är Open/Draft enligt dess versionsstatus; aktuell head `526309fafa032a0962c893b41e18e86625210754` (GitHub-metadata kontrollerad 11 december 08:51 EET; PR #71 uppdaterades efter masterplanens daterade arbetskontroll). Inga review submissions returnerades av GitHub för PR #71.
 - PR #89 är Open/Draft och ligger som föregående researchleverans.
 - Ingen merge, cherry-pick, deploy, DB-write, frontendändring eller LIVE-publicering utfördes.
 - Ingen publik artikelroute kontrollerades.
