@@ -106,3 +106,15 @@ Levski-underlaget ska länka till:
 Arkivbelagda uppgifter skiljs från hyllning och tolkning. Inga citat tillskrivs utan kontroll mot originaltext.
 
 **Redaktionell status:** Dagens Cypern-leverans är research/evidens, inte en godkänd artikel. PR #72 ska förbli Draft.
+
+
+## Slutkontroll av GitHub-versioner – 12 december 2026
+
+- PR #71 aktuell head: `1713a8f8d7d3096c026566e41f28c6d13ab7b551`, Open/Draft, inte mergad. Review submissions: 0; review threads: 0. Den enda dokumenterade artikelbundna ”Go”-versionen är den äldre committen `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; den omfattar inte nuvarande head.
+- PR #38 aktuell head: `2bfba56e9cad9e14d80654c6af5c16d15922fa45`, Open/Draft, parkerad.
+- PR #72 aktuell head efter dagens filer och rättad logg: `ade1e2b2076b327c056f49bd3791a05befadb8ad`, Open/Draft, inte mergad; reviews 0, review threads 0.
+- PR #84 aktuell head efter UKMTO 240-26-noten: `2d71777250eb503ce680022e41568489b29bf1aa`, Open/Draft, inte mergad; reviews 0, review threads 0.
+- Genomgång av 75 öppna PR i GitHub-listningen visade inga öppna PR som inte var Draft.
+- Render-inventering 12 december: statiska tjänsten `folktribunalen` ej suspenderad; senaste Live-deploy 16 november, commit `a43f1579058824a36ccad6245d4616551505431e`. Redaktionell backend `folktribunalen-editorial` ej suspenderad; senaste Live-deploy 4 november, commit `6a835783553565f239864a9da7160d9f79f692b2`, healthCheckPath tom. Postgres `folktribunalen-db` är Suspended av billing, plan Free, expiresAt 4 december 2026 och tom IP-allowlist.
+- Railway production-inventeringen innehåller ingen tjänst med namnet Hermes. Detta bekräftar endast att ingen Hermes-tjänst finns i den inventerade Railway-produktionen; det säger inget om en extern eller separat drift.
+- Webbläsaröppning av publika frontend- och backend-URL:erna misslyckades. Ingen HTTP-status eller publik artikeltext fastställdes.
