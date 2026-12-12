@@ -1,3 +1,50 @@
+# Senaste arbetskontroll – 12 december 2026, 03:09 EET
+
+**Denna kontroll supersederar äldre statusögonblicksbilder.** Alla dokumentationsändringar nedan görs endast på PR #73:s Draft-gren. PR #71:s artikeländring görs endast på dess befintliga Draft-gren. Ingen ändring på `main`.
+
+## Aktiv huvudartikel – Europas AI-infrastruktur
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): **Open / Draft**, ej mergad.
+- Aktuell head efter dagens artikelkomplettering: `1713a8f8d7d3096c026566e41f28c6d13ab7b551`; 76 commits, 2 ändrade filer. GitHub anger för närvarande `mergeable=false`; orsaken är inte fastställd.
+- Review submissions: 0. Inline review threads: 0. PR är korrekt Draft.
+- Endast äldre versioner har dokumenterade godkännanden; den aktuella headen saknar separat versionsbundet chefredaktörsgodkännande. Den får inte mergas, cherry-pickas, deployas eller publiceras.
+- Artikelmanuset hämtades från exakt aktuell head. Dagens redaktionella ändring lägger till ANCI Lombardias cirkulär 692/26 från 3 december som kompletterande evidens i PDL 219-avsnittet. Det skiljer uttryckligen ANCI:s uppgift om att organisationen ännu inte fått texten från ett påstående om att BURL-publicering saknas.
+- Artikelns struktur är komplett: rubrik, ingress, fulltext, primärkällor, oberoende källor, bildförslag, faktakontroll, öppna frågor och Draft-status.
+
+## Faktakontroll 12 december
+**EuroHPC:** Officiell utlysning fortfarande Open. Lot 2:s frågefrist 9 december har passerat. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00, Luxemburg. Lot 1:s anbudsfrist är 4 februari 2027 kl. 17.00, Luxemburg. Ingen vinnare/tilldelning anges. Ingen ny officiell Q&A-publicering efter Lot 2-fristen identifierades i den begränsade sökningen; portalens dokumentflöde behöver fortsatt kontrolleras. Källor: EuroHPC och Tender Specifications v3, Ares(2026)10962059; Agence Europe 27 november som oberoende komplettering.
+**EU:s datacenterstandarder:** Kommissionens konsultationsregister visar fortfarande Open, sista dag 14 december 2026 kl. 23.59 CET. Förslag planerat Q2 2027. Detta är inte gällande minimikrav.
+**Lombardiet:** ANSA och Reuters rapporterar godkända ändringar 30 november men använder olika sammanfattningar av 60-procentskravet. ANCI Lombardia uppgav 3 december att organisationen ännu inte fått den godkända texten. Det bevisar inte att BURL-publicering saknas. Exakt lydelse, övergångsregler, BURL-publicering och ikraftträdande är fortsatt öppna frågor.
+
+## Render – kontrollerat 12 december
+Arbetsyta: My Workspace (`tea-dbjt81flk1mc73a82rg0`).
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: `not_suspended`, auto-deploy från `main`. Senaste Live deployment `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november, meddelande ”Set Meta Ofcom as current lead story”. Tidigare AI-infrastrukturdeployment `dep-dbt4nouc6qcc73anq15g` är deaktiverad.
+- Redaktionell backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: `not_suspended`, auto-deploy från `main`. Senaste Live deployment `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november.
+- Postgres `folktribunalen-db`, `dpg-dblq2fqfngtc73c0h9gg-a`: **suspended av billing**, Free-planens `expiresAt=2026-12-04T21:18:55.067Z`, `ipAllowList=[]`. Billingåterställning i Render Dashboard av kontoägaren krävs. Ingen resume eller DB-ändring har gjorts.
+
+## Publik route – faktiskt test 12 december
+Direkta curl-test mot:
+1. `https://folktribunalen.onrender.com/`
+2. `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`
+3. `https://folktribunalen-editorial.onrender.com/api/health`
+
+Alla tre gav DNS-fel `Could not resolve host`, curl exit 6 och HTTP 000. Ingen sidtext kunde hämtas. Ingen LIVE-kontroll har genomförts.
+
+## PR #73 och dokumentation
+- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, ej mergad; GitHub anger `mergeable=true` vid kontrollen. Head före dagens dokumentationscommit: `fc540c2519e966795fa67c5cc95b3260e50486ea`.
+- Ny evidensnot: `editorial/evidence-notes/2026-12-12-eurohpc-eu-standards-lombardy.md`.
+- Masterplan uppdateras endast i PR #73:s dokumentationsgren. Ingen ändring på `main`.
+
+## Spärr och fortsatt ordning
+- PR #71 är enda aktiva huvudartikel.
+- PR #38 Synkronicitetsprotokollet förblir parkerad.
+- Kontoägaren behöver återställa Render billing; därefter krävs verifierad Postgres-åtkomst och fungerande ansluten adminväg.
+- Efter separat godkännande av exakt aktuell PR #71-commit får endast den godkända versionen gå via ansluten adminväg. Kontrollera HTTP-status, korrekt rubrik, ingress och fulltext innan någon nästa huvudartikel startas.
+- Inga merge-, cherry-pick-, deploy-, databas-, frontend- eller publiceringsåtgärder har utförts.
+
+**Återkommande hyllningar:** Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski kvarstår som krav i varje utgåva. Levski-underlaget ska länka till National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbibliotek; inga citat utan kontroll mot originaltext.
+
+---
+
 # Rättelse – PR #73:s mergebarhet, 11 december 2026
 
 Efter evidensnotens commit hämtades PR #73:s metadata på nytt. GitHub visar nu **Open / Draft, mergeable=false** och head `d697a3bc5784e0a1c5233aa146bdff519387d9df`. Detta supersederar meningen i arbetskontrollen 02:37 som angav mergeable=true. Orsaken till mergeable=false är inte fastställd. Ingen rebase, konfliktlösning eller merge har gjorts.
