@@ -1,3 +1,57 @@
+# Senaste arbetskontroll – 12 december 2026, 08:22 EET
+
+**Denna kontroll supersederar äldre statusögonblicksbilder.** Alla ändringar görs endast på PR #73:s Draft-gren. Ingen ändring på `main`.
+
+## Aktiv huvudartikel – Europas AI-infrastruktur
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): Open / Draft, ej mergad.
+- Aktuell head kontrollerad via GitHub API: `1713a8f8d7d3096c026566e41f28c6d13ab7b551`; 76 commits, 2 ändrade filer.
+- Review submissions: 0. PR är Draft. Den aktuella headen saknar separat chefredaktörsgodkännande.
+- Dagens artikelversion innehåller ANCI Lombardia cirkulär 692/26 från 3 december som kompletterande evidens; detta är en dokumenterad uppgift från kommunorganisationen, inte bevis för att lagtext saknas i officiell kungörelse.
+- PR #38 Synkronicitetsprotokollet är fortsatt nästa huvudartikel och parkerad.
+
+## Dagens evidensuppdatering
+- Ny not: `editorial/evidence-notes/2026-12-12-hormuz-palantir-lombardy-update.md`.
+- Ny desk-logg: `editorial/desk-logs/2026-12-12-daily-desk.md`.
+- Hormuz: UKMTO:s veckosammanställning till 11 december redovisar 197 regionala händelser, 162 fartygsskaderapporter och 14 near misses för perioden 28 februari–9 december; IMO:s separata lista anger 157 bekräftade incidenter och 27 dödsfall per 11 december. Olika definitioner/geografier; måtten får inte adderas.
+- En försenad UKMTO-rapport publicerad 12 december gäller en projektilträff mot tanker på utgående passage 11 december, cirka 15 NM nordost om Khasab. Besättningen säker, ingen miljöpåverkan rapporterad; fartygsnamn och ansvarig aktör ej offentliggjorda i tillgänglig rapportering.
+- Palantir/NHS: The Guardian 11 december rapporterar £570m för NHS Federated Data Platform, jämfört med ursprunglig uppskattning £163m. NAO-originalrapport och NHS business case krävs innan slutlig granskning; £245m/£241m är förväntade nyttor/kostnader, inte bevisad kausal besparing.
+- Lombardiet: ANCI Lombardia cirkulär 692/26 bekräftar fullmäktigebeslut 30 november men uppger att organisationen 3 december ännu inte fått ändringstexten och därför avstår från juridisk bedömning. Detta bevisar inte frånvaro av BURL-publicering.
+- EuroHPC: Lot 2 frågefrist passerad 9 december; anbudsfrist 30 december 2026 kl. 17.00. Lot 1 anbudsfrist 4 februari 2027 kl. 17.00.
+- EU:s datacenterstandardkonsultation stänger 14 december 2026 kl. 23.59 CET; förslag planeras Q2 2027. Detta är inte gällande minimikrav.
+- Gripen/Polen: Försvarsmaktens 20 november-rapport om en nattlig insats efter oidentifierade objekt hålls åtskild från regeringens tidigare planbesked.
+
+## PR- och publiceringsspärr
+- Öppna PR-listan hämtad 12 december: samtliga granskade öppna PR:er, inklusive #71, #73 och #89, är Draft.
+- Ingen review submission på PR #71 eller #73.
+- Render-läget enligt dokumenterad kontroll i denna gren: frontend/backend ej suspenderade; Postgres billing-suspenderad, tom IP-allowlist. Billingåterställning av kontoägaren krävs.
+- Publika tester 12 december gav DNS-fel `Could not resolve host`, curl exit 6 / HTTP 000 för startsida, AI-route och backend health.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+## Huvudspår och sidoprojekt
+Huvudspår 1 Palantir: tidigare publicerad artikel; nytt NHS/NAO-spår i research.  
+2 Europas AI-infrastruktur: aktiv PR #71 Draft.  
+3 Synkronicitetsprotokollet: PR #38 Draft, parkerad.  
+4 Sofia – staden under staden: PR #77 researchpaket.  
+5 Strategiska råvaror: PR #83/#65 och delcase; huvudartikel återstår.  
+6 NVIDIA/aktier som säkerhet: PR #14/#23/#47; faktisk aktiepantsättning kräver belägg.  
+7 Libanons kristna historia: PR #82/#22/#39; sammanhängande huvudartikel återstår.  
+8 Kyrkorna som överlevde imperierna: Wiesbaden, Warszawa, Prag; komplett artikel återstår.  
+9 Fennoskandien: flera delcase; sammanhängande huvudartikel återstår.
+
+Separata projekt: ODJURET UR DJUPET PR #78; Storsjö kapell/Cladonia PR #4/#32; Skaga kapell PR #69/#85; Böckernas väg till Athos PR #26/#76; Från skrift till storebror PR #21/#41/#45/#54. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. Samtliga kvar i Draft/research.
+
+Återkommande hyllning: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski. Levski-underlaget ska grundas på National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbibliotek; inga citat utan originalkontroll.
+
+## Nästa arbetsordning
+1. Fortsätt PR #71 som enda aktiva huvudartikel.
+2. Slutför faktakontroll och bildrättigheter; följ EU-konsultationens stängning 14 december.
+3. Invänta separat godkännande av exakt PR #71-head.
+4. Kontoägaren återställer Render billing; testa därefter Postgres, admin och DNS/HTTP.
+5. Efter godkännande: endast ansluten adminväg och faktisk kontroll av HTTP-status, rubrik, ingress och fulltext.
+6. Starta PR #38 först efter lyckad LIVE-kontroll.
+
+---
+
 # Senaste arbetskontroll – 12 december 2026, 03:09 EET
 
 **Denna kontroll supersederar äldre statusögonblicksbilder.** Alla dokumentationsändringar nedan görs endast på PR #73:s Draft-gren. PR #71:s artikeländring görs endast på dess befintliga Draft-gren. Ingen ändring på `main`.
