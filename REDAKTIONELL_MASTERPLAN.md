@@ -4,7 +4,7 @@
 
 ## Aktiv huvudartikel – Europas AI-infrastruktur
 - PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): **Open / Draft**, ej mergad.
-- Aktuell head efter dagens artikelkomplettering: `1713a8f8d7d3096c026566e41f28c6d13ab7b551`; 76 commits, 2 ändrade filer. GitHub anger för närvarande `mergeable=false`; orsaken är inte fastställd.
+- Aktuell head efter dagens artikelkomplettering: `1713a8f8d7d3096c026566e41f28c6d13ab7b551`; 76 commits, 2 ändrade filer. GitHub anger vid den senaste metadatahämtningen `mergeable=true`.
 - Review submissions: 0. Inline review threads: 0. PR är korrekt Draft.
 - Endast äldre versioner har dokumenterade godkännanden; den aktuella headen saknar separat versionsbundet chefredaktörsgodkännande. Den får inte mergas, cherry-pickas, deployas eller publiceras.
 - Artikelmanuset hämtades från exakt aktuell head. Dagens redaktionella ändring lägger till ANCI Lombardias cirkulär 692/26 från 3 december som kompletterande evidens i PDL 219-avsnittet. Det skiljer uttryckligen ANCI:s uppgift om att organisationen ännu inte fått texten från ett påstående om att BURL-publicering saknas.
@@ -30,7 +30,7 @@ Direkta curl-test mot:
 Alla tre gav DNS-fel `Could not resolve host`, curl exit 6 och HTTP 000. Ingen sidtext kunde hämtas. Ingen LIVE-kontroll har genomförts.
 
 ## PR #73 och dokumentation
-- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, ej mergad; GitHub anger `mergeable=true` vid kontrollen. Head före dagens dokumentationscommit: `fc540c2519e966795fa67c5cc95b3260e50486ea`.
+- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, ej mergad; GitHub anger vid den senaste metadatahämtningen `mergeable=false`. Head före denna rättelse: `b6b9f05192180e973c6660ed81ff7104ecf7cc42`. Orsaken är inte fastställd; ingen rebase eller konfliktlösning har gjorts.
 - Ny evidensnot: `editorial/evidence-notes/2026-12-12-eurohpc-eu-standards-lombardy.md`.
 - Masterplan uppdateras endast i PR #73:s dokumentationsgren. Ingen ändring på `main`.
 
