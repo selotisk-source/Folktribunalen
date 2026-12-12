@@ -60,7 +60,11 @@ Falconer och Fall (2025) sammanfattar utgrävningar 2004–2019 och daterar bos�
 
 ## Hormuz
 
-UKMTO:s offentliga incidentöversikt kontrollerades i dagens researchpass. Ingen ny deduplicerad incident efter den senast dokumenterade noten identifierades i den källmängd som öppnades. Ingen ny Hormuz-evidensnot skapades. Hormuz var endast supplemental och påverkade inte dagens rotation.
+UKMTO:s offentliga varning 240-26 identifierades 12 december. Den gäller en tidsfördröjd rapport om en tanker som träffades på babordssidan 11 december kl. 15:35 UTC cirka 15 NM nordost om Khasab under utgående passage. Besättningen rapporterades säker och ingen miljöpåverkan rapporterades. Fartyget och ansvarig aktör är inte identifierade.
+
+Ny separat not i befintlig supplemental PR #84: `editorial/evidence-notes/2026-12-12-hormuz-ukmto-240-tanker-khasab.md`. JMIC Update 121 täcker endast till 10 december och ska inte antas omfatta 240-26. IMO:s regionala totalsiffra är 157 bekräftade incidenter och 27 bekräftade dödsfall per 11 december; den är inte en Hormuz-specifik totalsiffra.
+
+**Klassificering:** Daterad supplemental uppdatering till Hormuz-bevakningen. Ingen huvudartikel, ingen portföljrotation ändrad.
 
 ## Rotation
 
