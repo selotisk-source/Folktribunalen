@@ -2,7 +2,7 @@
 
 ## Aktiv huvudartikel: Europas AI-infrastruktur
 
-- **PR #71:** Open / Draft, inte mergad. Aktuell head efter dagens artikel- och evidensuppdatering: `519ad6e09be81d99906b5e2b1531546a38741245`; 77 commits, 2 ändrade filer. GitHub anger `mergeable=false` i senaste metadatahämtningen. Ingen rebase eller synk mot main har gjorts.
+- **PR #71:** Open / Draft, inte mergad. Aktuell head efter dagens artikel- och evidensuppdatering: `c80bec30f3e7bd2f1aa0d8d0b7ad2514f6157763`; 78 commits, 3 ändrade filer. GitHub anger `mergeable=true` i senaste metadatahämtningen. Ingen rebase eller synk mot main har gjorts.
 - **Versionsbundet godkännande:** PR-tidslinjen har inga review submissions och inga inline review threads. Den dokumenterade äldre ”Go”-versionen är `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; den godkänner inte dagens head. PR #71 är fortsatt Draft.
 - **Dagens artikeländring:** infogad daterad lägesnot 13 december om EuroHPC Lot 2:s passerade frågefrist, Lot 2-anbud 30 december kl. 17.00 Luxemburg, Lot 1-anbud 4 februari 2027 kl. 17.00 Luxemburg och EU-kommissionens datacenterkonsultation som stänger 14 december kl. 23.59 CET.
 - **Evidensnot:** `editorial/evidence-notes/2026-12-13-eurohpc-eu-datacenter-status.md`, commit `c80bec30f3e7bd2f1aa0d8d0b7ad2514f6157763` i PR #71:s arbetsgren.
@@ -10,7 +10,7 @@
 
 ## GitHub – dokumentationsgren
 
-- **PR #73:** Open / Draft, inte mergad. Senast hämtade head före denna uppdatering: `e4cdabff17a9348abfde216ac4d2eb7ed14609cc`; GitHub anger `mergeable=true`. Dagens masterplanuppdatering görs endast på denna befintliga Draft-gren.
+- **PR #73:** Open / Draft, inte mergad. Senaste head före denna korrigering: `87d8d186a8ef159541ec0e1adaea56c577501258`; GitHub anger `mergeable=false`. Dagens masterplanuppdatering görs endast på denna befintliga Draft-gren.
 - PR #71 och PR #73 har båda `draft=true`. Inga PR-statusar ändras.
 
 ## Render – direkt kontrollerat 13 december
@@ -32,7 +32,7 @@ Samtliga gav DNS-fel `Could not resolve host`, curl exit 6 och HTTP 000. Ingen H
 ## Publiceringsspärr och ordning
 
 - Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
-- Efter artikeluppdateringen ska PR #71 förbli Draft tills chefredaktören separat godkänner exakt head `519ad6e09be81d99906b5e2b1531546a38741245`.
+- Efter artikeluppdateringen ska PR #71 förbli Draft tills chefredaktören separat godkänner exakt head `c80bec30f3e7bd2f1aa0d8d0b7ad2514f6157763`.
 - När godkännande finns får endast den godkända versionen gå via redaktionens anslutna adminväg. Därefter krävs faktisk HTTP-status och kontroll av korrekt rubrik, ingress och fulltext.
 - PR #38 Synkronicitetsprotokollet förblir parkerad. Ingen nästa huvudartikel startas före LIVE-kontroll av artikel 2.
 
