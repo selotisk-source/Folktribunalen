@@ -1,3 +1,51 @@
+# Aktuell arbetskontroll – 13 december 2026, 02:53 EET
+
+## Aktiv huvudartikel: Europas AI-infrastruktur
+
+- **PR #71:** Open / Draft, inte mergad. Aktuell head efter dagens artikel- och evidensuppdatering: `519ad6e09be81d99906b5e2b1531546a38741245`; 77 commits, 2 ändrade filer. GitHub anger `mergeable=false` i senaste metadatahämtningen. Ingen rebase eller synk mot main har gjorts.
+- **Versionsbundet godkännande:** PR-tidslinjen har inga review submissions och inga inline review threads. Den dokumenterade äldre ”Go”-versionen är `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; den godkänner inte dagens head. PR #71 är fortsatt Draft.
+- **Dagens artikeländring:** infogad daterad lägesnot 13 december om EuroHPC Lot 2:s passerade frågefrist, Lot 2-anbud 30 december kl. 17.00 Luxemburg, Lot 1-anbud 4 februari 2027 kl. 17.00 Luxemburg och EU-kommissionens datacenterkonsultation som stänger 14 december kl. 23.59 CET.
+- **Evidensnot:** `editorial/evidence-notes/2026-12-13-eurohpc-eu-datacenter-status.md`, commit `c80bec30f3e7bd2f1aa0d8d0b7ad2514f6157763` i PR #71:s arbetsgren.
+- **Öppna sakfrågor:** slutlig antagen Lombardiet-lagtext/BURL/ikraftträdande; dokumentation om AI Gigafactory Northern faktiskt lämnat in anbud; bildrättigheter; äldre kort-/slug-mismatch i frontend. Konsultationen om datacenterstandarder är ännu öppen vid kontrolltidpunkten och stänger 14 december.
+
+## GitHub – dokumentationsgren
+
+- **PR #73:** Open / Draft, inte mergad. Senast hämtade head före denna uppdatering: `e4cdabff17a9348abfde216ac4d2eb7ed14609cc`; GitHub anger `mergeable=true`. Dagens masterplanuppdatering görs endast på denna befintliga Draft-gren.
+- PR #71 och PR #73 har båda `draft=true`. Inga PR-statusar ändras.
+
+## Render – direkt kontrollerat 13 december
+
+- Workspace: **My Workspace** (`tea-dbjt81flk1mc73a82rg0`).
+- Statisk frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: `not_suspended`, auto-deploy från `main`. Senaste Live-deploy `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, meddelande “Set Meta Ofcom as current lead story”. Tidigare AI-infrastrukturdeploy `dep-dbt4nouc6qcc73anq15g` är `deactivated`.
+- Redaktionell backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: `not_suspended`, auto-deploy från `main`. Senaste Live-deploy `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Postgres `folktribunalen-db`, `dpg-dblq2fqfngtc73c0h9gg-a`: `suspended`, `suspenders=[billing]`, Free-plan, `ipAllowList=[]`, utgångstid registrerad 4 december 2026 21:18:55 UTC. Exakt blockerare: billing-suspendering. Databasen kan inte återupptas via vanlig service-resume; kontoägaren måste åtgärda billing i Render Dashboard.
+
+## Publik route – faktiskt test 13 december
+
+Direkta curl-test genomfördes mot:
+- `https://folktribunalen.onrender.com/`
+- `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`
+- `https://folktribunalen-editorial.onrender.com/api/health`
+
+Samtliga gav DNS-fel `Could not resolve host`, curl exit 6 och HTTP 000. Ingen HTTP-respons eller sidtext erhölls. Ingen route är LIVE-kontrollerad. Render-tjänsternas `not_suspended`-status bevisar inte fungerande DNS eller applikationsroute.
+
+## Publiceringsspärr och ordning
+
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har utförts.
+- Efter artikeluppdateringen ska PR #71 förbli Draft tills chefredaktören separat godkänner exakt head `519ad6e09be81d99906b5e2b1531546a38741245`.
+- När godkännande finns får endast den godkända versionen gå via redaktionens anslutna adminväg. Därefter krävs faktisk HTTP-status och kontroll av korrekt rubrik, ingress och fulltext.
+- PR #38 Synkronicitetsprotokollet förblir parkerad. Ingen nästa huvudartikel startas före LIVE-kontroll av artikel 2.
+
+## Övriga spår – oförändrad kö
+
+Palantir/offentlig makt är tidigare publicerad; Synkronicitetsprotokollet parkerad; Sofia/staden under staden research; strategiska råvaror research/delcase; NVIDIA/aktiepant delutkast utan belagd pantsättningskedja; Libanons kristna historia delutkast; kyrkor som överlevde imperierna research; Fennoskandien delcase. Skaga, Cladonia/Storsjö kapell, ODJURET UR DJUPET, Böckernas väg till Athos, Från skrift till storebror, Cypern, Frölunda, Varna/Svarta havet och Hormuz fortsätter som separata research-/evidensspår. Inga parallella huvudartiklar aktiveras.
+
+## Återkommande hyllning i varje utgåva
+
+Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-materialet ska förankras i National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks material om Levski's notebook (https://www.nationallibrary.bg/levski/). Arkivbelagda uppgifter skiljs från hyllning och tolkning; inga citat tillskrivs utan kontroll mot originaltext.
+
+---
+
 # Senaste arbetskontroll – 12 december 2026, 08:22 EET
 
 **Denna kontroll supersederar äldre statusögonblicksbilder.** Alla ändringar görs endast på PR #73:s Draft-gren. Ingen ändring på `main`.
