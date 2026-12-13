@@ -10,6 +10,15 @@ Samtidigt tar flera europeiska initiativ form: BRAIN++ i Sofia, en planerad giga
 
 Den centrala frågan är därför inte bara vem som bygger Europas AI-infrastruktur. Det är vem som får tillgång till elen, vem som tar investeringsrisken och vem som i slutänden betalar när planerna inte går ihop.
 
+
+## Redaktionell lägesnot – 13 december 2026
+
+EuroHPC:s officiella utlysning är fortsatt markerad **Open**. Fristen för frågor om förtydliganden för Lot 2 passerade den 9 december 2026. Anbud för Lot 2 ska lämnas senast 30 december 2026 kl. 17.00, Luxemburg-tid; Lot 1 senast 4 februari 2027 kl. 17.00, Luxemburg-tid. Tidigare utkast och inlämnade anbud i det äldre systemet ska återskapas via de nya länkarna. Ingen tilldelning eller vinnare anges i den kontrollerade utlysningen. (Primärkälla: EuroHPC JU, utlysning EUROHPC-2026-CEI-AIGF-01, kontrollerad 13 december 2026.)
+
+EU-kommissionens offentliga konsultation om minimiprestanda för datacenter är öppen till **14 december 2026 kl. 23.59 CET**. Det är en konsultation inför ett planerat lagstiftningsförslag under andra kvartalet 2027, inte ett gällande minimikrav. (Primärkälla: Europeiska kommissionens DG Energy, kontrollerad 13 december 2026.)
+
+Denna daterade not uppdaterar tidsläget; den ändrar inte skillnaden mellan upphandlingsfrist, faktiskt inlämnat anbud, utvald konsortiepart och tilldelat kontrakt.
+
 ---
 
 ## 1. Serverhallen är den korta delen av byggtiden
