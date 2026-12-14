@@ -1,5 +1,9 @@
 # Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?
 
+**Artikeltyp:** Undersökande granskning / förklarande reportage – energi, elnät, offentlig finansiering och digital suveränitet  
+**Huvudspår:** 2 – Europas AI-datacenter  
+**Redaktionell status:** Komplett utkast / Draft – aktuell version kräver separat versionsbundet chefredaktörsgodkännande.
+
 ## Ingress
 
 Europa vill bygga ut sin kapacitet för artificiell intelligens. Men bakom varje nytt datacenter finns en kedja av markköp, nätanslutningar, kraftproduktion, kylsystem, lån, offentliga garantier och tillstånd. Den kedjan är ofta mer avgörande än själva serverhallen.
@@ -15,7 +19,7 @@ Den centrala frågan är därför inte bara vem som bygger Europas AI-infrastruk
 
 EuroHPC:s officiella utlysning är fortsatt markerad **Open**. Fristen för frågor om förtydliganden för Lot 2 passerade den 9 december 2026. Anbud för Lot 2 ska lämnas senast 30 december 2026 kl. 17.00, Luxemburg-tid; Lot 1 senast 4 februari 2027 kl. 17.00, Luxemburg-tid. Tidigare utkast och inlämnade anbud i det äldre systemet ska återskapas via de nya länkarna. Ingen tilldelning eller vinnare anges i den kontrollerade utlysningen. (Primärkälla: EuroHPC JU, utlysning EUROHPC-2026-CEI-AIGF-01, kontrollerad 13 december 2026.)
 
-EU-kommissionens offentliga konsultation om minimiprestanda för datacenter är öppen till **14 december 2026 kl. 23.59 CET**. Det är en konsultation inför ett planerat lagstiftningsförslag under andra kvartalet 2027, inte ett gällande minimikrav. (Primärkälla: Europeiska kommissionens DG Energy, kontrollerad 13 december 2026.)
+EU-kommissionens offentliga konsultation om minimiprestanda för datacenter har sista svarsdag **14 december 2026**. Den öppnade sammanfattningssidan anger inte klockslag eller tidszon. Det är en konsultation inför ett planerat lagstiftningsförslag under andra kvartalet 2027, inte ett gällande minimikrav. (Primärkälla: Europeiska kommissionens DG Energy, kontrollerad 13 december 2026.)
 
 Denna daterade not uppdaterar tidsläget; den ändrar inte skillnaden mellan upphandlingsfrist, faktiskt inlämnat anbud, utvald konsortiepart och tilldelat kontrakt.
 
