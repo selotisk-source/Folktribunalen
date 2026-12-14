@@ -1,7 +1,7 @@
 # Korrigering av versionsmetadata – 14 december 2026, 03:16 EET
 
 - PR #71 efter dagens artikel- och evidensuppdateringar: Open / Draft, head `2eb43b3b7993cdfaca82b4c4b460480294b2879e`, 80 commits, 4 ändrade filer, mergeable=true. Artikeltextcommit `dc3cbe28222d10b2a6de233d4579200d5247356f`; evidensnotcommit och PR-head `2eb43b3b7993cdfaca82b4c4b460480294b2879e`.
-- PR #73 efter denna masterplanuppdatering: Open / Draft, head `0fd921fcf5a08c2c6bd48d48a02910651a007686`, 146 commits, 25 ändrade filer, mergeable=false. Orsaken till mergeable=false är inte fastställd; ingen konfliktlösning eller rebase har gjorts.
+- PR #73: Open / Draft, 25 ändrade filer, mergeable=false enligt metadata efter uppdateringen. Denna korrigeringscommit blir PR-grenens nya head; kontrollera PR-metadata för aktuellt SHA. Orsaken till mergeable=false är inte fastställd; ingen konfliktlösning eller rebase har gjorts.
 - Båda PR:erna förblir Draft. Ingen review-status har ändrats och ingen merge/publicering/deploy har utförts.
 
 ---
