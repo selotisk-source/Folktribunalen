@@ -20,8 +20,11 @@ Masterplanens etablerade portfölj bevaras: Palantir/offentlig makt; AI-infrastr
 
 Nästa sidospår väljs efter minst nyligen avancerad status och masterplanens projektordning. **Fennoskandien/markrätt och strategiska råvaror** är kandidater; dagens leverans i aktiva huvudspåret är motiverad av konsultationens sista dag och ersätter inte den geografiska rotationen. Nästa sidospår bör därför bli Fennoskandien om ingen nyare konkret leverans hittas i dess dossier.
 
-## Hormuz
-Ingen ny separat Hormuz-not skapades i denna körning. Den senast dokumenterade UKMTO #240 finns redan i PR #84:s supplemental bevakning. Deduplicering gäller; ingen omprioritering.
+## Hormuz – supplemental evidensnot
+UKMTO Warning 241-26 publicerades 14 december och avser en tanker träffad av okänd projektil på styrbordssidan, 11 NM nordost om Limah, Oman, under utgående passage genom Hormuzsundet. Händelsen inträffade 00:05 UTC; brand ombord rapporterades, inga personskador vid varningstillfället och miljöpåverkan var okänd. Fartygsnamn och ansvarig aktör är inte fastställda. JMIC Update 122 täcker perioden till 13 december och listar därför inte 241-26; UKMTO 240/CAPTAIN LEON är en separat händelse 11 december.
+
+Klassificering: daterad supplemental uppdatering, separat evidensnot i PR #84: `editorial/evidence-notes/2026-12-14-hormuz-ukmto-241-limah.md`. Ingen ny huvudartikel och ingen ändring av portföljordningen.
+Källor: https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf ; https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf
 
 ## PR- och publiceringsspärr
 - PR #71 förblir Open/Draft; dagens evidensnot är tillagd i dess befintliga Draft-gren.
