@@ -854,3 +854,18 @@ Primärkällor:
 ## Status
 
 **Komplett redaktionellt utkast – fortsatt Draft.** Huvudtext, ingress, primärkällor, oberoende rapportering, faktaruta, bildförslag, faktakontroll och öppna frågor finns i denna fil. Denna version är inte chefredaktörsgodkänd. Den får inte göras Ready for review, mergas, cherry-pickas, deployas eller publiceras. Nästa huvudartikel förblir parkerad tills exakt godkänd version har publicerats via ansluten adminväg och den publika routen har kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+
+### Daterad uppdatering – 14 december 2026
+
+EuroHPC:s officiella utlysningssida kontrollerades på nytt den 14 december. Utlysningen är fortfarande markerad **Open**. Lot 2:s frågefrist passerade den 9 december; anbudsfristen är **30 december 2026 kl. 17.00 (Europe/Luxembourg)**. Lot 1:s frågefrist är **27 januari 2027** och anbudsfristen **4 februari 2027 kl. 17.00 (Europe/Luxembourg)**. Den kontrollerade utlysningssidan redovisar inget tilldelningsbeslut eller någon offentlig vinnare. Att frågefristen har passerat visar inte att något visst konsortium har lämnat anbud. (EuroHPC JU, upphandlingssida, kontrollerad 14 december 2026.)
+
+Europeiska kommissionens sida om datacenters energieffektivitet anger att den offentliga konsultationen om minimiprestandastandarder är öppen till **14 december 2026** och att ett lagstiftningsförslag planeras till **andra kvartalet 2027**. Konsultationen är ett beredningssteg, inte en gällande standard. Den öppnade sammanfattningen anger datum men inte exakt klockslag eller tidszon; publicera därför inte ett exakt sluttidspåstående utan kontroll av konsultationsregistrets tidsstämpel. (DG Energy, kontrollerad 14 december 2026.)
+
+**Lombardiet – rättslig reservation:** En ny sökning riktad mot regionala officiella publiceringskanaler gav ingen identifierbar slutlig ändringslag eller BURL-post som säkert kan knytas till regionfullmäktiges beslut den 30 november. ANCI Lombardias cirkulär 692/26 den 3 december uppger att organisationen då ännu inte hade fått den antagna texten. Det räcker inte för att dra slutsatsen att texten saknas i BURL. Slutlig lydelse, beräkningsbas, övergångsregler och ikraftträdande förblir öppna kontrollpunkter.
+
+Primärkällor:
+- https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/consultations/overview
+- https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+- https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/
