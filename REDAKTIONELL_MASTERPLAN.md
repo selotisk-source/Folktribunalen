@@ -1,3 +1,44 @@
+# Aktuell arbetskontroll – 14 december 2026, 08:55 EET
+
+Denna kontroll kompletterar och supersederar statusuppgifterna i tidigare daterade block där de skiljer sig. Ändringar ligger endast i befintliga Draft-grenar.
+
+## Aktiv huvudartikel och kö
+- **Huvudspår 2 – Europas AI-infrastruktur:** PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71), Open / Draft, inte mergad. GitHub API head vid kontroll: `c819dd87eb841e00125cff08fc75a13bfdd483e0`; mergeable=true. Review submissions: 0; inline review threads: 0.
+- Versionsbundet ”Go” finns dokumenterat endast för äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Dagens aktuella head saknar separat godkännande. Ingen statusändring, merge eller publicering.
+- **Nästa huvudartikel:** PR #38 – Synkronicitetsprotokollet, fortsatt parkerad tills artikel 2 har separat versionsgodkännande, ansluten adminpublicering och faktisk LIVE-kontroll.
+- **Nya separata researchleveranser:** PR #90 – Sofia/Serdica (13 december), Open / Draft; PR #84 – Hormuz, Open / Draft, kompletterad med källseparerad kontroll av IRGC:s påstående om fem tankfartyg kontra UKMTO 241-26.
+
+## Dagens nyhets- och källkontroll
+- **Hormuz:** UKMTO Warning 241-26 den 14 december kl. 00:05 UTC anger en tanker träffad av okänd projektil 11 NM nordost om Limah, Oman; brand ombord, inga rapporterade personskador vid notistillfället, miljöpåverkan okänd. Reuters 13 december återger IRGC:s separata påstående om fem minträffade tankfartyg och USA:s centralkommendos förnekande. Påståendet om fem fartyg är inte oberoende bekräftat i Reuters-artikeln och får inte räknas som fem bekräftade incidenter. Ny evidensnot i PR #84: `editorial/evidence-notes/2026-12-14-hormuz-iran-five-tankers-claim-vs-ukmto-241.md`, commit `f54f110b1d9b558be1f4205b3f1218412e180627`.
+- **EuroHPC:** officiella sidan kontrollerad 14 december: Open; Lot 2 anbud 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1 anbud 4 februari 2027 kl. 17.00. Lot 2:s frågefrist 9 december har passerat; Lot 1:s frågefrist 27 januari 2027. Ingen offentlig tilldelning/vinnare anges.
+- **EU:s datacenterkonsultation:** DG Energy anger sista dag 14 december 2026, men den öppnade sammanfattningssidan anger inte klockslag eller tidszon. Använd inte 23:59 CET utan att verifiera konsultationsregistrets tidsstämpel. Förslag planeras Q2 2027; konsultationen är inte gällande minimistandard.
+- **Lombardiet:** slutlig antagen lagtext, BURL-publicering och ikraftträdande för PDL 219 har inte fastställts i den kontrollerade källkedjan. ANCI:s uppgift om att texten ännu inte mottagits 3 december bevisar inte att den saknas i officiell kungörelse.
+
+## PR- och publiceringsspärr
+- PR #71, #73, #84 och #90 är Open / Draft vid respektive metadatahämtning. PR #71 har inga review submissions eller inline review threads.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har utförts.
+- Render Postgres är senast direkt kontrollerad som suspended av billing med tom IP-allowlist. Kontoägaren måste åtgärda billing i Render Dashboard.
+- Publika tester 14 december 03:10 EET av startsida, artikelroute och backend /api/health gav DNS-fel, curl exit 6 och HTTP 000. Ingen LIVE-kontroll.
+- Senaste Render- och DNS-kontrollerna är tidsstämplade ovan; de ska inte beskrivas som en ny kontroll vid 08:55.
+
+## Portföljstatus
+- Palantir/offentlig makt: tidigare publicerad enligt historisk dokumentation; NHS/NAO och Q3 är uppföljningsresearch.
+- Europas AI-infrastruktur: enda aktiva huvudartikel, PR #71 Draft.
+- Synkronicitetsprotokollet: PR #38 Draft, parkerad.
+- Sofia – staden under staden: PR #77 researchpaket samt ny PR #90 Sofia/Serdica.
+- Strategiska råvaror: PR #83 och #65 samt delcase; sammanhängande huvudartikel återstår.
+- NVIDIA/aktier som lånesäkerhet: PR #14, #23 och #47; faktisk pantsättningskedja kräver ytterligare belägg.
+- Libanons kristna historia: PR #82, #22 och #39; sammanhängande huvudartikel återstår.
+- Kyrkorna som överlevde imperierna: Wiesbaden, Warszawa och Prag; komplett huvudartikel återstår.
+- Fennoskandien: delcase/research; sammanhängande huvudartikel återstår.
+- ODJURET UR DJUPET: PR #78 Draft; symbolisk parallell, ingen obelagd historisk påverkan.
+- Storsjö kapell/Cladonia: PR #4 och #32 Draft; fastighetsgränser, fornlämningar och lokala rättigheter återstår. Håll åtskilt från Storsjön vid Östersund/Frösön.
+- Skaga kapell: PR #69 och #85 Draft; åttadelat upplägg bevaras.
+- Böckernas väg till Athos: PR #26 och #76 Draft.
+- Från skrift till storebror: PR #21, #41, #45 och #54 Draft.
+
+---
+
 # Korrigering av versionsmetadata – 14 december 2026, 03:16 EET
 
 - PR #71 efter dagens artikel- och evidensuppdateringar: Open / Draft, head `2eb43b3b7993cdfaca82b4c4b460480294b2879e`, 80 commits, 4 ändrade filer, mergeable=true. Artikeltextcommit `dc3cbe28222d10b2a6de233d4579200d5247356f`; evidensnotcommit och PR-head `2eb43b3b7993cdfaca82b4c4b460480294b2879e`.
