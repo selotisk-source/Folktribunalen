@@ -3,7 +3,7 @@
 Denna kontroll kompletterar och supersederar statusuppgifterna i tidigare daterade block där de skiljer sig. Ändringar ligger endast i befintliga Draft-grenar.
 
 ## Aktiv huvudartikel och kö
-- **Huvudspår 2 – Europas AI-infrastruktur:** PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71), Open / Draft, inte mergad. GitHub API head vid kontroll: `c819dd87eb841e00125cff08fc75a13bfdd483e0`; mergeable=true. Review submissions: 0; inline review threads: 0.
+- **Huvudspår 2 – Europas AI-infrastruktur:** PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71), Open / Draft, inte mergad. GitHub API head vid kontroll: `22932d94d1f45431b034bebc9dbd34649774ff8b`; mergeable=true. Review submissions: 0; inline review threads: 0.
 
 - 14 december 08:55–09:00 EET: PR #71:s artikeltext kompletterades med uttrycklig artikeltyp och två felaktigt precisa påståenden om konsultationens stängningstid korrigerades. DG Energy-sammanfattningen anger sista svarsdag 14 december men inte klockslag/tidszon. Ny aktuell PR-head efter korrigering: `22932d94d1f45431b034bebc9dbd34649774ff8b`. Denna version är inte separat godkänd.
 - Versionsbundet ”Go” finns dokumenterat endast för äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Dagens aktuella head saknar separat godkännande. Ingen statusändring, merge eller publicering.
