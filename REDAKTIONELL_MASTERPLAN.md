@@ -2138,3 +2138,67 @@ De nio huvudspåren och separata serierna kvarstår enligt masterplanen. Inga ny
 - Försvarsmakten, 20 november: https://www.forsvarsmakten.se/en/contact/press-and-media/swedish-jas-gripen-in-allied-air-defence-oper/
 
 **Status: PR #71 uppdaterad i Draft; inget LIVE-godkännande av dagens version.**
+
+
+---
+
+# Arbetskontroll – 15 december 2026, 08:33 EET
+
+Denna notering är tillagd i PR #73:s Draft-gren. Den ändrar inte `main`, publiceringsstatus eller artikelgodkännanden.
+
+## Aktiv huvudartikel – spår 2
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): Open / Draft, inte mergad; aktuell GitHub-head vid kontroll `354fa735978586b55feb251da24d7d29d0b544aa`; 85 commits, 6 filer ändrade. Inga review submissions. Äldre versionsbundna godkännanden gäller inte denna head.
+- Ändrade filer omfattar huvudutkastet `editorial/drafts/2026-11-13-europe-ai-infrastructure.md`, dossier samt daterade EuroHPC/EU/Lombardiet-evidensnoter, inklusive 15 december-noten. Utkastet är ännu inte separat godkänt av chefredaktören.
+- PR #38 (Synkronicitetsprotokollet) förblir parkerad. Ingen andra huvudartikel startas.
+
+## Ny faktakontroll – Europas AI-infrastruktur
+- **ABB, 15 december (Reuters):** bolaget meddelade en investering på 200 miljoner USD för att utöka europeisk tillverkningskapacitet för elektrifieringskomponenter, inklusive datacenterutrustning. Cirka 110 miljoner USD avser brytarverket i Frosinone; övrig expansion omfattar bland annat Bulgarien, Frankrike, Finland, Tyskland, Schweiz och Tjeckien. Reuters återger ABB:s uppskattning att Europa behöver ytterligare 300 TWh el till 2035, varav omkring 90 TWh hänförs till datacenter. Dessa är bolagets/Reuters återgivna uppskattningar, inte en oberoende prognos som ska tillskrivas EU. Källa: https://www.reuters.com/technology/abb-spend-200-million-expanding-factories-data-centres-electrification-components-2026-12-15/
+- **EU:s datacenterkonsultation:** den 14 december var sista svarsdag. Kommissionens temasida anger ett planerat lagstiftningsförslag Q2 2027. Konsultationen är inte ett antaget minimikrav. Inga uppgifter om antal svar eller sammanställning har verifierats.
+- **EuroHPC:** utlysningen kontrollerad i går i masterplanens notering; Lot 2 anbud 30 december 2026 kl. 17.00 Luxemburg, Lot 1 anbud 4 februari 2027 kl. 17.00 Luxemburg. Ingen offentlig tilldelning i den kontrollerade utlysningen.
+- **Lombardiet:** slutlig lagtext, BURL-publicering, beräkningsbas och ikraftträdande är fortfarande öppna frågor. Ingen juridisk slutsats om 60-procentsregeln får göras innan slutlig kungörelse har lästs.
+
+## Hormuz – nya UKMTO-notiser
+- UKMTO Warning 242-26: tidsförsenad rapport om tankerincident under inbound passage i Hormuz, incident daterad 13 december 19:50 UTC; inga rapporterade personskador eller miljöpåverkan vid notisen. Källa: https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf
+- UKMTO:s nya varningsflöde och sekundär sammanställning listar även #243 och #244 den 14 december. #244 beskriver en tanker träffad av okänd projektil; #243 gäller en dhow nära Khasab. Kontrollera respektive original-PDF innan detaljer publiceras. Källa till index/sekundär tidslinje: https://hormuz.data-tracking.net/guides/shipping-timeline
+- Separat kommersiell AIS-monitor uppger 35 passager under föregående 24 timmar fram till 05:01 UTC 15 december och uppskattar 2,73 miljoner fat oljeexport. Detta är modell-/AIS-baserade uppskattningar från en tredjepart, inte officiell tull- eller hamnstatistik. Källa/metod: https://hormuz.data-tracking.net/live-map
+- Håll fortsatt isär UKMTO-verifierade incidentnotiser, nationella partsanklagelser, IMO-bekräftade incidenter och AIS-baserade trafikestimat.
+
+## Palantir – Q3 och aktuell bolagskommunikation
+- Palantirs IR-sida anger Q3 2026 intäkter 2,313 miljarder USD, +96 % år/år; amerikanska kommersiella intäkter enligt bolagets 2 november-meddelande +148 % år/år. Q3-resultatet är bolagets rapporterade finansiella data, inte oberoende verifiering av produktnytta eller myndighetsutfall.
+- Bolagets pressmeddelandesida listar 10 december-partnerskap med Quicknode och Thinking Machines Lab samt AIPCon 12. Behandla dessa som bolagets egna meddelanden tills kund-/avtalsdetaljer bekräftats oberoende.
+- Källor: https://investors.palantir.com/news-details/2026/Palantir-Reports ; https://www.palantir.com/newsroom/press-releases
+
+## Gripen över Polen
+- Regeringskansliets 30 september-besked anger att Sverige från oktober skulle bidra med Gripen till NATO:s luftövervakning/försvar i Polen för att skydda stödflödet till Ukraina. Ett separat besked 6 oktober anger planerad svensk luftvärnsenhet från december. Detta belägger beslut/avsikt, inte i sig dagens flygtimmar, antal flygplan eller pågående uppdrag. Källa: https://www.government.se/press-releases/2026/09/sweden-to-provide-combat-aircraft-for-nato-operation-in-poland/
+
+## PR- och publiceringsspärr – ny kontroll
+- PR #71: Open / Draft, head `354fa735978586b55feb251da24d7d29d0b544aa`, ej godkänd på exakt denna version.
+- PR #73: Open / Draft, head `a146be48690af127f2145afb0b10d4489c995d75` före denna filuppdatering; GitHub metadata anger `mergeable=false`. Orsak inte fastställd. Ingen rebase eller konfliktlösning utförd.
+- PR #84: Open / Draft, head `f54f110b1d9b558be1f4205b3f1218412e180627`.
+- PR #90: Open / Draft, head `6df9c9836a946ec80fe40c5c07b013656346d13b`.
+- Ingen av dessa har konverterats till Ready for review. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+## Render – status 15 december 08:33
+- Backend `folktribunalen-editorial`: `not_suspended`, auto-deploy från `main`.
+- Frontend `folktribunalen`: `not_suspended`, auto-deploy från `main`.
+- Postgres `folktribunalen-db`: `suspended`, `suspenders=[billing]`, tom `ipAllowList`, free-plan-utgång 4 december 2026 21:18:55 UTC.
+- Exakt blockerande steg: kontoägaren behöver åtgärda Render billing i Dashboard. Databasanslutning kräver dessutom att IP-allowlistfrågan hanteras i Render; ingen allowliständring gjordes.
+- Dagens körning gjorde ingen ny curl/HTTP-kontroll. Senaste dokumenterade publika kontroll i masterplanen är 15 december cirka 02:57 EET: DNS exit 6 / HTTP 000 för startsida, artikelroute och backend health. Detta återges som senaste registrerade test, inte som nytt test 08:33.
+
+## Portföljstatus – oförändrad huvudordning
+1. Palantir/offentlig makt – historiskt publicerad enligt tidigare dokumentation; Q3/NHS/NAO uppföljning.
+2. Europas AI-infrastruktur – enda aktiva huvudartikel, PR #71 Draft.
+3. Synkronicitetsprotokollet – PR #38 parkerad.
+4. Sofia – staden under staden – PR #77 och Serdica-research PR #90.
+5. Strategiska råvaror – PR #83/#65 och delcase; sammanhängande huvudartikel återstår.
+6. NVIDIA/aktier som lånesäkerhet – PR #14/#23/#47; faktisk pantsättningskedja kräver belägg.
+7. Libanons kristna historia – PR #82/#22/#39; sammanhängande huvudartikel återstår.
+8. Kyrkorna som överlevde imperierna – Wiesbaden, Warszawa, Prag; komplett huvudartikel återstår.
+9. Fennoskandien – delcase/research; sammanhängande huvudartikel återstår.
+
+Separata projekt: ODJURET UR DJUPET PR #78; Storsjö kapell/Cladonia PR #4/#32; Skaga kapell PR #69/#85; Böckernas väg till Athos PR #26/#76; Från skrift till storebror PR #21/#41/#45/#54. Storsjö kapell i Härjedalen ska inte blandas ihop med Storsjön vid Östersund/Frösön.
+
+## Återkommande hyllningar
+Behåll Gutenberg, Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-texten ska förankras i National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbibliotek; inga citat utan kontroll mot originalmaterial.
+
+**Nästa arbetssteg:** fortsätt endast faktakontroll/redigering av PR #71; invänta separat godkännande av exakt aktuell head. PR #38 förblir parkerad. Återuppta publiceringskedjan först efter att kontoägaren åtgärdat Render billing och admin-/databasåtkomst samt faktisk publik HTTP-kontroll fungerar.
