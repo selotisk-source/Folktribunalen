@@ -1,3 +1,62 @@
+# Aktuell arbetskontroll – 15 december 2026, 03:00 EET
+
+Denna kontroll supersederar äldre statusuppgifter nedan där de skiljer sig. Alla ändringar i denna körning ligger i befintliga Draft-grenar. Ingen publiceringsåtgärd är auktoriserad.
+
+## Aktiv huvudartikel och versionsspärr
+
+- **Huvudspår 2 – Europas AI-infrastruktur:** [PR #71](https://github.com/selotisk-source/Folktribunalen/pull/71), Open / Draft, inte mergad.
+- PR #71:s aktuella head efter dagens artikel- och evidensnotuppdatering: `354fa735978586b55feb251da24d7d29d0b544aa`; 85 commits, 6 ändrade filer, GitHub anger `mergeable=true`.
+- Dagens artikeltextcommit: `3b0f8cb5c7eabccb51bb4a40d964807b1d3650dc`.
+- Dagens evidensnot `editorial/evidence-notes/2026-12-15-eu-datacenter-consultation-eurohpc-lombardy.md`, commit/head: `354fa735978586b55feb251da24d7d29d0b544aa`.
+- PR #71 är fortsatt Draft. Det versionsbundna ”Go” som finns dokumenterat gäller äldre commit `d7a9d7e907f6e3bccfb2a6e212402ca297d06b7a`; ingen godkännandehandling för dagens head har identifierats. Inga ändringar av PR-status.
+- PR #38 – Synkronicitetsprotokollet – är fortsatt parkerad. Ingen parallell huvudartikel startas.
+
+## Faktakontroll 15 december
+
+- **EU:s datacenterkonsultation:** DG Energy:s konsultationsöversikt visar vid kontrollen ”Consultations (0)” och ”No results have been found” efter sista svarsdag 14 december 2026. Detta stöder att konsultationsperioden har passerat. Ingen uppgift om antal svar eller publicerad svarssammanställning har verifierats. Ett lagstiftningsförslag planeras till Q2 2027; inga minimistandarder är därmed redan gällande. Primärkällor: https://energy.ec.europa.eu/resources/consultations_en ; https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+- **EuroHPC:** officiell utlysning fortfarande Open. Lot 2 anbud 30 december 2026 kl. 17.00 Europe/Luxembourg; frågor Lot 2 9 december, passerad. Lot 1 frågor 27 januari 2027; anbud 4 februari 2027 kl. 17.00 Europe/Luxembourg. Inget tilldelningsbeslut/vinnare anges. Äldre utkast/inlämningar måste återskapas via nya länkar. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- **Lombardiet:** ANCI Lombardia cirkulär 692/26 (3 december) uppger att ANCI då ännu inte hade fått texten till ändringarna som regionfullmäktige godkänt 30 november. Detta bevisar inte att text saknas i BURL. Slutlig lagtext, beräkningsbas, övergångsregler och ikraftträdande är fortsatt obekräftade. Källor: https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/ ; https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+
+## Render – direkt kontrollerat 15 december
+
+Workspace My Workspace (`tea-dbjt81flk1mc73a82rg0`).
+- Frontend `folktribunalen`, `srv-dblpumgm7kps73bv55e0`: `not_suspended`, auto-deploy från `main`. Senaste Live `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november; meddelande ”Set Meta Ofcom as current lead story”.
+- Redaktionell backend `folktribunalen-editorial`, `srv-dblq2r0n74is73cchqh0`: `not_suspended`, auto-deploy från `main`. Senaste Live `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november.
+- Postgres `folktribunalen-db`, `dpg-dblq2fqfngtc73c0h9gg-a`: `suspended`, `suspenders=[billing]`, `ipAllowList=[]`, free-plan-utgång 4 december 2026 21:18:55 UTC. Read-only `SELECT 1` nekades av Render eftersom IP-allowlisten är tom. Render angav att MCP-klientens adresser måste tillåtas: `216.24.60.108/32`, `216.24.60.109/32`, `216.24.60.110/32`. Kontoägaren måste också hantera billing-suspenderingen i Dashboard. Ingen allowlist- eller databasändring gjordes.
+
+## Publik route – direkt curl 15 december, cirka 02:57 EET
+
+- `https://folktribunalen.onrender.com/`: DNS exit 6, HTTP 000.
+- `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`: DNS exit 6, HTTP 000.
+- `https://folktribunalen-editorial.onrender.com/api/health`: DNS exit 6, HTTP 000.
+- Samtliga returnerade `Could not resolve host`; ingen HTTP-respons eller sidtext erhölls. Ingen LIVE-kontroll.
+
+## Publiceringsspärr och portfölj
+
+- PR #71 och #73 är Open / Draft. PR #73 vid kontroll före denna masterplancommit: head `0866bf93f0fc4200e9ac8f1e40574da518587035`, mergeable=true. Denna uppdatering ligger på samma Draft-gren.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts.
+- Exakt blockerande steg: Render Postgres billing-suspenderad och extern anslutning nekas på grund av tom IP-allowlist; dessutom misslyckas DNS för de publika Render-domänerna. Adminvägen kan inte användas och ingen alternativ publiceringsväg får användas.
+- Palantir/offentlig makt: tidigare publicerad enligt historisk dokumentation; senare route-kontroll ska särskiljas från den gamla HTTP 200-noteringen.
+- Europas AI-infrastruktur: enda aktiva huvudartikel, PR #71 Draft.
+- Synkronicitetsprotokollet: PR #38 parkerad.
+- Sofia/Serdica: PR #90 research, inte aktiv huvudartikel.
+- Strategiska råvaror: PR #83/#65 och delcase; sammanhängande huvudartikel återstår.
+- NVIDIA/aktiepant: PR #14/#23/#47; faktisk pantsättningskedja saknas.
+- Libanons kristna historia: PR #82/#22/#39; sammanhängande huvudartikel återstår.
+- Kyrkorna som överlevde imperierna: research.
+- Fennoskandien: delcase/research.
+- ODJURET UR DJUPET: PR #78 Draft.
+- Storsjö kapell/Cladonia: PR #4/#32 Draft; håll åtskilt från Storsjön vid Östersund/Frösön.
+- Skaga kapell: PR #69/#85 Draft.
+- Böckernas väg till Athos: PR #26/#76 Draft.
+- Från skrift till storebror: PR #21/#41/#45/#54 Draft.
+
+## Återkommande hyllningar i varje utgåva
+
+Behåll Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-texten ska förankras i National Museum Vasil Levski – Documentary Heritage (https://vlevskimuseum-bg.org/en/documentary-heritage/) och Bulgariens nationalbiblioteks material om Levski's notebook (https://www.nationallibrary.bg/levski/). Skilj arkivbelagda uppgifter från hyllning/tolkning; citera inte Levski utan kontroll mot originaltext.
+
+---
+
 # Aktuell arbetskontroll – 14 december 2026, 08:55 EET
 
 Denna kontroll kompletterar och supersederar statusuppgifterna i tidigare daterade block där de skiljer sig. Ändringar ligger endast i befintliga Draft-grenar.
