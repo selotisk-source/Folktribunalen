@@ -873,3 +873,18 @@ Primärkällor:
 - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/consultations/overview
 - https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
 - https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/
+
+
+### Daterad uppdatering – 15 december 2026
+
+**EU:s minimiprestandastandarder för datacenter:** Sista svarsdag för kommissionens offentliga konsultation var 14 december 2026. Vid kontroll den 15 december visar DG Energys konsultationsöversikt inte längre några öppna konsultationer (”Consultations (0)” och ”No results have been found”). Det stöder att konsultationsperioden har passerat; översiktssidan visar däremot inte i sig hur många svar som lämnats eller om kommissionen har publicerat en sammanställning. Kommissionen anger fortsatt ett planerat lagstiftningsförslag under andra kvartalet 2027. Inga minimiprestandakrav blir gällande enbart genom att konsultationen avslutas. (Europeiska kommissionen, DG Energy, konsultationsöversikt och initiativsida, kontrollerade 15 december 2026.)
+
+**EuroHPC:** Den officiella utlysningssidan är fortsatt markerad **Open**. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 och Lot 1:s 4 februari 2027 kl. 17.00, båda Europe/Luxembourg. Lot 2:s frågefrist passerade 9 december; Lot 1:s frågefrist är 27 januari 2027. Ingen offentlig tilldelning eller vinnare anges. Utlysningen skiljer uttryckligen mellan dessa frister och kräver att äldre utkast/inlämningar återskapas via de nya länkarna. (EuroHPC JU, upphandlingssida, kontrollerad 15 december 2026.)
+
+**Lombardiet – rättslig reservation kvarstår:** ANCI Lombardias cirkulär 692/26 den 3 december säger att organisationen då ännu inte hade fått texten till ändringarna som regionfullmäktige godkänt 30 november. Detta är ett tidsbundet besked från ANCI, inte bevis för att text saknas i BURL. Slutlig lagtext, beräkningsbas, övergångsregler och ikraftträdande har inte kunnat fastställas i dagens kontroll.
+
+Primärkällor:
+- https://energy.ec.europa.eu/resources/consultations_en
+- https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+- https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/
