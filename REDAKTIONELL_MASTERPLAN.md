@@ -2202,3 +2202,20 @@ Separata projekt: ODJURET UR DJUPET PR #78; Storsjö kapell/Cladonia PR #4/#32; 
 Behåll Gutenberg, Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-texten ska förankras i National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbibliotek; inga citat utan kontroll mot originalmaterial.
 
 **Nästa arbetssteg:** fortsätt endast faktakontroll/redigering av PR #71; invänta separat godkännande av exakt aktuell head. PR #38 förblir parkerad. Återuppta publiceringskedjan först efter att kontoägaren åtgärdat Render billing och admin-/databasåtkomst samt faktisk publik HTTP-kontroll fungerar.
+
+
+## Arbetskontroll – 15 december 2026, 08:59 EET
+
+- Läste först `REDAKTIONELL_MASTERPLAN.md` på `main` (översta arbetskontroll daterad 18 november 2026), därefter Draft-arbetsversionen på dokumentationsgrenen. Denna uppdatering förs endast in i PR #73:s Draft-gren; main ändras inte.
+- Föregående desk 14 december: EU:s datacenterstandardkonsultation dokumenterades som input till aktiv PR #71; UKMTO 241-26 och omstridda mine claims hölls i supplemental PR #84. Ingen huvudartikelordning ändrades.
+- Dagens sidospår: Fennoskandien/markrätt, genom befintlig PR #61. Ny evidensnot `editorial/evidence-notes/2026-12-15-fennoscandia-forest-mining-hydropower-sou-2026-58.md` (commit `aad5b76f92818368fd985fb41c29610a747d62ed`). Noten behandlar skogsbrukets expansion, historisk gruvlagstiftning och vattenkraftens påverkan på landskap; skiljer rapportens slutsatser från gällande lag och enskilda fastighetsrättigheter.
+- PR #61 är Open/Draft, aktuell head `aad5b76f92818368fd985fb41c29610a747d62ed`, 2 filer, 2 commits; review submissions 0 och review threads 0. GitHub anger `mergeable=false`; ingen mergeförberedelse eller rebase har gjorts.
+- PR #71 – aktiv huvudartikel Europas AI-infrastruktur – Open/Draft, aktuell head `354fa735978586b55feb251da24d7d29d0b544aa`, 85 commits, 6 filer; review submissions 0 och review threads 0. Endast äldre version har dokumenterat versionsbundet godkännande; aktuell head saknar separat godkännande.
+- PR #38 – Synkronicitetsprotokollet – förblir nästa huvudartikel i fastställd ordning och parkerad tills PR #71 har separat godkännande av exakt aktuell version, ansluten adminpublicering och LIVE-kontroll av publik route.
+- PR #73:s dagliga logg `editorial/desk-logs/2026-12-15-daily-desk.md` har skapats (commit `08ec31a727a94cfcac88772c71f909e91725178d`). PR #73 är Open/Draft, aktuell head efter masterplanuppdateringen ska kontrolleras; GitHub hade tidigare angett `mergeable=false`.
+- GitHub-listning: 76 öppna PR; 0 öppna PR utanför Draft. PR #61, #71 och #73 saknar review submissions och review threads i dagens kontroll.
+- Hormuz: UKMTO:s offentliga index gav ingen ny identifierbar UKMTO-not efter #241. Reuters 14 december återger iranskt påstående om fem tankfartyg träffade av minor och amerikanskt förnekande; det är inte oberoende bekräftat och dedupliceras mot befintlig supplemental PR #84. Ingen ny evidensnot skapades.
+- Railway: inventerade projektet `lively-nurturing`; inga tjänster med namnet Hermes finns i den listade produktionen. Detta säger inget om eventuell extern/separat Hermes-drift.
+- Render: arbetsytan `My Workspace` finns i kontot, men ingen ny service-/Postgres-anslutning eller HTTP-kontroll genomfördes i denna desk-körning. Senaste dokumenterade blockerare i masterplanhistoriken är Postgres billing-suspenderad och publik DNS/route-problem; historisk status, inte nytt test.
+- Källåtkomst: regeringens SOU-sida, Riksdagens dokumentportal och Institutet för mänskliga rättigheter var åtkomliga via webbsökning. Originalförfattningar och primärstatistik bakom de historiska skogs- och gruvuppgifterna återstår.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering. Ingen publik artikelroute eller HTTP-status kontrollerades.
