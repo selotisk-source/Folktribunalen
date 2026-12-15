@@ -1,3 +1,9 @@
+# Metadata-rättelse – PR #73, 15 december 2026
+
+Efter föregående masterplancommit hämtades PR #73-metadata på nytt. GitHub visar PR #73 fortsatt Open / Draft, inte mergad, men `mergeable=false` (head före denna rättelse: `781791438eb96b9297a00063ebd67ebcdf5da210`). Orsaken är inte fastställd. Den tidigare uppgiften `mergeable=true` avsåg metadata före masterplanuppdateringen och ska inte användas som aktuell status. Ingen rebase, konfliktlösning eller merge har utförts.
+
+---
+
 # Aktuell arbetskontroll – 15 december 2026, 03:00 EET
 
 Denna kontroll supersederar äldre statusuppgifter nedan där de skiljer sig. Alla ändringar i denna körning ligger i befintliga Draft-grenar. Ingen publiceringsåtgärd är auktoriserad.
