@@ -9,7 +9,7 @@ Denna kontroll är tillagd i PR #73:s befintliga Draft-gren. `main` har inte än
 - PR #38 Synkronicitetsprotokollet förblir parkerad. Ingen parallell huvudartikel startas.
 
 ## GitHub – dokumentationsspår
-- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad; aktuell head `ea32484cb55f7f749d19b799de4ab80b98e377be` (PR #71 head anges separat ovan; masterplanens PR-head ska hämtas från PR #73 metadata före framtida ändringar). Vid kontrollen är PR #73 Draft och mergeable=true enligt GitHub.
+- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad; head vid slutkontrollen `9511c5f46f545902c76b59c4ff25b29ce2074206`, 162 commits, 28 ändrade filer, mergeable=false.
 - Masterplanens innehåll hämtades först från `main` före denna uppdatering. Main-versionens översta arbetskontroll är daterad 18 november och är inaktuell; denna statusuppdatering förs därför endast i PR #73:s Draft-gren.
 
 ## Render – direkt kontrollerat 16 december
