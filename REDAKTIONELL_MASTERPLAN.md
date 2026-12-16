@@ -2276,3 +2276,59 @@ Behåll Gutenberg, Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil L
 - Render: arbetsytan `My Workspace` finns i kontot, men ingen ny service-/Postgres-anslutning eller HTTP-kontroll genomfördes i denna desk-körning. Senaste dokumenterade blockerare i masterplanhistoriken är Postgres billing-suspenderad och publik DNS/route-problem; historisk status, inte nytt test.
 - Källåtkomst: regeringens SOU-sida, Riksdagens dokumentportal och Institutet för mänskliga rättigheter var åtkomliga via webbsökning. Originalförfattningar och primärstatistik bakom de historiska skogs- och gruvuppgifterna återstår.
 - Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering. Ingen publik artikelroute eller HTTP-status kontrollerades.
+
+
+---
+
+# Arbetskontroll – 16 december 2026, 08:06 EET
+
+Denna kontroll är dokumenterad i PR #73:s befintliga Draft-gren. main har inte ändrats.
+
+## Aktiv huvudartikel – spår 2
+- PR #71: Open / Draft, inte mergad. GitHub-metadata hämtad 16 december visar head ea32484cb55f7f749d19b799de4ab80b98e377be (87 commits, 7 filer; metadatafältet mergeable=true i denna hämtning). PR-body innehåller äldre versionsuppgifter och är inte auktoritativ för aktuell head.
+- Review submissions: 0. Inline review threads: 0. Inga separat versionsbundna godkännanden för aktuell head har identifierats. Tidigare dokumenterat Go gäller äldre commit 3fd648ab3ff197eb7099ff8b9149fdd70a79fa93 och gäller inte dagens version.
+- PR #71 har sju ändrade filer, däribland huvudartikel, dossier och evidensnoter. Huvudartikel och dossier har nu uppdaterats i samma befintliga Draft-gren med ABB:s 15 december-investering, EuroHPC:s 16 december-status och EU-konsultationens passerade frist. Artikeluppdateringens commit: 0330c2fd12f8aaed4e4223823a384cae69b96ab8; dossiercommit: 8ba87d34d2f8a8ad414517fc50d6701902e30b36.
+- ABB:s cirka USD 200m gäller europeisk komponenttillverkning/elektrifiering: cirka USD 110m Frosinone och cirka USD 90m fördelat över Bulgarien, Tjeckien, Finland, Frankrike, Tyskland, Sverige och Schweiz. ABB har inte redovisat land-för-land-fördelning av de senare USD 90m. ABB:s 300/90 TWh-uppgift är en bolagslednings uppskattning återgiven av Reuters, inte en oberoende myndighetsprognos.
+- EuroHPC fortsatt Open: Lot 2 anbud 30 december 2026 kl. 17.00 Luxemburg; Lot 1 anbud 4 februari 2027 kl. 17.00 Luxemburg; Lot 2-frågefrist passerad 9 december. Ingen tilldelning anges.
+- EU-kommissionens datacenterkonsultation stängde 14 december. Inget antal svar eller publicerad resultatsammanställning verifierad. Förslag till lagstiftning planeras Q2 2027.
+- Lombardiets slutliga lagtext, BURL-publicering, beräkningsbas och ikraftträdande är fortsatt öppna.
+
+## Aktuell nyhetsbevakning
+- IMO:s regionala lista anger 163 bekräftade incidenter och 27 dödsfall bland sjöfolk per 15 december 2026. Detta är en regional Middle East/Hormuz-sammanställning och inte en totalsiffra för Hormuzsundet ensamt. IMO listar bland annat ACERS och AL KHARSAAH som skadade 14 december samt AL SIDDEEQ 13 december. Källa: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx.
+- UKMTO Warning 244-26, daterad 14 december, anger att en tanker träffades av okänd projektil i Hormuz kl. 17:07 UTC; besättningen redovisad, inga betydande skador, fartyget fortsatte under egen kraft; miljöpåverkan okänd. Källa: https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_244-26.pdf?rev=3b8ccf1e45124b499361f77fd4cdbfcf#page=1.
+- Reuters rapporterade 15 december att LNG-tankern AL KHARSAAH träffades av ett oidentifierat föremål 14 december; Nakilat bekräftade att dess fartyg skadades och att ingen besättningsmedlem skadades. Reuters återger separat iranska uppgifter om två minträffade tankfartyg; dessa uppgifter ska hållas som partsuppgifter, inte bekräftade incidenter utan oberoende matchning. Källa: https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/.
+- Palantirs pressmeddelandelista visar 15 december en utvidgning av samarbetet med Zeta Global/Tealium. Bolagsmeddelande, inte oberoende belägg för offentlig effekt. Källa: https://www.palantir.com/newsroom/press-releases.
+- Gripen över Polen: Sveriges regeringsbesked 30 september och Polens försvarsdepartements besked samma dag styrker beslut om Gripen från oktober i NATO Air Policing. De belägger inte en specifik insats den 16 december. Källor: https://www.government.se/press-releases/2026/09/sweden-to-provide-combat-aircraft-for-nato-operation-in-poland/ ; https://www.gov.pl/web/obrona-narodowa/szwedzkie-mysliwce-wzmocnia-ochrone-polskiego-nieba.
+
+## GitHub-status
+- PR #71: Open / Draft; aktuell metadata-head ea32484cb55f7f749d19b799de4ab80b98e377be. Inga review submissions eller inline threads.
+- PR #73: Open / Draft; head före denna masterplanuppdatering aabc1ec617c10e9144b0fd1728d6a1f0cba0aeae. GitHub metadata i denna hämtning anger mergeable=true.
+- PR #84 Hormuz: Open / Draft, head f54f110b1d9b558be1f4205b3f1218412e180627. PR #38 Synkronicitetsprotokollet: Open / Draft, parkerad.
+- Öppen PR-lista returnerade 76 poster; samtliga poster i listan har draft=true och merged=false. Detta avser de 76 öppna PR:er som listfunktionen returnerade.
+
+## Render – direkt kontrollerat 16 december
+- Frontend folktribunalen (srv-dblpumgm7kps73bv55e0): not_suspended, auto-deploy från main; senaste Live-deploy commit a43f1579058824a36ccad6245d4616551505431e från 16 november.
+- Redaktionell backend folktribunalen-editorial (srv-dblq2r0n74is73cchqh0): not_suspended, auto-deploy från main; senaste Live-deploy commit 6a835783553565f239864a9da7160d9f79f692b2 från 4 november.
+- Postgres folktribunalen-db (dpg-dblq2fqfngtc73c0h9gg-a): suspended, suspenders=[billing], Free-plan, expiresAt=2026-12-04T21:18:55.067Z, ipAllowList=[]. Kontoägaren måste åtgärda billing i Render Dashboard. Ingen resume, allowlist- eller databasändring gjord.
+
+## Publik route – faktiskt test 16 december
+- https://folktribunalen.onrender.com/: DNS-fel, curl exit 6, HTTP 000.
+- https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur: DNS-fel, curl exit 6, HTTP 000.
+- https://folktribunalen-editorial.onrender.com/api/health: DNS-fel, curl exit 6, HTTP 000.
+- Samtliga: Could not resolve host; ingen HTTP-respons eller sidtext. Ingen LIVE-kontroll.
+
+## Portfölj och spärr
+- PR #71 är enda aktiva huvudartikel. PR #38 förblir parkerad tills artikel 2 har separat versionsbundet godkännande, gått via ansluten adminväg och kontrollerats LIVE.
+- Huvudspår 1: Palantir/offentlig makt – tidigare publicerad enligt historisk dokumentation; senare Q3/NHS/kontraktsuppföljning separat.
+- Huvudspår 4: Sofia/Serdica – PR #77 och #90 research; komplett sammanhängande artikel återstår.
+- Huvudspår 5: strategiska råvaror – PR #83/#65 och delcase; sammanhängande huvudartikel återstår.
+- Huvudspår 6: NVIDIA/aktiepant – PR #14/#23/#47; faktisk pantsättningskedja kräver belägg.
+- Huvudspår 7: Libanons kristna historia – PR #82/#22/#39; sammanhängande huvudartikel återstår.
+- Huvudspår 8: kyrkorna som överlevde imperierna – Wiesbaden, Warszawa, Prag; komplett huvudartikel återstår.
+- Huvudspår 9: Fennoskandien – delcase/research; sammanhängande huvudartikel återstår.
+- Separata projekt: ODJURET UR DJUPET PR #78; Storsjö kapell/Cladonia PR #4/#32; Skaga kapell PR #69/#85; Böckernas väg till Athos PR #26/#76; Från skrift till storebror PR #21/#41/#45/#54. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön.
+
+Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts. Alla artikel-PR:er förblir Draft. Render-databasen är billing-suspenderad och publik DNS misslyckades; exakt blockerande steg är kontoägarens billingåtgärd och därefter ny DNS/HTTP-kontroll.
+
+## Återkommande hyllningar
+Varje utgåva ska omfatta Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-underlag: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga citat utan originalkontroll.
