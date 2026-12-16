@@ -883,3 +883,12 @@ Primärkällor:
 - https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
 - https://energy.ec.europa.eu/resources/consultations_en
 - https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+
+
+## Evidensuppdatering – 16 december 2026
+
+- EuroHPC JU:s officiella upphandling kontrollerades 16 december: fortsatt Open; Lot 2 anbud 30 december 2026 kl. 17.00 Luxemburg; Lot 1 anbud 4 februari 2027 kl. 17.00 Luxemburg; Lot 2-frågefrist passerad 9 december; ingen tilldelning/vinnare anges. [Primärkälla](https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en).
+- ABB meddelade 15 december cirka USD 200m i europeisk produktionskapacitet för kraftdistribution/elektrifiering: USD 110m i Frosinone och cirka USD 90m över fabriker i Bulgarien, Tjeckien, Finland, Frankrike, Tyskland, Sverige och Schweiz. Ingen landfördelning för de USD 90m publicerad. [ABB](https://www.abb.com/global/en/news/141169/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification); [Reuters](https://www.reuters.com/technology/abb-spend-200-million-expanding-factories-data-centres-electrification-2026-12-15/).
+- ABB:s 300 TWh/90 TWh-uppskattning till 2035 är bolagsledningens bedömning, inte oberoende myndighetsprognos.
+- EU-kommissionens konsultation om minimiprestandastandarder stängde 14 december. Inget antal svar eller publicerad resultatsammanställning verifierad; lagstiftningsförslag planeras Q2 2027. [DG Energy](https://energy.ec.europa.eu/resources/consultations_en).
+- Lombardiet: ANCI Lombardias cirkulär 692/26 (3 december) säger att organisationen då ännu inte fått texten till ändringarna som regionfullmäktige godkänt 30 november. Detta bevisar inte att texten saknas i BURL. Slutlig lagtext, beräkningsbas, övergångsregler och ikraftträdande är fortsatt öppna.
