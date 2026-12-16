@@ -1,3 +1,52 @@
+# Arbetskontroll – 16 december 2026, 02:23 EET
+
+Denna kontroll är tillagd i PR #73:s befintliga Draft-gren. `main` har inte ändrats.
+
+## Aktiv huvudartikel – spår 2
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): Open / Draft; inte mergad. GitHub kontrollerat 16 december: head `ea32484cb55f7f749d19b799de4ab80b98e377be`, 87 commits, 7 ändrade filer, mergeable=false. PR-metadata bekräftar `draft=true`; inga review submissions framgår av senaste PR-kommentarflödet. Äldre versionsbundet ”Go” gäller endast commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`, inte dagens head.
+- Dagens artikeluppdatering och evidensnot är committade i artikelgrenen: artikeltextcommit `54fb061afb678de766d5854beefd03e4fb02204b`; evidensnot `editorial/evidence-notes/2026-12-16-eurohpc-abb-eu-lombardy.md`, commit `ea32484cb55f7f749d19b799de4ab80b98e377be`.
+- Nytt underlag: EuroHPC officiellt Open; Lot 2 anbud 30 december 2026 kl. 17.00 Luxemburg, Lot 1 4 februari 2027 kl. 17.00 Luxemburg. Lot 2:s frågefrist passerade 9 december. Ingen tilldelning anges. ABB meddelade 15 december cirka USD 200m i europeisk komponenttillverkning; cirka USD 110m i Frosinone och cirka USD 90m över fabriker i Bulgarien, Tjeckien, Finland, Frankrike, Tyskland, Sverige och Schweiz. ABB:s 300/90 TWh-uppgift är en bolagslednings uppskattning återgiven av Reuters, inte ett oberoende myndighetsestimat. EU-datacenterkonsultationen stängde 14 december; inget antal svar/resultat har verifierats. Lombardiets slutliga lagtext/BURL/ikraftträdande är fortsatt öppet.
+- PR #38 Synkronicitetsprotokollet förblir parkerad. Ingen parallell huvudartikel startas.
+
+## GitHub – dokumentationsspår
+- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad; aktuell head `ea32484cb55f7f749d19b799de4ab80b98e377be` (PR #71 head anges separat ovan; masterplanens PR-head ska hämtas från PR #73 metadata före framtida ändringar). Vid kontrollen är PR #73 Draft och mergeable=true enligt GitHub.
+- Masterplanens innehåll hämtades först från `main` före denna uppdatering. Main-versionens översta arbetskontroll är daterad 18 november och är inaktuell; denna statusuppdatering förs därför endast i PR #73:s Draft-gren.
+
+## Render – direkt kontrollerat 16 december
+- Workspace: My Workspace (`tea-dbjt81flk1mc73a82rg0`).
+- Frontend `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): not_suspended; auto-deploy från `main`; senaste Live-deploy `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november, meddelande ”Set Meta Ofcom as current lead story”. Tidigare AI-infrastrukturdeployment `dep-dbt4nouc6qcc73anq15g` är deaktiverad.
+- Backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): not_suspended; auto-deploy från `main`; senaste Live-deploy `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november.
+- Postgres `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`): suspended; `suspenders=[billing]`; plan Free; `expiresAt=2026-12-04T21:18:55.067Z`; `ipAllowList=[]`. Billing i Render Dashboard måste åtgärdas av kontoägaren. Ingen resume, allowlist- eller databasändring gjordes.
+
+## Publik route – faktiskt curl-test 16 december
+- `https://folktribunalen.onrender.com/`: DNS-fel, curl exit 6, HTTP 000.
+- `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`: DNS-fel, curl exit 6, HTTP 000.
+- `https://folktribunalen-editorial.onrender.com/api/health`: DNS-fel, curl exit 6, HTTP 000.
+- Alla tre gav `Could not resolve host`. Ingen HTTP-respons eller sidtext kunde hämtas; ingen LIVE-kontroll har genomförts.
+
+## Historiska publiceringsavvikelser och spärr
+- Frontendens senaste Live-commit visar ”Set Meta Ofcom as current lead story”; AI-infrastrukturdeploymenten är deaktiverad. Detta är historik, inte godkännande att återdeploya eller ändra frontend.
+- PR #71 ska förbli Draft. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering före separat chefredaktörsgodkännande av exakt aktuell commit/version.
+- Efter sådant godkännande får endast exakt godkänd version gå via ansluten adminväg. Därefter krävs HTTP-status samt kontroll av rätt rubrik, ingress och fulltext innan huvudspår 3 kan aktiveras.
+
+## Övriga huvudspår – oförändrad kö
+1. Palantir och offentlig makt – tidigare publicerad; uppföljningar hanteras separat.
+2. Europas AI-infrastruktur – enda aktiva huvudartikel, PR #71 Draft.
+3. Synkronicitetsprotokollet – PR #38 parkerad.
+4. Sofia – staden under staden – research, inklusive Serdica.
+5. Strategiska råvaror – research/delcase.
+6. NVIDIA och aktiepant – delutkast; pantsättningskedja saknas.
+7. Libanons kristna historia – delutkast.
+8. Kyrkorna som överlevde imperierna – research.
+9. Fennoskandien – delcase/research.
+
+Separata serier och projekt (Skaga kapell, Storsjö kapell/Cladonia, ODJURET UR DJUPET, Böckernas väg till Athos, Från skrift till storebror, Varna/Svarta havet och Hormuz) fortsätter som evidens- och researchspår, inte parallella huvudartiklar.
+
+## Återkommande hyllningar
+Varje utgåva ska ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-texten ska hänvisa till [National Museum Vasil Levski – Documentary Heritage](https://vlevskimuseum-bg.org/en/documentary-heritage/) och [Bulgariens nationalbibliotek – Levski's notebook](https://www.nationallibrary.bg/levski/). Arkivbelagda uppgifter ska skiljas från hyllning/tolkning; inga citat utan kontroll mot originaltext.
+
+---
+
 # Metadata-rättelse – PR #73, 15 december 2026
 
 Efter föregående masterplancommit hämtades PR #73-metadata på nytt. GitHub visar PR #73 fortsatt Open / Draft, inte mergad, men `mergeable=false` (head före denna rättelse: `781791438eb96b9297a00063ebd67ebcdf5da210`). Orsaken är inte fastställd. Den tidigare uppgiften `mergeable=true` avsåg metadata före masterplanuppdateringen och ska inte användas som aktuell status. Ingen rebase, konfliktlösning eller merge har utförts.
