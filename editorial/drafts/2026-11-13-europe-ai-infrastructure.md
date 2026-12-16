@@ -888,3 +888,18 @@ Primärkällor:
 - https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
 - https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
 - https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/
+
+
+## Redaktionell lägesnot – 16 december 2026
+
+EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är vid kontroll den 16 december fortfarande markerad **Open**. Lot 2:s frågefrist passerade den 9 december; sista anbudsdag är 30 december 2026 kl. 17.00 i Luxemburg. Lot 1:s sista anbudsdag är 4 februari 2027 kl. 17.00 i Luxemburg. Utlysningen anger att äldre utkast och inlämnade anbud i det tidigare systemet inte kommer att beaktas och måste återskapas via de nya länkarna. Ingen tilldelning eller vinnare anges. Detta skiljer mellan upphandlingsstatus och faktiskt inlämnade anbud. (Primärkälla: EuroHPC JU, kontrollerad 16 december 2026.)
+
+Den 15 december meddelade ABB investeringar om cirka 200 miljoner USD i europeisk produktionskapacitet för elektrifieringsutrustning. ABB:s primärmeddelande anger att cirka 110 miljoner USD går till Frosinone i Italien och cirka 90 miljoner USD till kapacitets- och produktivitetsprojekt i fabriker i Bulgarien, Tjeckien, Finland, Frankrike, Tyskland, Sverige och Schweiz. ABB anger inte någon land-för-land-fördelning av den senare summan. Reuters rapporterar att ABB:s Smart Power-chef uppskattar att Europa behöver cirka 300 TWh ytterligare el till 2035, varav omkring 90 TWh för datacenter. Detta är en bolags-/chefsciterad uppskattning återgiven av Reuters, inte ett oberoende myndighetsestimat. Investeringen gäller komponenttillverkning och är inte i sig ny datacenterkapacitet eller ny elproduktion. (Primärkälla: ABB, 15 december 2026; oberoende rapportering: Reuters, 15 december 2026.)
+
+EU-kommissionens datacenterkonsultation om minimiprestanda hade sista svarsdag den 14 december 2026. Den ska inte beskrivas som gällande minimikrav. Ett lagstiftningsförslag är planerat till andra kvartalet 2027. Inga verifierade uppgifter om antal inkomna svar eller en publicerad resultatsammanställning har identifierats i denna kontroll.
+
+Lombardiets slutliga lagtext, BURL-publicering, beräkningsbas och ikraftträdande för ändringarna som regionfullmäktige godkände den 30 november är fortfarande inte fastställda i det material som kontrollerats. ANCI Lombardias cirkulär 692/26 den 3 december uppgav att organisationen då ännu inte hade fått texten; detta är inte bevis för att BURL-publicering saknas.
+
+**Faktastatus:** EuroHPC:s status och datum är primärkällebelagda. ABB:s investeringsbelopp och geografiska fördelning är bolagsuppgifter, med Reuters som oberoende rapportering. ABB:s 300/90 TWh-tal är en bolagslednings uppskattning, inte ett oberoende prognosresultat. Lombardiets rättsliga status förblir öppen.
+
+**Status:** Komplett redaktionellt utkast / Draft. Denna uppdatering är inte ett nytt chefredaktörsgodkännande. Endast den tidigare godkända committen omfattas av det äldre versionsbundna beslutet.
