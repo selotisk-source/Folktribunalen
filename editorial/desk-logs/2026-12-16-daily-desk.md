@@ -72,3 +72,14 @@ Varje utgåva omfattar Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Par
 - https://vlevskimuseum-bg.org/en/documentary-heritage/
 - https://www.nationallibrary.bg/levski/
 Arkivbelagda uppgifter skiljs från hyllning/tolkning; inga citat utan kontroll mot originaltext.
+
+
+## Slutkontroll – 16 december 2026, 08:32 EET
+- PR #91: GitHub uppdaterad metadata visar Open/Draft, head `bcb1d1fca30b3e43adfc656969d706cb7acaf962`, 1 fil, 1 commit, mergeable=true, merged=false. Evidensfilen hämtades tillbaka och innehållet kontrollerades.
+- PR #84: ny UKMTO #242-not skapad och hämtad tillbaka. Head `fc80f8dca27d3b48f4a46c586b11c0b3eea23a8c`, 9 filer, 9 commits, Open/Draft, merged=false. GitHub anger mergeable=false; orsak ej fastställd. Ingen rebase eller konfliktlösning.
+- PR #71: Open/Draft, aktuell head `8ba87d34d2f8a8ad414517fc50d6701902e30b36`, 89 commits, 7 filer, mergeable=true. Review submissions 0 och review threads 0. Aktuell head saknar separat versionsbundet chefredaktörsgodkännande.
+- PR #73: Open/Draft, aktuell head efter dagens desk-logg `70d3c75a44cdbd1526819716f3b714bca8f43573`, mergeable=false. Ingen rebase eller mergeförberedelse.
+- UKMTO #242 original-PDF identifierad: https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf. Händelsen är daterad 13 december 19:50 UTC och gäller inbound tankerincident i Hormuz; inga rapporterade personskador eller miljöpåverkan vid varningen. Fartygsidentitet och orsak saknas.
+- IMO:s sida vid denna körnings webbsökning visade 163 bekräftade regionala incidenter och 27 dödsfall bland sjöfolk per 15 december; den är regional och får inte beskrivas som Hormuz-exklusiv.
+- Nya sökresultat om UKMTO #246 gäller en illegal boarding i Internationally Recommended Transit Corridor söder om Jemen, inte Hormuz; hålls utanför Hormuz-bevakningen. Sekundär tidslinje listar #245 och #247 den 15 december men originalvarningarna har inte hämtats i denna körning; ingen evidensnot skapad utan primärkälla.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering. Ingen publik route eller HTTP-status testades i denna körning.
