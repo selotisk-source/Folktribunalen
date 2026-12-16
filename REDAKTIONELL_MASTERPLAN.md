@@ -1,3 +1,11 @@
+# Slutlig metadataavstämning – 16 december 2026
+
+- PR #71 enligt GitHub vid denna avstämning: Open / Draft, `draft=true`, inte mergad, head `ea32484cb55f7f749d19b799de4ab80b98e377be`, 87 commits, 7 filer, mergeable=true. Artikelns daterade uppdatering och evidensnot finns i samma befintliga Draft-gren. Äldre ”Go” gäller inte denna head.
+- PR #73 före denna masterplancommit: Open / Draft, `draft=true`, inte mergad, head `1bdd7ceae91c7d9bbb22d68a674bc63a1ee34ba4`, 163 commits, 28 filer, mergeable=true. Denna commit uppdaterar endast dokumentation på befintlig Draft-gren.
+- Dagens huvudkontroll och desk-logg är skapade och återlästa. Inga PR-statusar ändrade. Ingen merge, rebase, deploy, databasändring, frontendändring eller publicering.
+
+---
+
 # Arbetskontroll – 16 december 2026, 02:23 EET
 
 Denna kontroll är tillagd i PR #73:s befintliga Draft-gren. `main` har inte ändrats.
