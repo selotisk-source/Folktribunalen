@@ -903,3 +903,18 @@ Lombardiets slutliga lagtext, BURL-publicering, beräkningsbas och ikraftträdan
 **Faktastatus:** EuroHPC:s status och datum är primärkällebelagda. ABB:s investeringsbelopp och geografiska fördelning är bolagsuppgifter, med Reuters som oberoende rapportering. ABB:s 300/90 TWh-tal är en bolagslednings uppskattning, inte ett oberoende prognosresultat. Lombardiets rättsliga status förblir öppen.
 
 **Status:** Komplett redaktionellt utkast / Draft. Denna uppdatering är inte ett nytt chefredaktörsgodkännande. Endast den tidigare godkända committen omfattas av det äldre versionsbundna beslutet.
+
+
+## Redaktionell uppdatering – 16 december 2026
+
+EuroHPC:s officiella utlysning kontrollerades på nytt den 16 december och är fortsatt markerad **Open**. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 Luxemburg-tid; Lot 1:s anbudsfrist är 4 februari 2027 kl. 17.00 Luxemburg-tid. Lot 2:s frågefrist passerade 9 december. Den kontrollerade utlysningen anger ingen tilldelning eller vinnare. Tidigare utkast och anbud i det äldre systemet måste återskapas via de nya länkarna. [Primärkälla: EuroHPC JU](https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en).
+
+ABB meddelade den 15 december en europeisk produktionsinvestering på cirka 200 miljoner USD i utrustning för kraftdistribution och elektrifiering. Cirka 110 miljoner USD avser Frosinone i Italien; återstående cirka 90 miljoner USD fördelas över fabriker i Bulgarien, Tjeckien, Finland, Frankrike, Tyskland, Sverige och Schweiz. ABB har inte offentliggjort en land-för-land-fördelning av den senare summan. Detta är investering i komponenttillverkning, inte i sig bevis på att nya datacenter eller kraftverk har tagits i drift. [ABB, 15 december 2026](https://www.abb.com/global/en/news/141169/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification); [Reuters, 15 december 2026](https://www.reuters.com/technology/abb-spend-200-million-expanding-factories-data-centres-electrification-2026-12-15/).
+
+ABB:s uppgift om cirka 300 TWh ytterligare europeiskt elbehov till 2035, varav cirka 90 TWh från datacenter, återges av Reuters som en uppskattning från ABB:s Smart Power-ledning. Den ska inte tillskrivas EU-kommissionen, IEA eller en oberoende prognos.
+
+EU-kommissionens konsultation om minimiprestandastandarder för datacenter hade sista svarsdag den 14 december 2026. Konsultationen är avslutad; det finns i det kontrollerade materialet inget verifierat antal svar eller någon publicerad resultatsammanställning. Kommissionen anger ett planerat lagstiftningsförslag under andra kvartalet 2027. Konsultationen är inte ett redan gällande minimikrav. [DG Energy – Consultations](https://energy.ec.europa.eu/resources/consultations_en).
+
+**Öppna frågor:** slutlig lagtext och BURL-publicering i Lombardiet; faktisk inlämning från AI Gigafactory Northern; eventuell publicering av konsultationsresultat; projektens faktiska nätanslutning, IT-last och elförbrukning. ABB:s komponentinvestering får inte användas som proxy för installerad datacenterkapacitet.
+
+**Status:** fortsatt komplett utkast / Draft. Uppdateringen är inte ett chefredaktörsgodkännande av aktuell PR-head.
