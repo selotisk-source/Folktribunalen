@@ -2380,3 +2380,11 @@ Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-p
 
 ## Återkommande hyllningar
 Varje utgåva ska omfatta Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-underlag: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga citat utan originalkontroll.
+
+
+## Slutlig GitHub-metadataavstämning – 17 december 2026
+
+- PR #71 efter dagens artikeltext- och evidensnotuppdatering: Open / Draft, inte mergad, head f9f35cf3ac9ee27deb4fee8d65887b35670baae0, 91 commits, 8 ändrade filer, mergeable=false. Inget separat godkännande av denna head finns. Äldre Go gäller endast 3fd648ab3ff197eb7099ff8b9149fdd70a79fa93.
+- PR #73 efter masterplan- och desk-loggcommits: Open / Draft, inte mergad, head 6a6a9f8170b3418aef84b7add15dd3a1d7e639a4, 169 commits, 29 ändrade filer, mergeable=false. Orsaken till mergeable=false är inte fastställd; ingen rebase, konfliktlösning eller merge har gjorts.
+- Artikeltexten, evidensnoten, masterplanen och desk-loggen har hämtats tillbaka efter skrivning. PR #71 och #73 är fortsatt Draft.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering.
