@@ -40,7 +40,7 @@ Kompletterande evidens till befintligt Frölunda-dossier; kandidat för senare a
 
 ## 3. Hormuz – supplemental watch
 
-UKMTO:s aktuella publika incidentöversikt vid sökningen visade senaste listade varningar #230 (4 december), #231–232 (5 december); äldre resultatsidor visade #229 (2 december). Reuters rapporterade 16 december iranska IRGC-påståenden om fyra tankfartyg som fattat eld; Reuters kunde inte självständigt verifiera uppgifterna och USA:s CENTCOM uppgav att huvudlederna var minfria. Detta ska hållas som partsuppgift, inte fastslagen händelsekedja.
+UKMTO:s aktuella publika incidentöversikt vid sökningen visade senaste listade varningar #230 (4 december), #231–232 (5 december); äldre resultatsidor visade #229 (2 december). En extern händelsetidslinje indexerar senare poster #247–250 (15–16 december), men originalvarningarna har inte hämtats i denna körning; de behandlas därför inte som primärverifierade uppgifter. Reuters rapporterade 16 december iranska IRGC-påståenden om fyra tankfartyg som fattat eld; Reuters kunde inte självständigt verifiera uppgifterna och USA:s CENTCOM uppgav att huvudlederna var minfria. Detta ska hållas som partsuppgift, inte fastslagen händelsekedja.
 
 - UKMTO översikt: https://www.ukmto.org/
 - Reuters 16 december: https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/
