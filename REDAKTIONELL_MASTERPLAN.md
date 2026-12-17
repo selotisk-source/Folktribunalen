@@ -1,3 +1,51 @@
+# Arbetskontroll – 17 december 2026, 02:36 EET
+
+**Aktuell status på PR #73:s Draft-gren.** Main är inte uppdaterad genom denna arbetskörning.
+
+## Aktiv huvudartikel – spår 2
+- PR #71: Open / Draft, inte mergad. Före dagens ändringar rapporterade GitHub head 8ba87d34d2f8a8ad414517fc50d6701902e30b36, 89 commits, 7 filer och mergeable=true. PR-beskrivningens senaste statusnot är daterad 14 december och släpar efter faktisk head; PR-kommentarflödet innehåller inget godkännande av den aktuella senare versionen.
+- Dagens artikeltextcommit: 050db4bf121404d1753cd0ff8ca440f1a3f0d24d. Ny evidensnot commit: f9f35cf3ac9ee27deb4fee8d65887b35670baae0. PR #71:s head har därmed flyttats efter dessa två ändringar; inget versionsbundet godkännande av den nya headen finns.
+- EuroHPC officiellt Open; Lot 2 frågor 9 december passerade, anbud 30 december 2026 kl. 17.00 Luxemburg; Lot 1 anbud 4 februari 2027 kl. 17.00 Luxemburg. EU-kommissionens datacenterkonsultation stängde 14 december; förslag planeras Q2 2027, inte gällande minimikrav. Lombardiets slutliga lagtext/BURL/ikraftträdande förblir obekräftat.
+
+## GitHub – dokumentationsspår
+- PR #73: Open / Draft, inte mergad. Före dagens uppdatering head 7f9ce2f388293cac8d0930da76575f45a0ecfb47, 167 commits, 28 ändrade filer, mergeable=true.
+- REDAKTIONELL_MASTERPLAN.md på main lästes först. Dess översta status är daterad 18 november 2026 och är inaktuell. Uppdateringen görs endast i PR #73:s Draft-gren.
+
+## Render – direkt kontrollerat 17 december
+- Workspace: My Workspace (tea-dbjt81flk1mc73a82rg0).
+- Frontend folktribunalen (srv-dblpumgm7kps73bv55e0): not_suspended, auto-deploy från main. Senaste Live dep-dbt4qddg1s2s738p7bmg, commit a43f1579058824a36ccad6245d4616551505431e, 16 november; meddelande anger Meta/Ofcom som lead story. Tidigare AI-infrastrukturdeployment är deaktiverad.
+- Backend folktribunalen-editorial (srv-dblq2r0n74is73cchqh0): not_suspended, auto-deploy från main. Senaste Live dep-dblq3nafngtc73c0l87g, commit 6a835783553565f239864a9da7160d9f79f692b2, 4 november.
+- Postgres folktribunalen-db (dpg-dblq2fqfngtc73c0h9gg-a): suspended; suspenders=[billing]; Free-plan; expiresAt=2026-12-04T21:18:55.067Z; ipAllowList=[]. Billing måste hanteras av kontoägaren i Render Dashboard. Ingen resume, allowlist- eller DB-ändring.
+
+## Publik route – faktiskt curl-test 17 december
+- https://folktribunalen.onrender.com/: DNS-fel, curl exit 6, HTTP 000.
+- https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur: DNS-fel, curl exit 6, HTTP 000.
+- https://folktribunalen-editorial.onrender.com/api/health: DNS-fel, curl exit 6, HTTP 000.
+- Alla tre gav Could not resolve host. Ingen HTTP-respons eller sidtext; ingen LIVE-kontroll.
+
+## Publiceringsspärr
+- PR #71 ska ligga kvar i Draft. Äldre Go avser endast commit 3fd648ab3ff197eb7099ff8b9149fdd70a79fa93 och gäller inte senare versioner.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts.
+- Efter separat godkännande av exakt aktuell version får endast den versionen gå via ansluten adminväg. Därefter krävs HTTP-status och kontroll av korrekt rubrik, ingress och fulltext innan huvudspår 3 aktiveras.
+
+## Övriga huvudspår
+1. Palantir och offentlig makt – tidigare publicerad; uppföljningar separat.
+2. Europas AI-infrastruktur – enda aktiva huvudartikel, PR #71 Draft.
+3. Synkronicitetsprotokollet – PR #38 parkerad.
+4. Sofia – staden under staden – research; PR #90.
+5. Strategiska råvaror – research/delcase.
+6. NVIDIA och aktiepant – delutkast; pantsättningskedja saknas.
+7. Libanons kristna historia – delutkast.
+8. Kyrkorna som överlevde imperierna – research.
+9. Fennoskandien – delcase/research.
+
+Separata serier (Skaga kapell, Storsjö kapell/Cladonia, ODJURET UR DJUPET, Böckernas väg till Athos, Från skrift till storebror, Varna/Svarta havet och Hormuz) förblir research/evidensspår, inte parallella huvudartiklar.
+
+## Återkommande hyllningar
+Varje utgåva ska ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-materialet ska hänvisa till https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Skilj arkivbelagda uppgifter från hyllning/tolkning; citera inte utan originalkontroll.
+
+---
+
 # Slutlig metadataavstämning – 16 december 2026
 
 - PR #71 enligt GitHub vid denna avstämning: Open / Draft, `draft=true`, inte mergad, head `ea32484cb55f7f749d19b799de4ab80b98e377be`, 87 commits, 7 filer, mergeable=true. Artikelns daterade uppdatering och evidensnot finns i samma befintliga Draft-gren. Äldre ”Go” gäller inte denna head.
