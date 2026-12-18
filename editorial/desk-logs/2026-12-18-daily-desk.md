@@ -54,7 +54,7 @@ Två separata evidensnoter skapades i befintlig PR #84:
 - Övriga etablerade spår och serier ligger kvar enligt masterplanen: Palantir/offentlig makt; Sofia; strategiska råvaror; NVIDIA/aktiepant; Libanon; kyrkorna som överlevde imperierna; Fennoskandien; Skaga; Storsjö/Cladonia; Frölunda; Cypern; Varna/Svarta havet; ODJURET UR DJUPET; Böckernas väg till Athos; Från skrift till storebror; Religion, Folket och Tradition.
 
 ### PR- och teknikkontroll
-- PR #89: Open/Draft, inte mergad; ny head `3a0a147db3a45b253ea17bbe761629777315c338`; GitHub anger mergeable=false efter dagens commit, konfliktorsak ej fastställd. Review submissions 0, review threads 0.
+- PR #89: Open/Draft, inte mergad; ny head `3a0a147db3a45b253ea17bbe761629777315c338`; senaste GitHub-metadata anger mergeable=true., konfliktorsak ej fastställd. Review submissions 0, review threads 0.
 - PR #84: Open/Draft, inte mergad; ny head `f522b8bc87fe7d6ec5becc6c88feb766dbdb20de`; GitHub anger mergeable=false efter dagens commits. Ingen konfliktlösning eller rebase har gjorts. 
 - PR #71: Open/Draft, inte mergad; aktuell head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`; review submissions 0, review threads 0.
 - PR #73: Open/Draft, inte mergad. Dagens masterplan och logg skrivs endast i denna befintliga Draft-gren.
