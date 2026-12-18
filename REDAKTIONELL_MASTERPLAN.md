@@ -1,3 +1,40 @@
+# Arbetskontroll – 18 december 2026, 08:11 EET
+
+**Denna status gäller PR #73:s Draft-gren. `main` är oförändrad.**
+
+## Dagens portföljleverans – Varna/Svarta havet
+- Föregående desk 17 december avancerade Frölunda och angav Varna/Svarta havet som nästa spår. Dagens körning fortsätter i befintlig PR #89, inte i en ny huvudartikel.
+- Ny evidensnot: `editorial/evidence-notes/2026-12-18-varna-naim-exhibition-museum-reopening.md`, commit `3a0a147db3a45b253ea17bbe761629777315c338`.
+- NAIM–BAS:s utställning *Prehistoric Archaeology in Bulgaria: Perspectives of a New Millennium* öppnade 26 november 2026 i National Archaeological Museum i Sofia, består av 23 affischer och visas till 14 mars 2027. Varna-nekropolen och den nedsänkta bosättningen i Sozopol nämns. Detta är en forskningsöversikt, inte ett nytt fynd. Källa: https://naim.bg/en/content/news/600/857/1615/
+- Varna Regional Museum of History meddelade 10 december att Archaeological Museum är stängt 15–18 december för reparationer och enligt meddelandet återöppnar 19 december med 10.00–17.00. Detta är planerad tid, inte en egen bekräftelse av faktisk återöppning. Källa: https://www.museumvarna.com/15-18-dekemvri-nepaboten-za-arheologi/
+- PR #89 är Open/Draft, inte mergad; head `3a0a147db3a45b253ea17bbe761629777315c338`, 7 commits, 5 filer. GitHub anger mergeable=false efter dagens commit; orsaken är inte fastställd. Reviews 0, inline review threads 0.
+
+## Hormuz – endast supplemental
+- UKMTO Warning 254-26: incident 17 december 09:11 UTC; tankerbefälhavaren rapporterade träff av okänd projektil på styrbordssidan i Hormuz; ingen miljöpåverkan rapporterad. Identitet, besättningsstatus och ansvarig aktör ej fastställda i varningstexten. Separat fil i PR #84: `editorial/evidence-notes/2026-12-18-hormuz-ukmto-254-tanker-strike.md`, commit `e94c6b998e2bea736dd5ea5094ce09f850e807e0`. Källa: https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf
+- Reuters 17 december återger Irans revolutionsgardes påstående om två tankfartyg som träffat minor öster om sundet under ship-to-ship-överföring. Reuters kunde inte verifiera uppgiften oberoende; CENTCOM:s motstående uppgift hålls separat. Separat fil: `editorial/evidence-notes/2026-12-18-hormuz-iran-two-tankers-mine-claim.md`, commit `f522b8bc87fe7d6ec5becc6c88feb766dbdb20de`. Källa: https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/
+- Ingen händelsesammanslagning, ny huvudartikel eller ändring av portföljrotation.
+
+## Aktiv huvudartikel och godkännandekö
+- PR #71 – Europas AI-infrastruktur: Open/Draft, aktuell head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`, 93 commits, 9 filer, mergeable=true. Endast äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93` har dokumenterat versionsbundet ”Go”; aktuell head saknar godkännande.
+- Nästa huvudartikel PR #38 – Synkronicitetsprotokollet: Open/Draft och parkerad tills PR #71 har separat godkännande av exakt aktuell version, gått via ansluten adminväg och den publika route:n kontrollerats LIVE med rätt HTTP-status, rubrik, ingress och fulltext.
+- Övriga huvudspår: Palantir/offentlig makt; Sofia/staden under staden; strategiska råvaror; NVIDIA/aktiepant; Libanons kristna historia; kyrkorna som överlevde imperierna; Fennoskandien. Separata projekt/serier: Skaga kapell, Storsjö kapell/Cladonia, Frölunda, Cypern, Varna/Svarta havet, ODJURET UR DJUPET, Böckernas väg till Athos, Från skrift till storebror och Religion, Folket och Tradition.
+
+## Tekniskt och publiceringsläge
+- PR #84: Open/Draft, inte mergad; head `f522b8bc87fe7d6ec5becc6c88feb766dbdb20de`, 11 commits, 11 filer; mergeable=false efter dagens commits. Konfliktorsak ej fastställd; ingen rebase/konfliktlösning.
+- PR #73: Open/Draft, inte mergad. Denna uppdatering gäller enbart dokumentationsgrenen.
+- Railway-produktionen innehåller browser-chromium, browser-use-runner, mindcloud-osiris, Cognee Memory och Osiris-mindcloud-ui. Ingen tjänst heter Hermes; extern/separat drift är inte kontrollerad.
+- Render My Workspace: frontend och editorial backend listas; Postgres folktribunalen-db är suspended av billing, Free-plan, tom IP-allowlist. Ingen DB-anslutning eller skrivning.
+- Senaste faktiska route-test i masterplanen 18 december: startsida, AI-route och backend health DNS exit 6 / HTTP 000. Ingen publik HTTP-respons eller LIVE-kontroll.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+
+## Nästa rotation
+Skaga kapell är nästa sidospår, fortsätt i befintligt PR #69 enligt den dokumenterade åttadelade briefen. Huvudartikelordningen ändras inte.
+
+## Återkommande hyllning
+Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga citat utan originalkontroll.
+
+---
+
 # Arbetskontroll – 18 december 2026, 03:15 EET
 
 **Denna status gäller PR #73:s Draft-gren. `main` har inte ändrats.**
