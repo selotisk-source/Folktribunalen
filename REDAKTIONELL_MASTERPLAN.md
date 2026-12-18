@@ -377,3 +377,25 @@ Tre parallella researchbankar har nu påbörjats utan att öppna en andra aktiv 
 - Frontendens kort-/slug-mismatch kvarstår i `src/app.js`: `europas-ai-infrastruktur` visar fortfarande Meta/Ofcom-rubrik och ingress medan artikelkroppen under sluggen är AI-infrastrukturtexten. Ingen frontendkod har ändrats.
 - Denna uppdatering gäller masterplan och redaktionell status. Ingen artikel har mergats, publicerats eller manuellt driftsatts. En dokumentationscommit på main kan utlösa den tidigare identifierade statiska auto-deployen; Render-resultatet är inte kontrollerat.
 - Nästa steg är att få Render-arbetsytan bekräftad, fortsätta faktakontrollen av PR #71 och invänta separat chefredaktörsgodkännande av just den aktuella versionen. Ingen nästa huvudartikel före faktisk LIVE-kontroll.
+
+
+---
+
+## Arbetskontroll – 10 december 2026, 08:35 EET
+
+### Huvudartikelkö
+- **Aktiv huvudartikel:** PR #71 – *Europas AI-infrastruktur – faktakontrollerad version 5 december 2026*. GitHub visar Open/Draft, head `cf40048e1d2b42220d6ab8c379545f5c06efbb4b`, inte mergad. Endast en äldre version har dokumenterat godkännande; aktuell head saknar separat versionsbundet chefredaktörsgodkännande. Ingen ny artikel får starta.
+- **Nästa huvudartikel:** PR #38 – *Synkronicitetsprotokollet*, Open/Draft och parkerad tills PR #71 har passerat godkännande, ansluten publiceringsväg och faktisk LIVE-kontroll.
+- **Publiceringssystem:** ingen ny Render-, admin-, databas- eller publik route-kontroll genomfördes denna runda. Senaste detaljerade teknikstatus i denna fil är historisk och får inte beskrivas som dagens testresultat. Ingen merge, deploy, databasändring, frontendändring eller publicering har gjorts.
+
+### Nya researchleveranser
+- **Varna Chalcolithic Necropolis:** PR #89 Open/Draft. Researchpaketet kompletterat 10 december med Boyadzhievs NAIM–BAS-monografi (vol. 53, publicerad 7 januari 2026), Krauß m.fl. 2017 års kronologistudie och NAIM-konferensens abstract från 26–27 november 2026. Metodfokus: skillnader mellan utgrävning, fältregistrering, katalog, dateringsmodell och publik institutionskommunikation. Siffrorna 294/301/327 och dateringsintervallen är fortsatt olösta; ingen totalsiffra har valts som slutgiltig.
+- **Svarta havets miljöövervakning:** daterad evidensnot i PR #89. Black Sea Basin Directorate:s öppnade nyhetssida visar 4 december som senaste relevanta publicering i frågan. Prover från 3 december och vissa marinprover från 16/19 november redovisades då som väntande; myndigheten säger att redovisade kväveöverskridanden inte kan knytas till fartygsincidenterna. Ingen kausal slutsats.
+- **Hormuz:** PR #88:s supplementalnot från 9 december kvarstår; ingen ny separat not skapad 10 december.
+- **Rotation:** Varna/Svarta havet avancerades 10 december. Nästa geografiska sidospår är Skaga kapell, som ska fortsättas i befintligt åttadelat program utan omstart.
+
+### PR-spärr – kontroll 10 december
+Öppna PR-listan visar de granskade artikel- och research-PR:erna som Open/Draft, inklusive PR #71, #89 och #38. Ingen Ready-for-review-PR identifierades i den hämtade listan. PR #89 är researchdokumentation och ska förbli Draft. Inga merge-, cherry-pick-, deploy-, DB-, frontend- eller publiceringsåtgärder har utförts.
+
+### Återkommande hyllning
+Hyllningsstandarden kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levskis dokumenterade arv ska fortsatt förankras i National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbiblioteks Levski's Notebook; inga citat utan kontroll mot originalkällan.
