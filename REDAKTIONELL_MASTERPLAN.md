@@ -1,3 +1,40 @@
+# Arbetskontroll – 18 december 2026, 03:15 EET
+
+**Denna status gäller PR #73:s Draft-gren. `main` har inte ändrats.**
+
+## Aktiv huvudartikel – spår 2
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): Open / Draft, inte mergad. GitHub efter dagens ändring: head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`, 93 commits, 9 ändrade filer, `mergeable=false`.
+- Dagens artikeltextcommit: `74d0907e5f9d3a177c1cfe24d288d75419a5b325`. Dagens evidensnot: `editorial/evidence-notes/2026-12-18-eurohpc-eu-datacenter-lombardy-law34.md`, commit `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`.
+- PR-kommentarflödet dokumenterar uttryckligt versionsbundet ”Go” endast för äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Det omfattar inte dagens head. PR #71 förblir Draft.
+- Dagens faktakontroll: EuroHPC-utlysningen är Open; Lot 2 anbud 30 december 2026 kl. 17.00 Luxemburg, Lot 1 anbud 4 februari 2027 kl. 17.00 Luxemburg; Lot 2-frågefrist passerad 9 december. Ingen tilldelning/vinnare visas.
+- EU:s datacenterkonsultation stängde 14 december; lagstiftningsförslag planeras Q2 2027. Inget antal svar eller resultatsammanställning har verifierats.
+- **Lombardiet – materiell ny uppgift:** regionfullmäktiges officiella webbplats listar L.R. 14 december 2026, n. 34. En juridisk sekundärkälla anger BURL Supplement 16 december och ikraftträdande 17 december. PDL 219 artikel 9 visar lagstiftningsversionens innehåll om förnybara elavtal, kylning/vatten och nätanslutning. Den slutliga promulguerade fulltexten har ännu inte jämförts rad för rad mot PDL-texten; inga exakta rättsregler/undantag ska därför beskrivas som slutligt fastställda utifrån enbart PDL-versionen.
+- Primärkällor och kontrollpunkter finns i dagens evidensnot och artikelns lägesnot.
+
+## GitHub – dokumentationsspår
+- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad. Före dagens dokumentationsändring head `2c847db7ac7a8f8d2a2841e49c77186f01002999`; uppdaterad head ska läsas från GitHub efter denna commit.
+- Masterplanen på `main` lästes först; dess översta arbetskontroll är daterad 18 november och inaktuell. Denna uppdatering görs endast på PR #73:s befintliga Draft-gren.
+
+## Render – direkt kontrollerat 18 december
+- Workspace: My Workspace (`tea-dbjt81flk1mc73a82rg0`).
+- Frontend `folktribunalen` (`srv-dblpumgm7kps73bv55e0`): `not_suspended`, auto-deploy från `main`. Senaste Live `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november; meddelande ”Set Meta Ofcom as current lead story”. AI-infrastrukturdeployment `dep-dbt4nouc6qcc73anq15g` är deaktiverad.
+- Backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`): `not_suspended`, auto-deploy från `main`. Senaste Live `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november.
+- Postgres `folktribunalen-db` (`dpg-dblq2fqfngtc73c0h9gg-a`): `suspended`, `suspenders=[billing]`, Free-plan, `expiresAt=2026-12-04T21:18:55.067Z`, `ipAllowList=[]`. Billing måste hanteras av kontoägaren i Render Dashboard. Ingen resume, allowlist- eller DB-ändring.
+
+## Publik route – faktiskt curl-test 18 december
+- `https://folktribunalen.onrender.com/`: DNS-fel, curl exit 6, HTTP 000.
+- `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`: DNS-fel, curl exit 6, HTTP 000.
+- `https://folktribunalen-editorial.onrender.com/api/health`: DNS-fel, curl exit 6, HTTP 000.
+- Samtliga: `Could not resolve host`. Ingen HTTP-respons eller sidtext; ingen LIVE-kontroll.
+
+## Publiceringsspärr och kö
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts.
+- PR #71 förblir enda aktiva huvudartikel. PR #38 Synkronicitetsprotokollet är parkerad tills artikel 2 har separat versionsbundet godkännande, gått via ansluten adminväg och kontrollerats LIVE med rätt HTTP-status, rubrik, ingress och fulltext.
+- Övriga huvudspår kvarstår enligt ordningen: Sofia/staden under staden; strategiska råvaror; NVIDIA/aktiepant; Libanons kristna historia; kyrkorna som överlevde imperierna; Fennoskandien. Separata serier och researchbankar förblir evidensspår, inte parallella huvudartiklar.
+- Återkommande hyllningar i varje utgåva: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-underlag: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga citat utan originalkontroll.
+
+---
+
 # Arbetskontroll – 17 december 2026, 02:36 EET
 
 **Aktuell status på PR #73:s Draft-gren.** Main är inte uppdaterad genom denna arbetskörning.
