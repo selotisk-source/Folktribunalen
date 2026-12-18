@@ -10,10 +10,10 @@ Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen? PR #71 rem
 - Sources: EuroHPC official call; DG Energy consultation; Consiglio regionale della Lombardia; Legislazione Tecnica; regional PDL 219 article 9.
 
 ## GitHub
-- Article PR #71: Open / Draft, not merged; head fd6cdf9e33addbdb1934f99c68aaa94f72dfac23; 93 commits, 9 files, mergeable=false. No exact-head approval.
+- Article PR #71: Open / Draft, not merged; head fd6cdf9e33addbdb1934f99c68aaa94f72dfac23; 93 commits, 9 files, mergeable=true. No exact-head approval.
 - Article text commit: 74d0907e5f9d3a177c1cfe24d288d75419a5b325.
 - Evidence note: editorial/evidence-notes/2026-12-18-eurohpc-eu-datacenter-lombardy-law34.md, commit fd6cdf9e33addbdb1934f99c68aaa94f72dfac23.
-- Masterplan updated only in existing PR #73 Draft branch; main unchanged.
+- Masterplan updated only in existing PR #73 Draft branch; main unchanged. Final GitHub refresh: PR #73 remains Open / Draft, head fc789bf288655149f67cabca15b1e21bb726549f, 172 commits, 30 files, mergeable=false; conflict reason not determined.
 
 ## Render and routes
 - Frontend and editorial backend are not suspended and auto-deploy from main. Latest Live frontend remains 16 November commit a43f1579058824a36ccad6245d4616551505431e; backend remains 4 November commit 6a835783553565f239864a9da7160d9f79f692b2.
