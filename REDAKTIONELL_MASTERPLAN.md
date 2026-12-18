@@ -14,7 +14,7 @@
 - Primärkällor och kontrollpunkter finns i dagens evidensnot och artikelns lägesnot.
 
 ## GitHub – dokumentationsspår
-- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad. Efter dagens dokumentationsändring: head `fc789bf288655149f67cabca15b1e21bb726549f`, 172 commits, 30 ändrade filer, `mergeable=false`. Orsaken är inte fastställd; ingen rebase eller konfliktlösning har gjorts.
+- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad. Senaste efter-skrivning-metadata anger `mergeable=false`; orsaken är inte fastställd. Head-SHA och commit-/filantal ändras av varje dokumentationscommit och kontrolleras direkt i PR-metadata.
 - Masterplanen på `main` lästes först; dess översta arbetskontroll är daterad 18 november och inaktuell. Denna uppdatering görs endast på PR #73:s befintliga Draft-gren.
 
 ## Render – direkt kontrollerat 18 december
