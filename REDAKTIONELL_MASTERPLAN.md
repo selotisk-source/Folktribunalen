@@ -2,8 +2,10 @@
 
 **Denna status gäller PR #73:s Draft-gren. `main` har inte ändrats.**
 
+**Metadataavstämning efter skrivning:** PR #71 är fortsatt Draft och GitHub anger nu `mergeable=true`; PR #73 är Draft och GitHub anger `mergeable=false` efter dokumentationscommits. Detta är den senaste metadatahämtningen.
+
 ## Aktiv huvudartikel – spår 2
-- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): Open / Draft, inte mergad. GitHub efter dagens ändring: head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`, 93 commits, 9 ändrade filer, `mergeable=false`.
+- PR [#71](https://github.com/selotisk-source/Folktribunalen/pull/71): Open / Draft, inte mergad. GitHub efter dagens ändring: head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`, 93 commits, 9 ändrade filer, `mergeable=true`.
 - Dagens artikeltextcommit: `74d0907e5f9d3a177c1cfe24d288d75419a5b325`. Dagens evidensnot: `editorial/evidence-notes/2026-12-18-eurohpc-eu-datacenter-lombardy-law34.md`, commit `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`.
 - PR-kommentarflödet dokumenterar uttryckligt versionsbundet ”Go” endast för äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Det omfattar inte dagens head. PR #71 förblir Draft.
 - Dagens faktakontroll: EuroHPC-utlysningen är Open; Lot 2 anbud 30 december 2026 kl. 17.00 Luxemburg, Lot 1 anbud 4 februari 2027 kl. 17.00 Luxemburg; Lot 2-frågefrist passerad 9 december. Ingen tilldelning/vinnare visas.
@@ -12,7 +14,7 @@
 - Primärkällor och kontrollpunkter finns i dagens evidensnot och artikelns lägesnot.
 
 ## GitHub – dokumentationsspår
-- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad. Före dagens dokumentationsändring head `2c847db7ac7a8f8d2a2841e49c77186f01002999`; uppdaterad head ska läsas från GitHub efter denna commit.
+- PR [#73](https://github.com/selotisk-source/Folktribunalen/pull/73): Open / Draft, inte mergad. Efter dagens dokumentationsändring: head `fc789bf288655149f67cabca15b1e21bb726549f`, 172 commits, 30 ändrade filer, `mergeable=false`. Orsaken är inte fastställd; ingen rebase eller konfliktlösning har gjorts.
 - Masterplanen på `main` lästes först; dess översta arbetskontroll är daterad 18 november och inaktuell. Denna uppdatering görs endast på PR #73:s befintliga Draft-gren.
 
 ## Render – direkt kontrollerat 18 december
