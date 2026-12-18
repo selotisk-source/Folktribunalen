@@ -1,3 +1,46 @@
+# Arbetskontroll – 18 december 2026, 08:54 EET
+
+**Denna status gäller PR #73:s Draft-gren. `main` är oförändrad.**
+
+## Dagens komplettering
+
+### Hormuz – ny primärkälla och uppdaterad totalsiffra
+- IMO:s officiella register anger **171 bekräftade regionala incidenter per 17 december 2026** och 27 bekräftade dödsfall bland sjöfolk. Geografin är Hormuz och det bredare Mellanösternområdet; skriv inte att samtliga inträffat i själva sundet. Källa: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+- UKMTO Warning 254-26, daterad 17 december, återger befälhavarens rapport om att en tanker träffats av ett okänt projektilföremål under passage genom Hormuz. Ingen miljöpåverkan rapporterades. Händelsen ska hållas separat från Irans påstående om minträffar. Källa: https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf
+- Reuters 17 december återger Irans revolutionsgardes påstående om två tankfartyg som träffat minor under ship-to-ship-överföring. Reuters kunde inte verifiera uppgiften oberoende; CENTCOM uppgav att de primära farlederna var minröjda och säkra. Klassificering: omstritt parts-påstående, inte bekräftade incidenter. Källa: https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/
+- PR #84:s supplementalnoteringar är kvar i Draft. Ingen ny huvudartikel och ingen ändring av artikelordningen.
+
+### AI-infrastruktur – källgränser
+- EuroHPC Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00; Lot 1:s frist är 4 februari 2027 kl. 17.00. Agence Europe rapporterade 27 november att Lot 2-fristen skjutits till 30 december: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+- EU-kommissionens datacenterkonsultation stängde 14 december. Planerat förslag under Q2 2027 är inte redan gällande lag.
+- ABB:s investering i europeisk produktion ska beskrivas som komponenttillverkning och bolagsinvestering, inte som bevis för färdigställd datacenterkapacitet eller faktisk drift.
+- PR #71 är Open/Draft. Dagens GitHub API-kontroll: head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`, 93 commits, 9 filer, `mergeable=true`. Endast äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93` har dokumenterat versionsbundet ”Go”. Nuvarande head saknar godkännande.
+- PR #71:s review submissions och inline review threads är tomma vid dagens kontroll.
+
+### Strategiska råvaror
+- Ny PR #91 finns i öppna PR-portföljen som Draft: **”CRMA: 19 nya strategiska råvaruprojekt utanför EU – evidensnot 16 december 2026”**. Detta är en ny evidensleverans, inte en färdig huvudartikel. Den ska föras in i spår 5 och faktakontrolleras mot EU-kommissionens och nationella primärkällor innan användning.
+
+### GitHub-status och PR-spärr
+- PR #71: Open/Draft, head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`.
+- PR #73: Open/Draft, head `d413da08b2d6b995a239f4f0f3062018c8ec4a20`.
+- PR #84: Open/Draft, head `f522b8bc87fe7d6ec5becc6c88feb766dbdb20de`.
+- PR #91: Open/Draft enligt aktuell lista över öppna PR:er.
+- PR #89: Open/Draft; senaste uppdatering 18 december 06:13 UTC.
+- Samtliga öppna PR:er i den hämtade portföljen har `draft=true`; ingen av de listade är mergad.
+- Inga PR:er konverteras till Ready for review. Inga merge-, cherry-pick-, deploy-, databas-, frontend- eller LIVE-åtgärder före uttryckligt godkännande av exakt artikelcommit.
+
+### Redaktionell ordning
+- PR #71 är fortsatt enda aktiva huvudartikel.
+- PR #38 Synkronicitetsprotokollet är nästa huvudartikel men förblir parkerad tills PR #71 har separat godkännande av exakt aktuell version, publicerats via ansluten adminväg och den publika route:n har kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+- Ingen ny huvudartikel startas i denna körning.
+
+### Teknik
+- Den tillgängliga körningen har inte gjort en ny Render-resurskontroll, databasanslutning eller publik HTTP/curl-kontroll.
+- Senast dokumenterade teknikspärr i masterplanen är Postgres/billing och tidigare DNS-fel. Dessa uppgifter är historiska tills ny kontroll har gjorts; de ska inte beskrivas som nytestade idag.
+- Ingen merge, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.
+
+---
+
 # Arbetskontroll – 18 december 2026, 08:11 EET
 
 **Denna status gäller PR #73:s Draft-gren. `main` är oförändrad.**
