@@ -939,3 +939,35 @@ EU-kommissionens konsultation och call for evidence om minimiprestandastandarder
 Lombardiet: den slutliga antagna lagtexten, BURL-publiceringen, beräkningsbasen, övergångsreglerna och ikraftträdandet för ändringarna som regionfullmäktige godkände den 30 november har inte kunnat fastställas i det material som kontrollerats denna dag. ANCI Lombardias cirkulär den 3 december uppgav att organisationen då ännu inte hade fått texten; detta är inte bevis för att texten saknas i BURL. Inga definitiva procentsatser eller rättsverkningar ska därför anges som fastställda.
 
 **Faktastatus:** EuroHPC:s deadlines och konsultationens stängningsdag stöds av primärkällor. Lombardiets slutliga rättsliga status är fortsatt en öppen kontrollpunkt. Denna not ersätter de tidigare daterade lägesnoterna endast i fråga om status per 17 december; övriga sakuppgifter i artikeln är inte omprövade genom denna not.
+
+
+## Redaktionell lägesnot – 19 december 2026
+
+### EuroHPC AI Gigafactories
+EuroHPC:s officiella utlysningssida är fortsatt markerad **Open**. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 (Europe/Luxembourg); Lot 1:s anbudsfrist är 4 februari 2027 kl. 17.00 (Europe/Luxembourg). Lot 2:s frågefrist 9 december har passerat. EuroHPC anger att alla äldre utkast och inlämnade anbud i det tidigare systemet måste återskapas via de nya inlämningslänkarna. Den kontrollerade utlysningssidan anger ingen tilldelning eller vinnare. Detta skiljer upphandlingsstatus från faktisk inlämning, urval och kontraktstilldelning.
+
+### EU:s datacenterstandarder
+EU-kommissionens DG Energy anger att konsultationen om minimiprestandastandarder pågick 21 september–14 december 2026. Ett lagstiftningsförslag är planerat till andra kvartalet 2027; tidsplanen är indikativ och förslaget är ännu inte gällande rätt. Kommissionen anger dessutom att en stödjande studie löper under 24 månader från början av 2026. Inget antal inkomna svar eller någon resultatsammanställning har verifierats i denna kontroll.
+
+### Lombardiet – lag nr 34/2026
+Consiglio regionale della Lombardias officiella webbplats listar **Legge Regionale 14 dicembre 2026, n. 34**, ”Seconda legge di revisione normativa ordinamentale 2026”. ANCE Lombardia uppger att lagen publicerades i BURL Supplement n. 51 den 16 december 2026. Monitorimmobiliare, med hänvisning till Studio Inzaghi, beskriver att artikel 9 ändrar L.R. 11/2026 om datacenter, bland annat lokalisering, elförsörjning, kylning, nätanslutning och markanvändning. Dessa två senare källor är inte själva den promulguerade lagtexten. Den fullständiga officiella BURL-texten har inte hämtats och jämförts rad för rad i denna kontroll. Därför återges inte exakta skyldigheter, undantag, övergångsregler eller ikraftträdande som självständigt verifierade lagcitat. PDL 219 är lagstiftningsunderlag och får inte behandlas som slutlig lagtext.
+
+### Källor kontrollerade 19 december
+**Primärkällor:**
+- EuroHPC JU, utlysning EUROHPC-2026-CEI-AIGF-01: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Europeiska kommissionen, DG Energy, konsultationsmeddelande 21 september 2026: https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en
+- Europeiska kommissionen, sida om datacenters energiprestanda och konsultationsperioden: https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+- Consiglio regionale della Lombardia, officiell laglista: https://www.consiglio.regione.lombardia.it/
+
+**Oberoende/sekundära källor:**
+- Agence Europe, 27 november 2026, om EuroHPC:s förlängning av Lot 2: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+- ANCE Lombardia, 17 december 2026, om L.R. 34/2026 och BURL-publiceringen: https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/
+- Monitorimmobiliare / Studio Inzaghi, 18 december 2026, om ändringarna för datacenter: https://www.monitorimmobiliare.it/monitorimmobiliare/notizia/data-center-in-lombardia-nuove-regole-su-localizzazione-e-autorizzazione_2026-12-18114132/
+
+**Faktastatus:** EuroHPC:s frister och konsultationens slutdatum stöds av officiella primärkällor. Lag nr 34/2026:s existens stöds av regionfullmäktiges officiella laglista; BURL-publiceringsuppgiften stöds i denna kontroll av ANCE Lombardia. Detaljer om artikel 9 är sekundärt återgivna tills den officiella promulguerade fulltexten har jämförts. Inga partsuppgifter eller tolkningar uppgraderas till lagfakta.
+
+**Öppna frågor:** Hämta officiell fulltext till L.R. 34/2026 från BURL; jämför artikel 9 med L.R. 11/2026 och PDL 219; fastställ exakt tillämpningsområde, övergångsregler och ikraftträdande; kontrollera eventuella EuroHPC Q&A-tillägg efter frågefristen.
+
+**Bildförslag:** schematisk karta över europeiska AI-datacenter- och elnätsprojekt med tydlig skillnad mellan befintlig drift, planerad kapacitet och upphandlings-/projektstatus. Ingen AI-genererad bild får framställas som dokumentärt foto.
+
+**Status:** Utkast. Faktakontroll uppdaterad 19 december 2026. Ingen publicering eller artikelgodkännande.
