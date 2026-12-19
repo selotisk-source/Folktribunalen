@@ -1,3 +1,41 @@
+# Arbetskontroll – 19 december 2026, 02:54 EET
+
+**Denna status gäller PR #73:s Draft-gren. `main` är oförändrad.**
+
+## Aktuell kontroll
+
+### Huvudartikel 2 – Europas AI-infrastruktur
+- PR #71: Open / Draft, inte mergad. Före dagens ändringar: head `fd6cdf9e33addbdb1934f99c68aaa94f72dfac23`, 93 commits, 9 ändrade filer, GitHub `mergeable=true`.
+- Dagens artikeltextcommit: `1c74dd8617b294a3556fb2319c60769c9eb17e35`.
+- Dagens evidensnotcommit: `1399e117894cf7854568a6e7390d16339ec474a9`.
+- Artikeltexten har daterad lägesnot 19 december och ny evidensnot. Uppdateringen har inte ändrat PR-status.
+- Review submissions hämtade före ändringarna: 0. Inget nytt versionsbundet chefredaktörsgodkännande har inkommit. Äldre ”Go” gäller inte dagens commit. PR ska förbli Draft.
+- Masterplanen på `main` dateras 18 november och innehåller inaktuella arbetsuppgifter: den säger bland annat att PR #71 är redo för granskning, men aktuell GitHub-metadata visar `draft=true`. Denna motsägelse ska rättas i nästa main-uppdatering först efter separat godkännande; ingen main-ändring görs här.
+
+### Nya källkontroller
+- EuroHPC:s officiella utlysning är Open. Lot 2: 30 december 2026 kl. 17.00, Europe/Luxembourg; frågor 9 december passerade. Lot 1: 4 februari 2027 kl. 17.00. Ingen tilldelning/vinnare på utlysningssidan. https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- EU-kommissionens konsultation om minimiprestandastandarder för datacenter löpte 21 september–14 december 2026. Förslag planerat Q2 2027; tidslinjen är indikativ och inte gällande rätt. https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en
+- Consiglio regionale della Lombardia listar Legge Regionale 14 dicembre 2026, n. 34. ANCE Lombardia anger publicering i BURL Supplement n. 51 den 16 december. Monitorimmobiliare/Studio Inzaghi beskriver artikel 9 som ändring av L.R. 11/2026. Den promulguerade officiella fulltexten har inte hämtats och jämförts rad för rad; PDL 219 är inte slutlig lagtext. Exakta skyldigheter, undantag och övergångsregler kvarstår som kontrollpunkter. https://www.consiglio.regione.lombardia.it/ ; https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/ ; https://www.monitorimmobiliare.it/monitorimmobiliare/notizia/data-center-in-lombardia-nuove-regole-su-localizzazione-e-autorizzazione_2026-12-18114132/
+
+### Render och publik route – 19 december
+- Render-workspace: inte kontrollerad i denna körning. Verktyget rapporterade att ingen workspace är vald och kräver att användaren väljer/konfirmerar en workspace. Därför återges inga nya service-, database- eller deploymentstatusar som dagens fakta. Senaste masterplanstatus från 18 december är historisk tills en ny workspace-kontroll görs.
+- Publik startsida https://folktribunalen.onrender.com/ och AI-route https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur öppnades via webbläsarkontroll; båda returnerade URL not accessible / internal error. Ingen HTTP-status eller sidtext erhölls. Inte LIVE-verifierad.
+- Ingen Render-ändring, DB-anslutning, DNS-ändring, deploy eller publiceringsåtgärd gjordes.
+
+### PR #73
+- PR #73 är Open / Draft, inte mergad. Före dagens masterplancommit var head `d323de052dfafe89525ad3b66aca4f6429dbf825`, 182 commits, 30 ändrade filer, `mergeable=true`.
+- Dagens masterplanuppdatering ligger endast i denna Draft-gren. `main` är oförändrad.
+
+### Nästa steg och spärr
+1. Hämta officiell promulguerad fulltext till L.R. 34/2026 från BURL och jämför artikel 9 rad för rad.
+2. Fortsätt följa EuroHPC:s Lot 2-frist 30 december.
+3. För att kontrollera Render krävs att korrekt workspace väljs och bekräftas; därefter kan service-, Postgres- och deploymentstatus läsas.
+4. PR #71 ska ligga kvar Draft tills separat chefredaktörsgodkännande av exakt aktuell commit.
+5. Ingen huvudartikel 3 före versionsbundet godkännande, ansluten adminpublicering och faktisk LIVE-kontroll av HTTP-status, korrekt rubrik, ingress och fulltext.
+
+**Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts.**
+
+---
 # Arbetskontroll – 18 december 2026, 08:54 EET
 
 **Denna status gäller PR #73:s Draft-gren. `main` är oförändrad.**
