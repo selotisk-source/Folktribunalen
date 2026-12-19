@@ -19,7 +19,7 @@ Huvudspår: Palantir/offentlig makt; Europas AI-infrastruktur; Synkronicitetspro
 Separata projekt/serier: Skaga kapell; Storsjö kapell/Cladonia (skilj från Storsjön/Frösön); Frölunda; Cypern; Varna/Svarta havet; ODJURET UR DJUPET; Böckernas väg till Athos; Från skrift till storebror; Religion, Folket och Tradition.
 
 ## Hormuz
-Endast supplemental bevakning. JMIC Update 123 (17 december) identifierar UKMTO 241–245 och kopplar 241 till ACERS, 242 till AL SIDDEEQ och 245 till AL KHARSAAH. Källa: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf
+Endast supplemental bevakning. JMIC Update 123 (17 december) identifierar UKMTO 241–245 och kopplar 241 till ACERS, 242 till AL SIDDEEQ, 243 till MSV EMIRATES 5, 244 till namnhållen tanker och 245 till AL KHARSAAH. Det korrigerar tidigare preliminära namnstatusar; 243 är en separat dhow-händelse. IMO:s lista anger 171 bekräftade regionala incidenter och 27 dödsfall bland sjöfolk per 17 december; inte enbart Hormuz. UKMTO:s veckosammanställning 18 december anger 173 rapporter om fartygsskador YTD och bedömningen SEVERE för Hormuz. Separat evidensnot har lagts till i PR #84: editorial/evidence-notes/2026-12-19-hormuz-jmic-123-imo-confirmed-identifications.md. Källa: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf
 Reuters 17 december återger Irans påstående om två tankfartyg som träffat minor; Reuters kunde inte verifiera uppgiften oberoende. Behandla som partsuppgift: https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/
 Ingen ny Hormuz-PR eller artikel startas; uppgifterna dedupliceras i befintligt dossier.
 
