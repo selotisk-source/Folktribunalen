@@ -1,3 +1,52 @@
+# Arbetskontroll – 19 december 2026, 08:52 EET
+
+**Denna uppdatering gäller enbart Draft-grenen för PR #73. `main` är oförändrad.**
+
+## Dagens nyhets- och källkontroll
+
+### Hormuz och sjöfarten
+- IMO:s officiella register anger 171 bekräftade incidenter i det bredare Mellanösternområdet per 17 december 2026 och 27 bekräftade dödsfall bland sjöfolk. Detta är inte 171 incidenter enbart i Hormuzsundet. Källa: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+- UKMTO/JMIC:s advisory update 123, daterad 17 december, listar flera separata händelser 14–17 december. Den skiljer bland annat SS MERAK (attack i Hormuz, rapporterad 14 december), en tanker i Arabiska viken, OCEAN LOYALTY vid Fujairah, LILAC i Adenviken samt två separata tankerincidenter i Hormuz den 17 december. Händelserna får inte slås samman till ett enda incidentförlopp. Källa: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf
+- Reuters 17 december återger Irans revolutionsgardes påstående om tankfartyg som träffat minor under ship-to-ship-överföring. Reuters kunde inte verifiera uppgifterna oberoende; CENTCOM uppgav att de primära farlederna var minröjda och säkra. Klassificera som omstritt parts-påstående, inte bekräftade incidenter. Källa: https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/
+
+### Sverige, Polen och NATO
+- Regeringskansliet meddelade 17 december att den svenska luftvärnsinsatsen vid Rzeszów inleddes 7 december. Sverige skyddar Natos logistikhub för Ukrainastödet med luftvärnssystem 103/Patriot; detta är första gången Sverige använder systemet i en internationell Natoledd insats. Källa: https://www.regeringen.se/pressmeddelanden/2026/12/statsministern-besoker-svenskt-luftvarnsforband-vid-natoinsats-i-polen
+- Håll detta åtskilt från Sveriges separata Gripen-bidrag till Natos integrerade luft- och robotförsvar från oktober. Patriotinsatsen är inte en Gripen-insats.
+
+### Strategiska råvaror
+- EU-kommissionens aktuella CRMA-sida anger att 19 strategiska projekt utanför EU antogs 8 december 2026. Detta är en urvals-/strategisk status, inte bevis för finansiering, gruvtillstånd, byggstart eller kommersiell produktion. Källa: https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/strategic-projects-under-crma_en
+- Håll PR #91 som evidensleverans i Draft och för in den i spår 5 först efter kontroll av projektlistan och nationella primärkällor.
+
+### Europas AI-infrastruktur
+- EuroHPC:s officiella utlysning är fortfarande Open. Lot 2: 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1: 4 februari 2027 kl. 17.00. Ingen tilldelning/vinnare visas i den kontrollerade utlysningen. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- UKMTO/IMO:s uppdaterade incidentmaterial och Reuters uppgifter har inte ändrat EuroHPC:s upphandlingsstatus.
+- EU:s datacenterkonsultation stängde 14 december; ett planerat förslag under Q2 2027 är inte gällande lag.
+
+### Palantir
+- Foundry News 18 december uppger att FAA avser ingå ett sole-source-avtal om Foundry-licenser och att State Department höjt en order från 897 253 till 2,29 miljoner USD. Detta är en sekundär specialiserad bevakningskälla och ska kontrolleras mot FAA-/USAspending-/State Department-primärposter innan publicering. Källa: https://foundrynews.org/fridays/2026-12-18
+- Palantirs Agent SDK blev enligt samma bevakning allmänt tillgängligt 15 december. Produktstatus ska verifieras mot Palantirs egna release notes innan artikeltexten ändras.
+
+## PR- och artikelspärr
+- PR #71 är fortsatt enda aktiva huvudartikel och ska hållas Draft. Den tidigare dokumenterade äldre ”Go”-markeringen gäller endast den exakta äldre commit som angavs i tidigare logg; den godkänner inte senare ändringar.
+- PR #38 Synkronicitetsprotokollet är nästa huvudartikel men förblir parkerad tills PR #71 har separat godkännande av exakt aktuell commit, därefter publicering via ansluten adminväg och faktisk LIVE-kontroll av HTTP-status, rubrik, ingress och fulltext.
+- PR #84 Hormuz och PR #91 CRMA förblir supplemental/evidensleveranser i Draft, inte nya aktiva huvudartiklar.
+- Inga PR:er konverteras till Ready for review. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering utan artikelbundet uttryckligt chefredaktörsgodkännande av exakt commit.
+
+## Teknik och åtkomst
+- Dagens GitHub-filåtkomst fungerar för PR #73:s Draft-gren; denna uppdatering skrivs endast där.
+- Ingen ny Render-workspace-/Postgres-kontroll har genomförts i denna uppdatering. Tidigare billing-/DNS-status ska behandlas som historisk tills ny resurs- och HTTP-kontroll är möjlig.
+- Ingen adminpublicering, databasanslutning eller publik HTTP-status har verifierats i denna körning.
+
+## Arbetsordning
+1. Fortsätt PR #71 som enda aktiva huvudartikel.
+2. Kontrollera PR #71:s exakta aktuella head och reviewhistorik före varje nytt versionsbeslut.
+3. Fortsätt CRMA- och Hormuz-evidensnoterna separat.
+4. Nästa huvudartikel är PR #38, men startar först efter godkännande och LIVE-verifiering av artikel 2.
+
+**Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts i denna arbetsrunda.**
+
+---
+
 # Arbetskontroll – 19 december 2026, 02:54 EET
 
 **Denna status gäller PR #73:s Draft-gren. `main` är oförändrad.**
