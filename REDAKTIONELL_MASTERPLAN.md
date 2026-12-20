@@ -2692,3 +2692,22 @@ Varje utgåva ska omfatta Johannes Gutenberg, Carl von Linné, Voltaire, Sankta 
 - Hermes: ingen tjänst med det namnet finns i senast inventerade Railway-produktion; extern/separat drift är okänd.
 - Återkommande hyllning kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga Levski-citat utan kontroll mot originaltext.
 - Ingen merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering. Samtliga berörda PR:er ska förbli Draft.
+
+
+## Slutkontroll – 20 december 2026, 08:50 EET
+
+Denna kontroll gäller endast Draft-grenar. main är oförändrad.
+
+- PR #72 Cypern: Open/Draft, inte mergad; aktuell head `1f6c72b3244bdbf26c2a83c06d54e887c40f84a0`, 19 commits, 17 filer, GitHub mergeable=false. Review submissions 0; review threads 0. Dagens Romdeklarationsnot och desk-logg är återlästa från PR-grenen.
+- PR #84 Hormuz: Open/Draft, inte mergad; aktuell head `d66b6c463c0ddbd40679765c0d1cbcf8864deec6`, 13 commits, 13 filer, mergeable=true. Den nya väderrestriktionsnoten har hämtats tillbaka från grenen och återlästs.
+- PR #71 AI-infrastruktur: Open/Draft, aktuell head `98d8745890cd000430db212a88da405a14ed1c2e`; reviews 0, threads 0. Äldre versionsbundet Go gäller endast `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`.
+- PR #38 Synkronicitetsprotokollet: Open/Draft, fortsatt parkerad.
+- PR #73 masterplan: Open/Draft, aktuell head före denna slutnotering `2d9d00b8526f3ac1b5fc3dd1f0bcb2381fb9d1f6`, GitHub mergeable=false. Ingen konfliktlösning eller rebase har gjorts.
+- Render My Workspace kontrollerades: frontend `folktribunalen` och backend `folktribunalen-editorial` är not_suspended och auto-deploy från main. Senaste Live-frontend är fortfarande 16 november, commit `a43f1579058824a36ccad6245d4616551505431e`; backendens senaste Live är 4 november, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Render listar en Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`, status available/not_suspended, plan Free, Frankfurt, PostgreSQL 18, skapad 20 december 01:44:54 UTC och utgång 19 januari 2027 01:44:54 UTC. Detta är en ny resurs vars relation till tidigare databas och datainnehåll inte är fastställd. Read-only SELECT 1 misslyckades eftersom IP-allowlist är tom; Render angav att externa anslutningar blockeras. Ingen allowliständring, databasändring eller migrering har gjorts.
+- Publik startsida, AI-artikelroute och backend /api/health testades med curl 20 december; samtliga gav DNS-fel, exit 6 / HTTP 000. Webbläsaröppning gav också URL not accessible. Ingen publik HTTP-status eller LIVE-innehåll verifierad.
+- Railway-projektet `lively-nurturing` har tjänsterna browser-chromium, browser-use-runner, mindcloud-osiris, Cognee Memory och Osiris-mindcloud-ui. Ingen Hermes-tjänst finns i den aktuella listningen; extern/separat drift är okänd.
+- Hormuz: UKMTO 254-26 är redan dokumenterad. Väderrelaterad trafikpaus 19–20 december har separat evidensnot i PR #84; faktisk återöppning har inte oberoende bekräftats. Irans separata mine claims hålls som obekräftade partsuppgifter.
+- Nästa sidospår i rotationen är Sofia/Serdica. Huvudartikelordningen är oförändrad: PR #71 aktiv, PR #38 nästa men parkerad.
+
+Ingen PR har konverterats till Ready for review. Ingen merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.
