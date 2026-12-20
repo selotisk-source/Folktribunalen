@@ -1,4 +1,38 @@
-# Arbetskontroll – 20 december 2026, 22:00 EET
+# Arbetskontroll – 20 december 2026, 08:38 EET
+
+**Denna korrigering gäller endast PR #73:s Draft-gren. `main` är oförändrad.**
+
+## Dagens verifierade status
+- PR #71 – Europas AI-infrastruktur: Open / Draft, inte mergad; aktuell GitHub-head `98d8745890cd000430db212a88da405a14ed1c2e`, 97 commits, 11 ändrade filer, `mergeable=true`. PR-titel anger faktakontrollerad version 20 december. Inga review submissions och inga inline review threads. Äldre ”Go” gäller endast commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`, inte aktuell head.
+- PR #73 – masterplan: Open / Draft, inte mergad; före denna korrigering head `e168f861b93b778b63f80ae6078e3b13dcf930da`, 186 commits, 31 ändrade filer, `mergeable=true`.
+- PR #84 – Hormuz supplemental: Open / Draft, head `c7a2c1e39153bc9deefd9beb03c14fb08f5f663e`.
+- PR #91 – CRMA supplemental: Open / Draft, head `bcb1d1fca30b3e43adfc656969d706cb7acaf962`.
+- PR #71 och #73 har inga review submissions enligt aktuell hämtning. Inga PR:er konverteras till Ready for review.
+
+## Dagens offentliga källkontroll
+- IMO:s senast hittade officiella incidentregister anger 171 bekräftade incidenter och 27 dödsfall bland sjöfolk per 17 december 2026. Geografin är Hormuz och det bredare Mellanösternområdet, inte endast sundet: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+- UKMTO/JMIC Advisory Update 123 (17 december) listar flera separata incidenter 14–17 december. SS MERAK, OCEAN LOYALTY, LILAC och flera tankers ska hållas som separata händelser och geografier: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf
+- Reuters 17 december återger IRGC:s påstående om två tankfartyg som träffat minor under ship-to-ship-överföring. Reuters kunde inte verifiera påståendet oberoende; CENTCOM uppgav att de primära farlederna var minröjda och säkra. Klassificera som omstritt parts-påstående, inte bekräftad incident: https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/
+- EuroHPC:s officiella utlysning är fortsatt Open: Lot 2 anbud 30 december 2026 kl. 17.00 och Lot 1 anbud 4 februari 2027 kl. 17.00 (CET/Luxemburg). Inga vinnare/tilldelningar visas i utlysningen: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- AP rapporterar att kongressen den 17 december åsidosatte presidentens veto i Epstein-records-lagen: senaten 98–1 och representanthuset 415–5. Detta är en konkret tvåpartimässig begränsning av presidentens kongressinflytande; lagen och rättsliga invändningar ska beskrivas sakligt, utan att antyda att Trump anklagats för brott i dessa handlingar: https://apnews.com/article/de06349c70ec020b657821abf48e9105
+- Reuters 17 december beskriver samma veto-override och bredare republikanska avståndstaganden: https://www.reuters.com/legal/government/day-republican-defiance-exposes-limits-trumps-power-2026-12-17/
+- AP 19 december återger tillträdande demokratiska ledaren Hakeem Jeffries agenda för första 100 timmarna i den nya kongressen, inklusive Medicaid, Iran-kriget, tullar och AI Bill of Rights. Detta är partiets annonserade agenda, inte antagen lag: https://apnews.com/article/d34e282bba04d5ba3f165959ab3c931a
+- Palantir/FAA och State Department: specialiserade sekundärkällor rapporterar FAA:s avsikt att göra ett sole-source Foundry-licensavtal och att State Department-option höjt ordern till 2,29 miljoner USD. Detta ska kontrolleras mot FAA:s notice och USAspending/State Department primärposter innan det skrivs som bekräftat kontrakt: https://foundrynews.org/fridays/2026-12-18
+- Sveriges Patriot-insats vid Rzeszów (start 7 december) är skild från Gripen-bidraget till NATO Air Policing. Regeringens besked 6 oktober beskriver både bidragen separat: https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/
+
+## Render och publik åtkomst
+- Dagens Render-kontroll: frontend och backend ej suspenderade, auto-deploy från main; Postgres-listningen gav ”No Postgres instances found” och tidigare database-ID returnerade 404. Databasens existens/status är därför **olöst**, inte styrkt som fortsatt billing-suspenderad.
+- Curl 20 december mot startsida, AI-route och backend /api/health gav DNS-fel, exit 6 / HTTP 000. Ingen HTTP-status eller LIVE-innehållskontroll.
+- Källkodsrevisionen dokumenterar hårdkodade publika artikeldata i `src/app.js`, slug-/kortmismatch, relativ `/api`-åtkomst från admin och avsaknad av bindning mellan publicerad artikel och exakt godkänd commit. Se `editorial/evidence-notes/2026-12-20-publishing-path-audit.md`.
+- Nästa tekniska steg: fastställ om Postgres finns under annat ID eller behöver återskapas, utred eventuell dataförlust/kostnad innan ny DB skapas; åtgärda DNS; verifiera API/admin; bind publicerad artikel till exakt godkänd commit.
+
+## Redaktionell ordning och spärr
+- PR #71 är enda aktiva huvudartikel. PR #38 Synkronicitetsprotokollet är parkerad.
+- PR #84 Hormuz och PR #91 CRMA är supplemental/evidensleveranser, inte nya aktiva huvudartiklar.
+- Inget nytt versionsgodkännande för PR #71:s aktuella head. Ingen merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+- Nästa artikel får inte starta förrän exakt godkänd PR #71-version publicerats via ansluten adminväg och faktisk HTTP-status, rubrik, ingress och fulltext kontrollerats LIVE.
+
+---
 
 **Denna uppdatering gäller enbart PR #73:s Draft-gren. `main` är oförändrad.**
 
