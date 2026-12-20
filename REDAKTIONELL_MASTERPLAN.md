@@ -2674,3 +2674,21 @@ Varje utgåva ska omfatta Johannes Gutenberg, Carl von Linné, Voltaire, Sankta 
 - PR #73 efter masterplan- och desk-loggcommits: Open / Draft, inte mergad, head 6a6a9f8170b3418aef84b7add15dd3a1d7e639a4, 169 commits, 29 ändrade filer, mergeable=false. Orsaken till mergeable=false är inte fastställd; ingen rebase, konfliktlösning eller merge har gjorts.
 - Artikeltexten, evidensnoten, masterplanen och desk-loggen har hämtats tillbaka efter skrivning. PR #71 och #73 är fortsatt Draft.
 - Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+
+
+## Daily Desk – 20 december 2026, 08:47 EET
+
+**Denna uppdatering gäller endast PR #73:s Draft-gren. main är oförändrad.**
+
+- Föregående konkreta sidospår var Skaga kapell (19 december, PR #69). Dagens rotation har avancerat Cypern i befintlig PR #72; ingen ny huvudartikel har startats.
+- Ny primärkällebaserad evidensnot i PR #72: `editorial/evidence/2026-12-20-cyprus-rome-declaration-primary-text-crosscheck.md`. Italiens utrikesministerium publicerar slutlig Rome Declaration från ACF:s tionde ministermöte 9–10 december. Texten hänvisar till Nicosiakonventionen, uppmanar till samarbete om proveniens och återförande, mot illegal handel/förfalskning och om ansvarsfull AI-användning med respekt för nationell lag, immaterialrätt och dataskydd. Deklarationen är ett politiskt samarbetsdokument, inte en ändring av konventionen eller bevis för genomförda återföranden.
+- PR #72:s nya daterade desk-logg: `editorial/desk-log/2026-12-20-daily-desk.md`. PR #72 förblir Open/Draft.
+- Hormuz: UKMTO 254-26 (17 december) är redan dokumenterad och deduplicerad. Ny supplemental signal: iranska myndigheter meddelade 19 december en väderrelaterad trafikpaus från lördag kväll till söndag morgon med röd/orange varningar, vind upp till cirka 60 km/h och vågor över 2,5 m. Tidsfönstret löper ut under söndagsmorgonen; faktisk återöppning är inte oberoende bekräftad. IRGC:s separata mine claim om två tankfartyg är fortsatt obekräftat enligt Reuters. Ingen ny huvudartikel eller ändrad rotation.
+- Aktiv huvudartikel PR #71: Open/Draft, head `98d8745890cd000430db212a88da405a14ed1c2e`, 97 commits/11 filer; review submissions 0, review threads 0. Endast äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93` har versionsbundet ”Go”; det godkännandet gäller inte aktuell head.
+- Nästa huvudartikel PR #38 Synkronicitetsprotokollet är fortsatt parkerad tills PR #71 har separat godkännande av exakt aktuell version, ansluten adminpublicering och publik HTTP-/innehållskontroll.
+- Bevarade portföljspår: Palantir/offentlig makt; AI-infrastruktur; Synkronicitetsprotokollet; Sofia/Serdica; strategiska råvaror/Urbergsskölden; NVIDIA/finans; Libanon; kyrkserien; Fennoskandien; Skaga; Storsjö kapell/Cladonia; Frölunda; Cypern; Varna/Svarta havet; ODJURET UR DJUPET; Böckernas väg till Athos; Från skrift till storebror; Religion, Folket och Tradition.
+- Nästa sidospår enligt rotation: Sofia/Serdica. Detta ändrar inte huvudartikelordningen.
+- Senaste Render-notering i denna Draft-gren (20 december 08:38): Postgres-resursen `folktribunalen-editorial-db` listas som available/not_suspended men relationen till tidigare databas är okänd; ingen schema-, innehålls-, migrerings- eller anslutningskontroll har gjorts och IP-allowlist är tom. Frontend/backend listas not_suspended. Publik startsida, AI-route och backend health gav DNS-fel/HTTP 000 i senaste dokumenterade kontrollen. Ingen ny Render- eller HTTP-kontroll har gjorts i denna desk-körning.
+- Hermes: ingen tjänst med det namnet finns i senast inventerade Railway-produktion; extern/separat drift är okänd.
+- Återkommande hyllning kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ och https://www.nationallibrary.bg/levski/. Inga Levski-citat utan kontroll mot originaltext.
+- Ingen merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering. Samtliga berörda PR:er ska förbli Draft.
