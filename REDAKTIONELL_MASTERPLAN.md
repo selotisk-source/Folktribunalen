@@ -1,3 +1,33 @@
+# Arbetskontroll – 20 december 2026, 22:00 EET
+
+**Denna uppdatering gäller enbart PR #73:s Draft-gren. `main` är oförändrad.**
+
+## Aktuell versions- och publiceringskontroll
+
+- **Aktiv huvudartikel:** PR #71 – Europas AI-infrastruktur. Efter dagens faktakontroll är aktuell head `98d8745890cd000430db212a88da405a14ed1c2e`; PR är Open / Draft, inte mergad, 97 commits och 11 ändrade filer. GitHub anger `mergeable=false`; jämförelsen visar att grenen ligger en commit bakom `main`. Ingen synk/rebase har gjorts.
+- **Godkännande:** det tidigare versionsbundna ”Go” gäller endast `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Det omfattar inte aktuell head. PR #71 förblir Draft.
+- **Dagens artikeluppdatering:** en daterad lägesnot 20 december har lagts till om EuroHPC:s upphandlingsstatus, EU:s avslutade konsultation om datacenterstandarder och Lombardiets L.R. 34/2026. Exakta bestämmelser i artikel 9 hålls öppna tills den officiella promulguerade BURL-texten jämförts rad för rad.
+- **PR #73:** dokumentationsgrenen var före denna uppdatering Open / Draft, 184 commits och 30 ändrade filer; 184 före och 1 bakom `main`, GitHub `mergeable=true`. Denna arbetskontroll och tekniska evidensnot läggs endast i Draft-grenen.
+
+## Render och publik åtkomst – direktkontrollerat 20 december
+
+- Statisk tjänst `folktribunalen`: ej suspenderad, auto-deploy från `main`; senaste Live-deploy är 16 november 2026, commit `a43f1579058824a36ccad6245d4616551505431e`. AI-infrastrukturdeployen från 16 november är deaktiverad.
+- Redaktionell backend `folktribunalen-editorial`: ej suspenderad, auto-deploy från `main`; senaste Live-deploy är 4 november 2026, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Render Postgres-listningen i My Workspace returnerade **No Postgres instances found**. Den tidigare dokumenterade databasen gav 404 vid ID-hämtning. Statusen är därför inte längre styrkt som ”suspended by billing”; det går inte att avgöra om den tagits bort, flyttats eller om ID:t är inaktuellt. Ingen databas har skapats eller ändrats.
+- Curl 20 december mot publik startsida, AI-artikelns route och backend `/api/health` gav DNS-fel, exit 6 / HTTP 000. Ingen HTTP-status eller LIVE-innehållskontroll.
+- Källkodsgranskningen visar hårdkodade publika artikeldata i `src/app.js`, en kort-/slug-mismatch för AI-infrastrukturartikeln, relativ `/api`-åtkomst från admin-klienten och avsaknad av bindning mellan publicerad artikel och exakt godkänd GitHub-commit. Full teknisk not: `editorial/evidence-notes/2026-12-20-publishing-path-audit.md`.
+
+## Nästa tekniska åtgärder
+
+1. Fastställ om Postgres finns kvar under annat ID eller om den måste återskapas; klargör eventuell dataförlust och kostnad innan ny databas skapas.
+2. Åtgärda DNS-/domänåtkomst och testa HTTP/API på nytt.
+3. Bygg om admin/publiceringskedjan så att hela artikeltexten och källorna importeras och publicerad version binds till exakt godkänd commit.
+4. Rätta frontendens artikelkort/slug först efter separat godkännande av relevant ändring.
+
+**Ingen merge, rebase/synk, deploy, databasändring, frontendändring eller LIVE-publicering har gjorts. PR #71 och #73 förblir Draft.**
+
+---
+
 # Arbetskontroll – 19 december 2026, 08:52 EET
 
 **Denna uppdatering gäller enbart Draft-grenen för PR #73. `main` är oförändrad.**
