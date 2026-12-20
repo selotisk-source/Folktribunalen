@@ -971,3 +971,21 @@ Consiglio regionale della Lombardias officiella webbplats listar **Legge Regiona
 **Bildförslag:** schematisk karta över europeiska AI-datacenter- och elnätsprojekt med tydlig skillnad mellan befintlig drift, planerad kapacitet och upphandlings-/projektstatus. Ingen AI-genererad bild får framställas som dokumentärt foto.
 
 **Status:** Utkast. Faktakontroll uppdaterad 19 december 2026. Ingen publicering eller artikelgodkännande.
+
+
+## Redaktionell lägesnot – 20 december 2026
+
+### EuroHPC AI Gigafactories
+EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är fortsatt markerad **Open**. Lot 2:s anbudsfrist är **30 december 2026 kl. 17.00, lokal tid i Luxemburg**; Lot 1:s anbudsfrist är **4 februari 2027 kl. 17.00, lokal tid i Luxemburg**. Lot 2:s frågefrist passerade den 9 december. Den kontrollerade utlysningssidan visar inget tilldelningsbeslut eller någon vinnare. En öppen utlysning och en kommande frist visar inte att ett visst konsortium har lämnat anbud eller valts ut. (Primärkälla: [EuroHPC JU – officiell utlysning](https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en), kontrollerad 20 december 2026.)
+
+### EU:s datacenterstandarder
+Kommissionens konsultation om minimiprestandastandarder för datacenter avslutades den 14 december 2026. Kommissionen anger ett planerat lagstiftningsförslag under andra kvartalet 2027. Avslutad konsultation är inte detsamma som antagna eller gällande minimikrav. Något antal inkomna svar eller någon resultatsammanställning har inte verifierats i det kontrollerade primärmaterialet. (Primärkälla: [Europeiska kommissionen – DG Energy](https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en).)
+
+### Lombardiet – regional lag nr 34/2026
+Consiglio regionale della Lombardia listar **Legge Regionale 14 dicembre 2026, n. 34**, ”Seconda legge di revisione normativa ordinamentale 2026”. ANCE Lombardia uppger att lagen publicerades i BURL Supplement n. 51 den 16 december 2026 och att artikel 9 ändrar L.R. 11/2026 om datacenter. Dessa uppgifter ska hållas isär: lagens existens är listad av regionfullmäktiget; BURL-datumet är här sekundärt bekräftat. Den fullständiga officiella promulguerade BURL-texten har ännu inte hämtats och jämförts rad för rad. PDL 219 är ett lagstiftningsunderlag, inte slutlig lagtext, och dess formuleringar ska inte återges som definitiva skyldigheter, undantag eller övergångsregler innan jämförelsen är klar. (Källor: [Consiglio regionale della Lombardia](https://www.consiglio.regione.lombardia.it/); [ANCE Lombardia, 17 december 2026](https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/).)
+
+**Faktastatus 20 december:** EuroHPC:s status och anbudsfrister samt konsultationens period och planerade lagstiftningsförslag stöds av officiella primärkällor. L.R. 34/2026:s existens stöds av regionfullmäktigets officiella laglista; publiceringsdatumet stöds här av ANCE Lombardia. Detaljerna i artikel 9 är inte slutligt kontrollerade mot den promulguerade fulltexten.
+
+**Öppna frågor:** hämta och jämför den officiella BURL-fulltexten; kontrollera eventuella EuroHPC Q&A-/portaluppdateringar och om tilldelningsbeslut publiceras; följ publiceringen av konsultationsresultat. Denna lägesnot ändrar inte artikelns skillnad mellan planerad kapacitet, nätanslutning, faktisk drift, anbud, urval och kontraktstilldelning.
+
+**Status:** komplett redaktionellt utkast / Draft. Denna uppdatering kräver separat versionsbundet chefredaktörsgodkännande. Ingen publicering.
