@@ -1,3 +1,19 @@
+# Arbetskontroll – 20 december 2026, 08:38 EET – Render DB-status kompletterad
+
+**Denna notering gäller endast PR #73:s Draft-gren. `main` är oförändrad.**
+
+- Render-workspace `My Workspace` har nu en Postgres-resurs i listningen: `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`, region Frankfurt, PostgreSQL 18, plan Free, status `available`, `not_suspended`, skapad 20 december 2026 01:44:54 UTC och registrerad utgång 19 januari 2027 01:44:54 UTC.
+- Denna resurs är ny i dagens listning och dess relation till den tidigare saknade databasen är inte fastställd. Ingen uppgift om schema, innehåll, migrering eller återställd data är verifierad. `ipAllowList=[]`; ingen extern databasanslutning eller SQL-kontroll har gjorts. Skapa inte ytterligare databas och gör inga ändringar innan resursens innehåll/ägarskap och eventuell datamigrering klarlagts.
+- Frontend `folktribunalen` och backend `folktribunalen-editorial` listas `not_suspended`, båda auto-deploy från `main`. Publik startsida och backend `/api/health` gick inte att öppna via webbkällkontrollen; ingen HTTP-status erhölls.
+- PR #71 aktuell head vid kontroll: `98d8745890cd000430db212a88da405a14ed1c2e`, Open / Draft, 97 commits, 11 filer, mergeable=true; review submissions 0, review threads 0. Äldre Go gäller endast `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`.
+- PR #73 före denna notering: `e168f861b93b778b63f80ae6078e3b13dcf930da`, Open / Draft, mergeable=true.
+- PR #84: `c7a2c1e39153bc9deefd9beb03c14fb08f5f663e`, Open / Draft. PR #91: `bcb1d1fca30b3e43adfc656969d706cb7acaf962`, Open / Draft.
+- Aktuella öppna PR-listningen returnerade 77 poster; 0 poster saknade `draft=true`. Detta är listningens resultat, inte ett fullständigt historiskt påstående om alla PR:er.
+
+**Ingen merge, rebase/synk, deploy, databasändring, schemaändring, frontendändring eller LIVE-publicering.**
+
+---
+
 # Arbetskontroll – 20 december 2026, 08:38 EET
 
 **Denna korrigering gäller endast PR #73:s Draft-gren. `main` är oförändrad.**
