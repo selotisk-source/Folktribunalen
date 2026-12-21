@@ -2741,3 +2741,16 @@ Denna kontroll gäller endast Draft-grenar. main är oförändrad.
 - Nästa sidospår i rotationen är Sofia/Serdica. Huvudartikelordningen är oförändrad: PR #71 aktiv, PR #38 nästa men parkerad.
 
 Ingen PR har konverterats till Ready for review. Ingen merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering har genomförts.
+
+
+## Daily Desk – 21 december 2026, 08:08 EET
+
+- Aktiv huvudartikel är fortsatt PR #71, Europas AI-infrastruktur. PR #71 har 0 review submissions och 0 inline review threads i dagens kontroll; inget aktuellt versionsbundet godkännande finns.
+- Ny evidensnot i `editorial/evidence/2026-12-21-svk-grid-and-eurohpc.md`: Svenska kraftnäts beslut gäller vissa besked och väsentliga avtalsändringar för enskilda elanvändare på minst 50 MW till 30 juni 2027; pågående utredningar fortsätter, signerade avtal påverkas inte och undantag kan gälla vid geografiskt matchad ny elproduktion. Den tidigare svepande formuleringen om pausade datacenteranslutningar ska korrigeras.
+- EuroHPC:s officiella AI-gigafabrikupphandling är fortfarande Open: Lot 2 30 december 2026 kl. 17.00 CET, Lot 1 4 februari 2027 kl. 17.00 CET. Ingen tilldelning har identifierats.
+- Aktuella nyhetssignaler: två separata fartygsträffar i Hormuz rapporterade av Reuters 20 december, samtidigt som en JMIC-baserad rapport redovisar inget bekräftat angrepp i sin föregående 72-timmarsperiod; incidenttider och originalnotiser behöver försonas. Kongressens demokratiska majoritet tillträder 3 januari 2027; senaten avslutade 2026 utan NDAA. Palantirs Q3 2026 SEC-release anger 2,313 md USD i intäkter (+96 % år/år). Svenska Gripen-insatsen över Polen är bekräftad av Försvarsmakten 20 november och är inte ny idag.
+- Render DB är fortsatt available/not_suspended men har tom IP-allowlist. Read-only SELECT 1 blockeras; Render anger tre IP-adresser som måste läggas till manuellt. Ingen allowlist- eller DB-ändring har gjorts. Backendtjänsten är not_suspended; offentlig frontend och backend health-route är inte tillgängliga via webbkällkontroll, HTTP-status ej fastställd.
+- PR #71 och PR #73 hålls Draft. Ingen merge, deploy, DB-/frontendändring eller LIVE-publicering. Nästa huvudartikel PR #38 förblir parkerad tills artikel 2 är uttryckligen godkänd, publicerad via admin och LIVE-kontrollerad.
+- Portföljspåren och separata serier är oförändrade; rotationen fortsätter utan att starta en andra aktiv huvudartikel. Hyllningen till Gutenberg, Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski kvarstår.
+
+**Teknisk kontroll 21 december 2026, 08:08 EET:** Postgres ID `dpg-dcjj65l6e07s73d630eg-a`, service `srv-dblq2r0n74is73cchqh0`. DB-anslutning blockerad av tom allowlist. Ingen anslutningsändring har gjorts.
