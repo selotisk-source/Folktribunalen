@@ -1,3 +1,33 @@
+# Arbetskontroll – 21 december 2026, 02:39 EET – PR #71 uppdaterad, Draft-spärr kvar
+
+**Denna kontroll och dagens redaktionella ändringar ligger endast i PR #73:s Draft-gren och PR #71:s Draft-gren. `main` är oförändrad.**
+
+## Aktiv huvudartikel
+- **Huvudspår 2 – Europas AI-infrastruktur** är fortfarande den enda aktiva huvudartikeln. PR #71 är Open / Draft, inte mergad. Den 21 december uppdaterades den befintliga kompletta artikeltexten med ny daterad källnot om EuroHPC, den avslutade EU-konsultationen och Lombardiets rättsläge. Artikeltextcommit: `e5997a3f8531d272d058d32f0ef8bc8bb19bd05a`; artikelblob: `a089ba7085737256dfd9a5209eabd2e8a0a3a816`. Efter uppdateringen ska PR-head kontrolleras på nytt innan status rapporteras.
+- Versionsbundet ”Go” finns endast för äldre commit `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`. Det godkännandet gäller inte artikelns aktuella eller senare versioner. PR #71 har inga review submissions eller inline review threads i den senaste kommentarshämtningen. Ingen separat godkännandehandling för aktuell version.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad. Ingen ny huvudartikel startas före separat godkännande av exakt aktuell PR #71-head, publicering via ansluten adminväg och faktisk LIVE-kontroll av HTTP-status, korrekt rubrik, ingress och fulltext.
+
+## Källkontroll 21 december
+- **EuroHPC:** officiell utlysning EUROHPC-2026-CEI-AIGF-01 fortsatt Open. Lot 2 anbudsfrist 30 december 2026 kl. 17.00 (Luxemburg); Lot 1 4 februari 2027 kl. 17.00. Frågefristerna: Lot 2 9 december (passerad), Lot 1 27 januari 2027. Ingen vinnare/tilldelning anges. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en . Oberoende: Agence Europe 27 november 2026: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december .
+- **EU:s datacenterstandarder:** DG Energy anger att konsultationen/call for evidence hölls 21 september–14 december 2026 och att ett lagstiftningsförslag planeras till Q2 2027. Konsultationen är stängd; inga bindande minimiprestandakrav har därmed antagits. Primärkälla: https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en .
+- **Lombardiet:** ANCI Lombardia cirkulär 692/26 (3 december) säger att organisationen då ännu inte fått texten till ändringarna som fullmäktige godkänt 30 november. ANSA 30 november rapporterade bland annat 60-procentskrav för förnybar energi; ANCE Lombardia publicerade 17 december en mer detaljerad sekundär tolkning. Ingen promulguerad fulltext för ändringslagen i BURL har identifierats i denna körning. Slutlig lydelse, beräkningsbas, övergångsregler och ikraftträdande förblir öppna rättskällefrågor. Källor: https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/ ; https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html ; https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/ .
+- **Återkommande hyllning – Vasil Levski:** museets dokumentarvssida anger färre än 200 bevarade dokument skrivna eller undertecknade av Levski 1856–början av 1873, cirka 100 egenhändigt skrivna brev, en fickanteckningsbok med saknade sidor och ett handskrivet utkast till regelverk/program för befrielserörelsen. Nationalbibliotekets digitala projekt anger Vasil Ivanov Kunchev (1837–1873) och tillhandahåller avlästa texter samt skannade versioner av anteckningsboken. Detta stöder dokumenthistoriska påståenden; hyllning och tolkning ska märkas separat. Inga citat tillskrivs utan kontroll mot originaltext. Källor: https://vlevskimuseum-bg.org/en/documentary-heritage/ ; https://www.nationallibrary.bg/levski/ ; direkt digital vy/nedladdning: https://www.nationallibrary.bg/levski/indexmobile.html .
+- **IMO regional bevakning:** den officiella listan anger 171 bekräftade incidenter och 27 bekräftade dödsfall bland sjöfolk per 17 december 2026. Geografin omfattar Hormuz och det bredare Mellanösternområdet; inte samtliga incidenter har inträffat i själva sundet. Källa: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx . Detta är sidospårsbevakning, inte skäl att ändra huvudartikelordningen.
+
+## Render, databas och publik route – direktkontrollerat 21 december
+- Frontend `folktribunalen` (`srv-dblpumgm7kps73bv55e0`) och backend `folktribunalen-editorial` (`srv-dblq2r0n74is73cchqh0`) listas `not_suspended`, båda auto-deploy från `main`.
+- Senaste frontend Live-deploy: 16 november 2026, commit `a43f1579058824a36ccad6245d4616551505431e` (“Set Meta Ofcom as current lead story”). AI-infrastrukturdeployen från 16 november är deaktiverad. Backendens senaste Live-deploy: 4 november 2026, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Render Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`, är `available`, `not_suspended`, PostgreSQL 18, Frankfurt, Free-plan, med registrerat utgångsdatum 19 januari 2027. `ipAllowList=[]`; en read-only SQL-anslutning blockeras därför. Ingen allowliständring, schemaändring, migrering eller skrivning har gjorts. Backendens databasvariabler har inte ändrats.
+- Direkt curl 21 december mot startsida, AI-route och backend `/api/health` gav DNS-fel `Could not resolve host`, exit 6; ingen HTTP-status. Ingen publik LIVE-kontroll.
+- Den tekniska publiceringsrevisionen från 20 december gäller fortsatt: statiska hårdkodade artikeldata, kort-/slug-mismatch, adminens relativa `/api`-anrop och ingen verifierad koppling mellan exakt godkänd GitHub-commit och publicerad artikel. Inga frontend- eller backendändringar har gjorts.
+
+## Åtgärder denna körning
+- PR #71:s befintliga artikelutkast uppdaterades; ingen separat huvudartikel skapades.
+- PR #71 och PR #73 hålls Open / Draft. Ingen review-statusändring, merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+- Fullständig arbetsnot och evidensnot sparas i denna Draft-gren. `main` förblir oförändrad.
+
+---
+
 # Arbetskontroll – 20 december 2026, 08:38 EET – Render DB-status kompletterad
 
 **Denna notering gäller endast PR #73:s Draft-gren. `main` är oförändrad.**
