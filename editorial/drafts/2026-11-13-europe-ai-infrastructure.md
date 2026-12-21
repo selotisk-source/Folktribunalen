@@ -989,3 +989,23 @@ Consiglio regionale della Lombardia listar **Legge Regionale 14 dicembre 2026, n
 **Öppna frågor:** hämta och jämför den officiella BURL-fulltexten; kontrollera eventuella EuroHPC Q&A-/portaluppdateringar och om tilldelningsbeslut publiceras; följ publiceringen av konsultationsresultat. Denna lägesnot ändrar inte artikelns skillnad mellan planerad kapacitet, nätanslutning, faktisk drift, anbud, urval och kontraktstilldelning.
 
 **Status:** komplett redaktionellt utkast / Draft. Denna uppdatering kräver separat versionsbundet chefredaktörsgodkännande. Ingen publicering.
+
+
+## Redaktionell lägesnot – 21 december 2026
+
+EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är fortfarande markerad **Open**. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 (Europe/Luxembourg); Lot 1:s anbudsfrist är 4 februari 2027 kl. 17.00. Frågefristerna har passerat för Lot 2 (9 december) men inte för Lot 1 (27 januari). Den officiella sidan visar ingen tilldelning eller vinnare. Att utlysningen är öppen är inte belägg för att ett visst konsortium har lämnat anbud. (EuroHPC JU, kontrollerad 21 december 2026; oberoende rapportering: Agence Europe, 27 november 2026.)
+
+EU-kommissionens konsultation om minimiprestandastandarder för datacenter stängde den 14 december 2026. Kommissionens aktuella temasida anger fortsatt att ett lagstiftningsförslag planeras till andra kvartalet 2027. Konsultationen är avslutad, men det betyder inte att ett bindande minimikrav har antagits; förslagets innehåll och slutliga tidplan är ännu inte fastställda. (Europeiska kommissionen, DG Energy, temasida och lanseringsmeddelande, kontrollerade 21 december 2026.)
+
+**Lombardiet – rättslig status:** Regionfullmäktige godkände den 30 november ändringar i L.R. 3 juni 2026 nr 11 genom den andra lagen om normativ översyn 2026. ANCI Lombardia uppgav den 3 december att organisationen ännu inte hade fått den antagna ändringstexten. ANSA rapporterade samma dag som beslutet bland annat ett krav om minst 60 procent förnybar energi för nya datacenter. ANCE Lombardia publicerade den 17 december en mer detaljerad sekundär genomgång av den antagna reformens innehåll. I denna kontroll har däremot ingen promulguerad fulltext i BURL för ändringslagen identifierats. Därför återges 60-procentskravet och övriga ändringar som rapporterade sakuppgifter, inte som en slutligt verifierad juridisk tolkning. Exakt lydelse, beräkningsbas, övergångsregler och ikraftträdande ska kontrolleras mot BURL innan artikeln drar rättsliga slutsatser.
+
+**Källor till denna uppdatering**
+- Primär: EuroHPC JU, upphandling EUROHPC-2026-CEI-AIGF-01: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Oberoende: Agence Europe, 27 november 2026: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+- Primär: Europeiska kommissionen, DG Energy, 21 september 2026: https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en
+- Primär/aktuell temasida: Europeiska kommissionen, Energy performance of data centres: https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+- Oberoende: ANSA, 30 november 2026: https://www.ansa.it/lombardia/notizie/consiglio_lombardia/2026/11/30/in-consiglio-regionale-ok-a-modifiche-legge-lombardia-sui-data-center_da037291-0d80-4e7e-8202-1f10b29cbdab.html
+- Institutionell parts-/kommunuppgift: ANCI Lombardia, cirkulär 692/26, 3 december 2026: https://anci.lombardia.it/dettaglio-circolari/20261231032-legge-regionale-3-giugno-2026-n-11-sui-centri-dati-%E2%80%93-modifiche-approvate-dal-consiglio-regionale-iniziative-di-anci-lombardia/
+- Oberoende branschorganisation: ANCE Lombardia, 17 december 2026: https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/
+
+**Faktastatus:** EuroHPC:s utlysningsstatus och frister samt kommissionens konsultationsdatum/förslagsplan är primärkällebelagda. Lombardiets fullmäktigebeslut och rapporterade innehåll har sekundär/institutionell dokumentation, men den promulguerade ändringslagens fulltext och ikraftträdande är fortfarande en öppen rättskällefråga. Denna not är en uppdatering av det befintliga utkastet, inte ett godkännande eller publiceringsbeslut.
