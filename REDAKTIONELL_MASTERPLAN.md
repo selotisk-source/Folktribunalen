@@ -1,3 +1,41 @@
+## Aktuell arbetskontroll – 23 december 2026, 03:12 EET
+
+### Aktiv huvudartikel
+
+**Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel. PR #71 är Open / Draft och inte mergad. Den 23 december har artikelutkastet kompletterats med primärkällebelagt svenskt deltagande i EuroHPC: riksdagsbeslut 21 oktober 2026 (2026/27:FiU12), ett ekonomiskt åtagande på upp till 50 miljoner euro under fem år och regeringens besked 22 oktober om Skatteverkets befogenhet att ingå avtalet. Regeringens besked beskriver en svensk nod kopplad till AI-gigafabrik i Finland; fysisk plats, operatör, installerad effekt och faktisk driftsättning är inte fastställda i dessa källor.
+
+- PR #71:s nya artikelcommit: `c5ff88e5396e2832b3fca65c332ae3b586430d72`. Denna version saknar separat chefredaktörsgodkännande och ska förbli Draft.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad tills PR #71 har separat versionsbundet chefredaktörsgodkännande, gått via ansluten adminväg och den publika route:n har kontrollerats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+- PR #71 före dagens uppdatering var Open / Draft, inte mergad, mergeable=true, head `eb66f9b92709079bf64c4270b0da25f5ae47ce21`; efter uppdateringen är aktuell head `c5ff88e5396e2832b3fca65c332ae3b586430d72`, Open / Draft, inte mergad, mergeable=true. Review submissions: 0.
+
+### Render-status 23 december
+
+- Statisk frontend `folktribunalen`: `not_suspended`, auto-deploy från `main`; senaste Live-deploy vid kontrollen är 16 november 2026, commit `a43f1579058824a36ccad6245d4616551505431e` (Meta/Ofcom som lead story). AI-infrastrukturdeploymenten `0df0bf37902287b6bab130d727ec1b862a7bb262` är `deactivated`.
+- Redaktionell backend `folktribunalen-editorial`: `not_suspended`, auto-deploy från `main`; senaste Live-deploy är 4 november 2026, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Ny Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`, har status `available`, Free, Frankfurt, PostgreSQL 18, utgångsdatum 19 januari 2027 och tom `ipAllowList`. Ingen anslutnings-, miljövariabel-, schema- eller databasändring har gjorts.
+- Frontend och backend har inte verifierad integration med den nya databasen. Ingen admin-/DB-publiceringskedja har testats end-to-end.
+
+### Publik route
+
+Direkt curl 23 december mot startsida, AI-artikelroute och backend health gav DNS-fel, exit 6 och HTTP 000 för samtliga. Webbkällans direkta öppning misslyckades också. Ingen faktisk LIVE-status, HTTP-status eller sidtext är fastställd. Render-tjänsternas `not_suspended`-status är inte bevis på fungerande publika routes.
+
+### Källkontroll 23 december
+
+- Sveriges riksdag, beslut 21 oktober 2026, betänkande 2026/27:FiU12: https://www.riksdagen.se/sv/webb-tv/video/beslut/teckensprakstolkat-beslut-regeringen-ska-kunna_hec5xgwhndewgocucazbtt/
+- Regeringen, 22 oktober 2026, Skatteverkets befogenhet och svensk nod kopplad till AI-gigafabrik i Finland: https://www.regeringen.se/pressmeddelanden/2026/10/nasta-steg-i-satsningen-pa-europeiska-ai-gigafabriker
+- EuroHPC JU, upphandling EUROHPC-2026-CEI-AIGF-01: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- DataCenterSweden, 26 oktober 2026, oberoende komplettering om oklar plats/operatör/effekt för svensk nod: https://www.datacentersweden.se/sv/news/riksdagen-eurohpc-ai-gigafactories-2026-10/
+
+### Övriga redaktionella spår
+
+Huvudspår 1 är tidigare publicerat men separat uppdateringsarbete får inte gå före avslut av spår 2. Huvudspår 3 – Synkronicitetsprotokollet – är parkerat. Huvudspår 4–9 och serierna ODJURET UR DJUPET, Skaga kapell, Religion, Folket och Tradition samt övriga researchbankar fortsätter som källinsamling/evidensnoteringar, inte parallella huvudartiklar. Den fastställda ordningen ändras inte.
+
+### Beslut och spärr
+
+PR #71 och PR #73 ska hållas i Draft. Inget separat chefredaktörsgodkännande för den nya PR #71-versionen har registrerats. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts i artikelkedjan. Nästa huvudartikel får inte startas före godkänd publicering via ansluten adminväg och faktisk LIVE-kontroll av artikel 2.
+
+---
+
 ## Aktuell arbetskontroll – 22 december 2026, 03:15 EET
 
 # Evidensnot – 22 december 2026 – AI-infrastruktur och publiceringsstatus
