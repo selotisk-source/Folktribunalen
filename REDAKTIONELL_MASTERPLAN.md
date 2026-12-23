@@ -2853,3 +2853,32 @@ Ingen PR har konverterats till Ready for review. Ingen merge, rebase/synk, cherr
 - Återkommande hyllning kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski. Levski-materialet ska fortsatt grundas på National Museum Vasil Levski och Bulgariens nationalbibliotek, utan obekräftade citat.
 
 **Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering. Alla artikel-PR:er förblir Draft.**
+
+
+## Aktuell arbetskontroll – 23 december 2026, 08:10 EET
+
+### Huvudartikel 2 – ny research
+
+- Danmark: Ritzau rapporterade 22 december att nationella datacenter-riktlinjer försenas till början/mitten av januari 2027. Lolland kommun har enligt rapporteringen lagt ett stort projekt nära Rødby på is tills riktlinjerna kommer. Detta är inte ett nationellt moratorium. Folketingets B 39 är förstabehandlat och hänvisat till utskott, inte antaget som lag: https://www.ft.dk/samling/20261/beslutningsforslag/b39/beh1/forhandling.htm . Sekundärkällor: https://cphpost.dk/2026-12-22/news/round-up/greenland-gains-access-to-new-financing-opportunities-under-deal-with-eu-investment-bank/ ; https://haberintelifi.aa.com.tr/en/europe/denmark-delays-data-center-strategy-amid-power-grid-concerns/4167434 .
+- USA: S.6088 / Export Controls Modernization Act passerade representanthuset 331–0 den 21 december efter senatens enhälliga godkännande. Reuters 22 december rapporterar att president Trump ännu inte lovat underteckna; beskrev läget som ”we’ll see”. Vid denna kontroll är den kongressantagen men inväntar presidentens beslut; beskriv den inte som gällande lag. Reuters: https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chip-export-control-bill-2026-12-22/ ; AP: https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7 .
+- Palantir: senaste identifierade bolags-/SEC-källa är Q3 2026, publicerad 2 november; ingen ny kvartalsrapport har identifierats. Q4-guidance är prognos, inte utfall: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm .
+- Gripen: Försvarsmaktens senaste identifierade officiella bekräftelse gäller insatsen över Polen 20 november; ingen ny insats daterad 23 december identifierad: https://www.forsvarsmakten.se/en/contact/press-and-media/swedish-jas-gripen-in-allied-air-defence-oper/ .
+- Hormuz: aktuella AIS-trackerdata visar kraftigt reducerad synlig kommersiell trafik, men är inte officiell totalräkning och missar fartyg utan AIS. Ska trianguleras mot IMO/UKMTO/JMIC innan siffra används. https://hormuz.now/traffic/2026-12 .
+
+### GitHub och publiceringsspärr
+
+- PR #71, huvudartikel 2: Open / Draft, inte mergad. Head före denna komplettering c5ff88e5396e2832b3fca65c332ae3b586430d72, 100 commits, 11 filer, mergeable=true. Review submissions 0; inline review threads 0. Denna uppdatering ska ligga kvar i befintlig Draft-branch editorial/europe-ai-infrastructure-review-2026-11-17 och kräver nytt versionsbundet chefredaktörsgodkännande.
+- PR #73, masterplan: Open / Draft, inte mergad. Dagens statusnotering förs in enbart i branch editorial/masterplan-status-2026-11-18-draft-gate.
+- Ingen merge, cherry-pick till main, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+### Render / publicering
+
+- Frontend folktribunalen och backend folktribunalen-editorial är not_suspended, auto-deploy från main. Detta bekräftar inte publik åtkomst eller att publiceringskedjan fungerar.
+- Postgres folktribunalen-editorial-db är available, men ipAllowList är tom; ingen SQL-anslutning eller schema-/databasändring har genomförts.
+- Den senaste dokumenterade curl-kontrollen i masterplanen (03:12 EET) gav DNS-fel, exit 6 och HTTP 000 för startsida, artikelroute och backend health. Dagens körning har inte etablerat en ny faktisk HTTP-status. Ingen LIVE-kontroll av artikelinnehåll.
+
+### Övriga spår och ordning
+
+Huvudspår 2 är fortsatt enda aktiva huvudartikel. Spår 3–9 samt separata projekt förblir i research/evidensläge; ingen ny huvudartikel startas innan spår 2 har separat versionsbundet godkännande, publicerats via adminvägen och LIVE-kontrollerats. Storsjö kapell i Härjedalen ska hållas åtskilt från Storsjön vid Östersund/Frösön. Symboliska paralleller i ODJURET UR DJUPET får inte framställas som belagd historisk påverkan.
+
+**Status:** Dagens researchnotering dokumenterad. Artikel- och masterplan-PR förblir Draft. Ingen publicering.
