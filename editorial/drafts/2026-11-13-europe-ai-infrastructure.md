@@ -1034,3 +1034,28 @@ Den officiella EuroHPC-sidan är vid denna kontroll fortfarande markerad **Open*
 **Faktastatus:** Riksdagsbeslutet och regeringens befogenhetsbesked är primärkällebelagda. Kapacitet, fysisk plats, operatör och faktisk driftsättning av den svenska noden är inte fastställda i dessa källor. EuroHPC:s upphandlingsstatus och frister ska hållas åtskilda från Sveriges nationella finansieringsbeslut.
 
 **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell commit saknas. Ingen publicering.
+
+
+## Redaktionell lägesnot – 23 december 2026, 08:10 EET
+
+### Danmark skjuter upp nationella datacenter-riktlinjer
+
+Ritzau rapporterade den 22 december att Danmarks nationella riktlinjer för datacenter kan dröja till mitten av januari 2027. Enligt rapporteringen hade Lolland kommun redan den 17 december lagt planerna på ett större datacenter nära Rødby på is i väntan på riktlinjerna; kommunens planerade studieresa till London har skjutits upp. Anadolu Agency återger samma dag energiministerns besked att den nationella handlingsplanen nu väntas i början av 2027. Detta är en politisk tidsplansförskjutning och ett kommunalt planeringsbeslut – inte ett nationellt förbud mot datacenter.
+
+**Primär/official kontrollpunkt:** Danmarks Folketing visar B 39 om ett tillfälligt stopp som förstabehandlat den 19 november 2026 och hänvisat till utskott; förslaget är inte i sig gällande moratorium. https://www.ft.dk/samling/20261/beslutningsforslag/b39/beh1/forhandling.htm
+
+**Oberoende/nyhetskällor:** Ritzau via Copenhagen Post, 22 december 2026: https://cphpost.dk/2026-12-22/news/round-up/greenland-gains-access-to-new-financing-opportunities-under-deal-with-eu-investment-bank/ ; Anadolu Agency, 22 december 2026: https://haberintelifi.aa.com.tr/en/europe/denmark-delays-data-center-strategy-amid-power-grid-concerns/4167434
+
+### Amerikansk exportkontroll – ny direkt påverkan på AI-chipkedjan
+
+Den amerikanska kongressen har antagit S.6088 / Export Controls Modernization Act. Representanthuset godkände paketet 331–0 den 21 december; senaten hade tidigare godkänt det enhälligt. Reuters rapporterade den 22 december att president Donald Trump ännu inte lovat att underteckna lagen och sade ”we’ll see” när han fick frågan. Vid denna kontroll ska åtgärden därför beskrivas som kongressantagen och väntande på presidentens beslut – inte som redan gällande lag. Associated Press beskriver bland annat krav på spårbarhet/säkerhetsåtgärder för vissa chiptransporter och skärpta exportkontroller.
+
+**Oberoende källor:** Reuters, 22 december 2026: https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chip-export-control-bill-2026-12-22/ ; Associated Press, 22 december 2026: https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7
+
+**Faktakontroll:** Kongressens omröstningar och presidentens avvaktande besked är separata händelser. Undvik att kalla förslaget lag innan underskrift eller annat konstitutionellt ikraftträdande har bekräftats. Koppla inte marknadsrörelser i Nvidia/AMD direkt till en enda orsak utan separat marknadsanalys.
+
+### Redaktionell konsekvens
+
+Dessa uppgifter stärker artikelns huvudfråga om vem som kontrollerar el, mark, tillstånd och beräkningskapacitet. De ska inte blandas ihop med EuroHPC:s öppna upphandling eller med Sveriges separata ekonomiska åtagande. EuroHPC:s officiella utlysning kontrolleras fortsatt separat; Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 Luxemburg-tid och Lot 1:s 4 februari 2027 kl. 17.00.
+
+**Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; aktuell commit kräver separat versionsbundet chefredaktörsgodkännande. Ingen publicering.
