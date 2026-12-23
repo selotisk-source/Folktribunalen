@@ -1010,3 +1010,27 @@ EU-kommissionens konsultation om minimiprestandastandarder för datacenter stän
 - Oberoende branschorganisation: ANCE Lombardia, 17 december 2026: https://lombardia.ance.it/2026/12/17/seconda-legge-regionale-di-revisione-normativa-ordinamentale-2026/
 
 **Faktastatus:** EuroHPC:s utlysningsstatus och frister samt kommissionens konsultationsdatum/förslagsplan är primärkällebelagda. Lombardiets fullmäktigebeslut och rapporterade innehåll har sekundär/institutionell dokumentation, men den promulguerade ändringslagens fulltext och ikraftträdande är fortfarande en öppen rättskällefråga. Denna not är en uppdatering av det befintliga utkastet, inte ett godkännande eller publiceringsbeslut.
+
+
+## Redaktionell lägesnot – 23 december 2026
+
+### Sveriges deltagande i EuroHPC:s AI-gigafabrikupphandling
+
+Sveriges deltagande har gått längre än en politisk avsiktsförklaring. Riksdagen beslutade den 21 oktober 2026 om ändring i statens budget (betänkande 2026/27:FiU12), vilket ger regeringen eller utsedd myndighet rätt att ingå ekonomiska åtaganden för beräkningskraft. Riksdagens beslutsinformation anger ett svenskt åtagande på upp till **50 miljoner euro under fem år**, med möjlighet till ytterligare frivilliga åtaganden. Regeringen meddelade den 22 oktober att Skatteverket fått befogenhet att ingå det gemensamma upphandlingsavtalet med EuroHPC JU. Enligt regeringen ska Sverige stödja en nod i Sverige som knyts till en AI-gigafabrik i Finland genom köp av beräkningskraft.
+
+**Avgränsning:** Detta styrker ett offentligt ekonomiskt åtagande och ett institutionellt deltagande i processen. Det bevisar inte att en svensk fysisk anläggning redan är byggd, driftsatt eller har en viss installerad effekt. Det ska inte heller blandas ihop med EuroHPC:s separata upphandlingslotter eller med ett ännu ej redovisat tilldelningsbeslut.
+
+**Primärkällor:**
+- Sveriges riksdag, beslut 21 oktober 2026, betänkande 2026/27:FiU12: https://www.riksdagen.se/sv/webb-tv/video/beslut/teckensprakstolkat-beslut-regeringen-ska-kunna_hec5xgwhndewgocucazbtt/
+- Regeringen, Finansdepartementet, 22 oktober 2026: https://www.regeringen.se/pressmeddelanden/2026/10/nasta-steg-i-satsningen-pa-europeiska-ai-gigafabriker
+- EuroHPC JU, officiell upphandling EUROHPC-2026-CEI-AIGF-01: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+**Oberoende komplettering:** DataCenterSweden, uppdatering 26 oktober 2026, återger riksdagsbeslutet och regeringens besked men noterar att plats, operatör och effekt för den svenska noden inte anges: https://www.datacentersweden.se/sv/news/riksdagen-eurohpc-ai-gigafactories-2026-10/
+
+### EuroHPC – fortsatt upphandlingsstatus
+
+Den officiella EuroHPC-sidan är vid denna kontroll fortfarande markerad **Open**. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 och Lot 1:s 4 februari 2027 kl. 17.00, Luxemburg-tid. Den kontrollerade sidan visar inte något tilldelningsbeslut. En deadline som ännu inte passerat är inte bevis på att en viss aktör lämnat anbud.
+
+**Faktastatus:** Riksdagsbeslutet och regeringens befogenhetsbesked är primärkällebelagda. Kapacitet, fysisk plats, operatör och faktisk driftsättning av den svenska noden är inte fastställda i dessa källor. EuroHPC:s upphandlingsstatus och frister ska hållas åtskilda från Sveriges nationella finansieringsbeslut.
+
+**Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell commit saknas. Ingen publicering.
