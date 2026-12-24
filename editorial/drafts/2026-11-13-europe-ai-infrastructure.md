@@ -1059,3 +1059,44 @@ Den amerikanska kongressen har antagit S.6088 / Export Controls Modernization Ac
 Dessa uppgifter stärker artikelns huvudfråga om vem som kontrollerar el, mark, tillstånd och beräkningskapacitet. De ska inte blandas ihop med EuroHPC:s öppna upphandling eller med Sveriges separata ekonomiska åtagande. EuroHPC:s officiella utlysning kontrolleras fortsatt separat; Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 Luxemburg-tid och Lot 1:s 4 februari 2027 kl. 17.00.
 
 **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; aktuell commit kräver separat versionsbundet chefredaktörsgodkännande. Ingen publicering.
+
+
+## Redaktionell lägesnot – 24 december 2026
+
+### EuroHPC:s AI-gigafabrikupphandling – läge före Lot 2-fristen
+
+EuroHPC JU:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är vid kontrollen fortfarande markerad **Open**. Lot 2 (storskaliga AI-gigafabriker) har sista anbudsdag **30 december 2026 kl. 17.00, Europe/Luxembourg**. Lot 1 (medelstora AI-gigafabriker) har sista anbudsdag **4 februari 2027 kl. 17.00, Europe/Luxembourg**. EuroHPC:s uppdatering 25 november anger att tidigare utkast och redan inskickade anbud inte kommer att beaktas av tekniska skäl; anbudsgivare måste återskapa och lämna in via de nya länkarna. Den officiella utlysningen visar inget tilldelningsbeslut vid denna kontroll.
+
+**Primärkälla:** EuroHPC JU, officiell upphandling och uppdatering 25 november 2026: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+**Oberoende komplettering:** Agence Europe, 27 november 2026, rapporterar att Lot 2-fristen flyttades till 30 december: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+### AI Gigafactory Northern – avsikt att lämna anbud, inte tilldelning
+
+Nokia meddelade den **16 november 2026** att Nokia, Nscale, Skeleton, Telia och Verda bildat konsortiet AI Gigafactory Northern och avser att lämna anbud i EuroHPC:s upphandling. Enligt Nokias pressmeddelande planeras ett federerat upplägg med platser i Oulu (Finland), Iru (Estland) och Valmiera (Lettland); den svenska platsen anges ännu inte. VTT och KTH beskrivs som forsknings- och innovationspartner, inte som grundande konsortiemedlemmar i den uppräknade fempartsgruppen.
+
+**Källkritisk avgränsning:** Detta är konsortiets egen beskrivning och ett uttryckt anbudsmål. Pressmeddelandet bevisar inte att ett anbud faktiskt lämnats in, att EuroHPC valt konsortiet, att platserna har slutliga tillstånd eller nätanslutningar, eller att anläggningarna är byggda eller i drift. Skriv inte om avsikt till tilldelning eller driftsatt kapacitet.
+
+**Primärkälla/partsuppgift:** Nokia, pressmeddelande 16 november 2026: https://www.nokia.com/newsroom/european-technology-leaders-form-ai-gigafactory-northern-consortium-to-build-trusted-sustainable-ai-infrastructure/
+
+### EU:s minimiprestandastandarder för datacenter
+
+Kommissionens konsultation om minimiprestandastandarder avslutades **14 december 2026**. Kommissionens aktuella temasida anger att ett lagstiftningsförslag fortfarande planeras till **andra kvartalet 2027**. En separat studie om standarderna startade i början av 2026 och löper cirka 24 månader. Konsultationens avslut är inte ett antagande av bindande standarder; några slutliga gränsvärden ska därför inte beskrivas som gällande rätt.
+
+**Primärkällor:**
+- Kommissionens DG ENER, konsultationsmeddelande 21 september 2026: https://energy.ec.europa.eu/news/minimum-performance-standards-data-centres-europe-public-consultation-launched-2026-09-21_en
+- Kommissionens aktuella temasida om datacenters energiprestanda: https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+- Kommissionens studie och offentliga dokument: https://energy.ec.europa.eu/resources/preparatory-studies/minimum-performance-standards-eu-data-centres_en
+
+### Faktakontroll och öppna frågor
+
+- **Fastställt:** EuroHPC:s officiella status är Open och de publicerade frister som anges ovan.
+- **Fastställt som partsuppgift:** Nokia har offentliggjort konsortiets sammansättning, federerade modell och avsikt att lämna anbud.
+- **Inte fastställt:** om AI Gigafactory Northern faktiskt lämnat in ett giltigt anbud.
+- **Inte fastställt:** vilka konsortier som kommer att väljas, slutliga investeringsbelopp, tillstånd, nätanslutningar och faktisk driftsättning per plats.
+- **Fastställt:** EU-konsultationen har avslutats; förslaget är planerat till Q2 2027.
+- **Öppet:** publicering av samrådssammanställning, antal svar och slutligt lagförslag.
+
+**Bildförslag:** karta över de tre namngivna planerade platserna och den ännu obestämda svenska noden, med tydlig märkning "konsortiets plan/avsikt – ej tilldelning eller driftsatt anläggning". Använd inte en renderad anläggningsbild som dokumentär bild av en befintlig byggnad.
+
+**Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell commit saknas. Ingen publicering.
