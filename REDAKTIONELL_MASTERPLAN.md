@@ -2940,3 +2940,38 @@ Ingen PR har konverterats till Ready for review. Ingen merge, rebase/synk, cherr
 Huvudspår 2 är fortsatt enda aktiva huvudartikel. Spår 3–9 samt separata projekt förblir i research/evidensläge; ingen ny huvudartikel startas innan spår 2 har separat versionsbundet godkännande, publicerats via adminvägen och LIVE-kontrollerats. Storsjö kapell i Härjedalen ska hållas åtskilt från Storsjön vid Östersund/Frösön. Symboliska paralleller i ODJURET UR DJUPET får inte framställas som belagd historisk påverkan.
 
 **Status:** Dagens researchnotering dokumenterad. Artikel- och masterplan-PR förblir Draft. Ingen publicering.
+
+
+## Daily Desk – 24 december 2026, 08:49 EET
+
+**Denna notering gäller endast Draft-grenar. main är oförändrad.**
+
+### GitHub – faktisk aktuell metadata
+- PR #71, Europas AI-infrastruktur: Open / Draft / inte mergad; aktuell head `7803560cc7841cd5807f33abe91db30d9ed17ccd`, branch `editorial/europe-ai-infrastructure-review-2026-11-17`, 101 commits och 11 ändrade filer enligt PR-metadata. GitHub rapporterar mergeable=true. Review submissions: 0; inline review threads: 0. PR-titeln anger faktakontrollerad version 24 december 2026. Äldre versionsbundet godkännande gäller inte aktuell head.
+- PR #73, masterplan: Open / Draft / inte mergad; aktuell head `5b93205449578cc61c9023d7a08964fdcbc9f799`. GitHub rapporterar mergeable=false. Review submissions: 0; inline review threads: 0. Ingen konfliktlösning/rebase har utförts.
+- PR #38, Synkronicitetsprotokollet: Open / Draft / inte mergad; head `2bfba56e9cad9e14d80654c6af5c16d15922fa45`; mergeable=true. Fortsatt parkerad.
+- Ingen PR har konverterats till Ready for review. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+### Render – ny kontroll
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: not_suspended, auto-deploy från `main`, URL `https://folktribunalen.onrender.com`.
+- Backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: not_suspended, auto-deploy från `main`, URL `https://folktribunalen-editorial.onrender.com`.
+- Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`: available/not_suspended, PostgreSQL 18, Frankfurt, Free, IP-allowlist tom; expires 19 januari 2027 01:44:54 UTC.
+- Ny read-only SQL-förfrågan `SELECT 1 AS connectivity_test` nekades uttryckligen: externa anslutningar blockeras eftersom allowlisten är tom. Render anger `216.24.60.108/32`, `216.24.60.109/32`, `216.24.60.110/32`. Ingen allowliständring eller databasändring har gjorts.
+- Direkt curl 24 december 08:49 EET mot startsida, AI-artikelroute och backend `/api/health`: DNS-fel, curl exit 6, HTTP 000 för samtliga. Ingen publik LIVE-kontroll kan göras.
+
+### Ny offentlig research – 24 december
+- Palantirs pressrum listar nya decembermeddelanden: 15 december utökat Zeta Global-samarbete; 10 december partnerskap med Quicknode och Thinking Machines Lab samt AIPCon 12. Q3 2026 (2 november) är fortfarande senaste identifierade kvartalsrapport. Källa: https://www.palantir.com/newsroom/press-releases
+- Palantir/NVIDIA presenterade 12 mars 2026 en sovereign AI OS reference architecture; Palantir/Nebius offentliggjorde 8 september 2026 ett sovereign AI-stack-partnerskap. Detta är företagsmeddelanden om erbjudanden/partnerskap, inte oberoende bevis på kunders faktiska driftsättning eller suveränitet i praktiken. Källor: https://investors.palantir.com/news-details/2026/Palantir-and-NVIDIA-Team-to-Deliver-Sovereign-AI-Operating-System-Reference-Architecture ; https://investors.palantir.com/news-details/2026/Palantir-and-Nebius-Partner-to-Deliver-a-Complete-Sovereign-A
+- Reuters 17 december analyserar hur oljeexporten i regionen delvis återställts via skyddade konvojer och ship-to-ship-transfer, samtidigt som Hormuzflödet fortsatt är sårbart. Separat daglig tracker 24 december anger endast 3 AIS-registrerade transiter 20 december och varnar för underräkning; iranska myndigheters varierande tankfartygspåståenden är inte oberoende bekräftade. Skilj AIS-transiter, exportvolymer, incidenter och partsuppgifter. Källor: https://www.reuters.com/commentary/reuters-open-interest/has-oil-industry-cracked-hormuz-chokepoint-2026-12-17/ ; https://straits.live/briefs/2026-12-24
+- Financial Times 23 december återger IEA-chefens bedömning att Hormuzstörningarna kan få långvariga följder för energisäkerhet och investeringar; notera att artikeln är en intervju/analys och inte en ny IEA-prognostabell. Källa: https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d
+- Palantir Europa: en rapport från 23 december hävdar växande europeiskt motstånd och möjliga ersättningsbeslut i vissa länder, men underlaget i den identifierade sammanställningen bygger delvis på anonyma källor. Behandla som uppslag, inte fastslagna policybeslut; sök nationella upphandlings- och myndighetsprimärkällor innan publicering. Källa: https://theinference.org/article/germany-netherlands-and-france-move-off-palantir-s-military-software-its-foreign-book-376-million-a-quarter
+- Ingen ny Gripen-insats över Polen daterad 24 december har identifierats i denna sökning; den tidigare bekräftade insatsen 20 november ska fortsatt dateras korrekt.
+- För dagens riktade sökning framkom inga tillräckligt primärkällebelagda nya uppgifter som ändrar artikel 2:s centrala EuroHPC-/Svenska kraftnätsfakta. Fortsätt skilja utlysning/anbud, tilldelning, planerad effekt, nätreservation och faktisk drift.
+
+### Redaktionell ordning och status
+- PR #71 är fortsatt enda aktiva huvudartikel. PR #38 är parkerad tills PR #71 fått separat godkännande av exakt aktuell commit, publicerats via ansluten adminväg och kontrollerats LIVE med faktisk HTTP-status, korrekt rubrik, ingress och fulltext.
+- Huvudspår 1–9 och samtliga separata projekt/serier kvarstår i portföljen enligt masterplanen. Denna körning startar ingen andra huvudartikel.
+- Storsjö kapell i Härjedalen hålls strikt åtskilt från Storsjön vid Östersund/Frösön. ODJURET UR DJUPET behåller symbolisk parallell utan påstående om historisk påverkan.
+- Återkommande hyllning kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-underlaget ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek; inga obekräftade citat.
+
+**Slutstatus:** Publiceringskedjan är blockerad vid DNS-resolution (HTTP 000/exit 6) och extern databasanslutning (tom IP-allowlist). Alla PR:er förblir Draft. Ingen ändring av Render-nätverk eller databas har gjorts.
