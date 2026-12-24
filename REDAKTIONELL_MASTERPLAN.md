@@ -1,3 +1,17 @@
+## Korrigerad teknisk status – 24 december 2026, 02:50 EET
+
+Den tidigare statusraden i denna fil angav att PR #71:s mergeability skulle hämtas efter artikelcommit. Den kontrollen är nu gjord.
+
+- PR #71: Open / Draft, inte mergad, senaste artikelcommit `7803560cc7841cd5807f33abe91db30d9ed17ccd`; artikelblob `153812616cb0ec72e76a931652a35e4d058002d5`. Metadata efter commit: mergeable=false. Jämförelse mot main: diverged, 102 commits före och 3 bakom, merge base `04e00e97b35bb984d783bab652011a3d7441a0cd`. Ingen rebase/synk utförs före separat versionsbundet godkännande. Inga review submissions för PR #71 vid senaste hämtning.
+- PR #73: Open / Draft, inte mergad, mergeable=false. Jämförelse mot main: diverged, 205 commits före och 3 bakom, samma merge base `04e00e97b35bb984d783bab652011a3d7441a0cd`. Ingen rebase/synk utförs.
+- GitHub compare anger main-head `c2162d31e5fc5adfd1f7fcff24d96345e72722f5`. Detta är en dokumentationsrelaterad main-avvikelse som redan finns i historiken; dagens arbete har inte skrivit till main. Ingen ny artikel-, frontend- eller publiceringskod har mergats.
+- PR #71:s nya 24-decemberavsnitt har lästs tillbaka från Draft-grenen. Det innehåller EuroHPC:s aktuella deadline, Nokias egen uppgift om AI Gigafactory Northern och kommissionens konsultationsstatus.
+- Render-listan kontrollerad 24 december: frontendens senaste Live-deploy 16 november (`a43f1579058824a36ccad6245d4616551505431e`); backendens senaste Live-deploy 4 november (`6a835783553565f239864a9da7160d9f79f692b2`). Postgres `dpg-dcjj65l6e07s73d630eg-a` är `available`/`not_suspended`, men `ipAllowList=[]`.
+- Ny curl-kontroll 24 december 02:49 EET mot startsida, AI-artikelroute och backend `/api/health`: samtliga DNS-fel `Could not resolve host`, HTTP 000, curl exit 6. Ingen LIVE-kontroll.
+- PR #71 och #73 förblir Draft. Ingen merge, rebase, cherry-pick, deploy, databasändring, frontendändring eller publicering. Nästa huvudartikel är fortsatt spärrad.
+
+---
+
 ## Aktuell arbetskontroll – 24 december 2026, 02:44 EET
 
 ### Aktiv huvudartikel
