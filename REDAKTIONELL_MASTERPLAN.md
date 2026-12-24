@@ -2975,3 +2975,10 @@ Huvudspår 2 är fortsatt enda aktiva huvudartikel. Spår 3–9 samt separata pr
 - Återkommande hyllning kvarstår: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; 1837–1873). Levski-underlaget ska bygga på National Museum Vasil Levski och Bulgariens nationalbibliotek; inga obekräftade citat.
 
 **Slutstatus:** Publiceringskedjan är blockerad vid DNS-resolution (HTTP 000/exit 6) och extern databasanslutning (tom IP-allowlist). Alla PR:er förblir Draft. Ingen ändring av Render-nätverk eller databas har gjorts.
+
+
+### Tillägg efter källjämförelse – Hormuz, 24 december 2026
+- UKMTO Warning 257-26 anger en rapport från tankerns befälhavare om träff av okänd projektil i Hormuz den 20 december kl. 23:15 UTC; branden släcktes, inga personskador eller miljöpåverkan rapporterades. Primärkälla: https://www.ukmto.org/-/media/ukmto/products/20261220-ukmto_warning_257_26.pdf
+- JMIC Update 124 är daterad 20 december med informationsstopp 13:00 UTC. Dess uppgift om inga bekräftade incidenter under föregående 72 timmar motsäger därför inte UKMTO 257-26, som avser en senare händelse samma dag. JMIC anger samtidigt tolv fartyg träffade i sundet sedan 1 december. Primärkälla: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf
+- Reuters 20 december rapporterar två separata fartygsincidenter baserade på UKMTO-notiser. Skriv inte att JMIC:s tidigare 72-timmarsfönster omfattar händelser efter dess informationsstopp. Källa: https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/
+- Iranska uppgifter om minträffar förblir obekräftade i UKMTO/JMIC:s offentliga material. Håll statliga partsuppgifter åtskilda från bekräftade UKMTO-incidenter.
