@@ -1,3 +1,47 @@
+## Aktuell arbetskontroll – 24 december 2026, 02:44 EET
+
+### Aktiv huvudartikel
+
+**Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel. PR #71 är Open / Draft och inte mergad. Dagens artikelkomplettering gäller EuroHPC:s Lot 2-frist 30 december 2026, Nokia-konsortiet AI Gigafactory Northern och statusen för EU:s datacenterkonsultation.
+
+- EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är fortsatt markerad Open. Lot 2: 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1: 4 februari 2027 kl. 17.00 Europe/Luxembourg. Ingen tilldelning visas i utlysningen. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Nokia meddelade 16 november att Nokia, Nscale, Skeleton, Telia och Verda bildat AI Gigafactory Northern och avser lämna anbud. De beskriver planerade platser i Oulu, Iru och Valmiera; svensk plats är ännu inte bestämd. Detta är partsuppgift och anbudsavsikt, inte bevis på inlämnat anbud, tilldelning eller drift. Källa: https://www.nokia.com/newsroom/european-technology-leaders-form-ai-gigafactory-northern-consortium-to-build-trusted-sustainable-ai-infrastructure/
+- EU-kommissionens konsultation om minimiprestandastandarder stängde 14 december. Förslag planeras Q2 2027; standarderna är inte gällande rätt. Källa: https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en
+- PR #71:s artikelkomplettering har commitats i Draft-grenen; separat chefredaktörsgodkännande av exakt ny commit saknas. PR #71 ska förbli Draft.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad tills PR #71 godkänts separat, publicerats via ansluten adminväg och den publika route:n LIVE-kontrollerats med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+### GitHub-status 24 december
+
+- PR #71: Open / Draft, inte mergad, 101 commits, 11 ändrade filer, mergeable=true före dagens artikelcommit. Efter commit ska PR-head och metadata hämtas på nytt. Äldre versionsbundet godkännande täcker inte den nya versionen.
+- PR #73: Open / Draft, inte mergad, 204 commits, 39 ändrade filer, mergeable=false vid senaste hämtning. Dokumentationsuppdateringen hålls i dess Draft-gren; ingen merge eller synk mot main.
+- Main ska inte ändras som del av denna arbetsrunda.
+
+### Render och databas – ny kontroll 24 december
+
+- Render-workspace: My Workspace (tea-dbjt81flk1mc73a82rg0).
+- Frontend folktribunalen (srv-dblpumgm7kps73bv55e0): senaste Live-deploy i listan är 16 november 2026, commit a43f1579058824a36ccad6245d4616551505431e, med Meta/Ofcom som lead story. AI-infrastrukturdeploymenten 0df0bf37902287b6bab130d727ec1b862a7bb262 är deaktiverad.
+- Backend folktribunalen-editorial (srv-dblq2r0n74is73cchqh0): senaste Live-deploy i listan är 4 november 2026, commit 6a835783553565f239864a9da7160d9f79f692b2.
+- Postgres folktribunalen-editorial-db (dpg-dcjj65l6e07s73d630eg-a): status available, not_suspended, Free, Frankfurt, PostgreSQL 18, utgång 19 januari 2027. ipAllowList är tom. Ingen IP-allowlist-, miljövariabel-, schema-, migrerings- eller databasändring har gjorts.
+- Inga end-to-end-tester av admin/API/DB-publiceringskedjan har genomförts.
+
+### Publik route
+
+Ingen LIVE-kontroll har kunnat styrka publik artikelroute i denna körning. Historisk DNS-felkod från 23 december ska inte återges som dagens testresultat; en ny direkt HTTP-kontroll återstår. Render-deploymentens live-etikett betyder endast att deploymenten är aktiv i Render, inte att rätt artikeltext är LIVE på publik route.
+
+### Övriga redaktionella spår
+
+Huvudspår 1 är tidigare publicerat. Huvudspår 3 – Synkronicitetsprotokollet – är parkerat. Huvudspår 4–9 och serierna ODJURET UR DJUPET, Skaga kapell, Religion, Folket och Tradition fortsätter som källinsamling/evidensnoteringar, inte parallella huvudartiklar. Fastställd ordning ändras inte.
+
+### Återkommande hyllningar
+
+Varje utgåva ska ge återkommande plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-texten ska grunda dokumenthistoriska påståenden i museets Documentary Heritage och Nationalbibliotekets digitala anteckningsbok. Arkivfakta, hyllning och tolkning ska hållas isär; citat får inte tillskrivas utan kontroll mot originaltext.
+
+### Beslut och spärr
+
+PR #71 och PR #73 ska förbli Draft. Inget separat chefredaktörsgodkännande av den nya PR #71-versionen finns. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering. Nästa huvudartikel får inte startas före godkänd publicering via ansluten adminväg och faktisk LIVE-kontroll av artikel 2.
+
+---
+
 ## Aktuell arbetskontroll – 23 december 2026, 03:12 EET
 
 ### Aktiv huvudartikel
