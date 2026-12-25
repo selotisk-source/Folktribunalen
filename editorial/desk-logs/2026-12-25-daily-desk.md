@@ -33,3 +33,28 @@ PR #71 och #73 förblir Draft. Ingen merge, cherry-pick, rebase, deploy, databas
 
 - EuroHPC JU, utlysning EUROHPC-2026-CEI-AIGF-01: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
 - Reuters, 22 december 2026: https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/
+
+
+
+## Nyhetsbevakning – kontroll 25 december 2026, 08:55 EET
+
+### Hormuz och Oman
+
+- IMO:s sida över bekräftade regionala incidenter anger per 23 december 2026 totalt 180 bekräftade incidenter och 30 bekräftade dödsfall bland sjöfolk. Detta är Mellanösternregionens sammanställning, inte enbart Hormuzsundet. IMO:s lista inkluderar bland annat tre fartygsskador 22 december (AL SHAMAL, CHARLOTTE MAERSK och GASLOG GREECE), två separata skador 20 december och en incident 21 december. Källa: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+- UKMTO-269, 24 december: rapport om incident ombord på tanker 19 NM nordost om Khasab under utgående passage; besättningen säker, ingen miljöpåverkan rapporterad i notisen. Källa/återgivning: https://hormuz.stevenstills.com/ (UKMTO-notis återgiven där).
+- UKMTO-268, 24 december: myndigheter rapporterade att tanker för ankar cirka 22 NM norr om Sohar träffats av okänd projektil; flera personskador rapporterades. Indiska myndighetsuppgifter publicerade 25 december anger tre skadade indiska besättningsmedlemmar och två saknade. Den uppgiften är separat från UKMTO:s korta incidentnotis och ska attribueras till indiska myndigheter/medier. Källa: https://timesofindia.indiatimes.com/india/oil-tanker-hit-by-projectile-off-oman-coast-2-indian-seafarers-missing-mea-condemns-attack/articleshow/137016832.cms
+- UKMTO-267, 24 december: senare uppdatering anger att tankern inte träffades; påverkan gällde en bogserbåt kopplad till fartyget. Korrigera rubriker eller sammanställningar som felaktigt räknar tankern som träffad. Källa: https://hormuz.stevenstills.com/
+- Händelserna 24 december ska hållas som tre separata UKMTO-notiser, inte summeras till tre bekräftade träffar på tankfartyg. Ansvarig aktör är inte fastställd i de nämnda notiserna.
+
+### USA:s kongress
+
+- Office of the Clerk visar att 119:e kongressen fortfarande är den sittande kongressen. Representanthuset ajournerade 24 december och nästa session är planerad till 28 december 2026 kl. 10.30. House at a Glance 24 december: Republikaner 218, Demokrater 213, en oberoende ledamot och tre vakanta platser. Källa: https://clerk.house.gov/
+- Den nya 120:e kongressen väntas tillträda 3 januari 2027. C-SPAN:s sammanställning 22 december anger demokratisk majoritet 260–175 i representanthuset och 56–44 i senaten. Dessa siffror avser den tillträdande kongressen, inte den ännu sittande 119:e. Källa: https://www.c-span.org/ (120th Congress briefing, 22 december 2026).
+
+### Palantir
+
+SEC-arkiverade Q3 2026-resultat 2 november är fortfarande den senaste identifierade kvartalsrapporten. Bolaget rapporterade 96 procent intäktstillväxt år över år och höjde helårsprognosen för 2026. Detta är bolagets Q3-rapport och guidance, inte ett Q4-utfall eller en decemberrapport. Källa: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm
+
+### Svenska Gripen över Polen
+
+Regeringens pressmeddelande 6 oktober säger att Sverige avser att från december bidra med en luftförsvarsenhet till skyddet av NATO:s logistikhubb i Polen och beskriver Gripen som tidigare svensk insats för samma uppgift. Denna källa styrker avsikten och den övergripande uppgiften, men inte en specifik flygning eller sortie den 25 december. Källa: https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/
