@@ -3040,3 +3040,37 @@ En livehämtning via Firecrawl med maxAge=0 gav följande faktiska HTTP-resultat
 **GitHub:** PR #71:s artikelcommit efter dagens uppdatering är e228dbb79123c4d7e47960ef66e63024f780454d; PR Open / Draft, inte mergad, compare mot main diverged 103 ahead / 3 behind, merge base 04e00e97b35bb984d783bab652011a3d7441a0cd. PR #73 är Open / Draft, inte mergad, mergeable=false. Ingen gren har synkats eller rebased.
 
 **Nästa tekniska åtgärd efter versionsbundet godkännande:** rätta route-/artikelidentiteten via den anslutna admin- och publiceringsvägen, återställ backendens hälsa och testa sedan samma publika route igen med HTTP-status, H1, ingress och fulltext. Huvudspår 3 förblir parkerat.
+
+
+---
+
+## Daily Desk – 25 december 2026, 08:49 EET – faktisk GitHub- och källkontroll
+
+### Huvudartikel 2 – Europas AI-infrastruktur
+
+- PR #71 hämtad direkt från GitHub API: Open, Draft=true, merged=false, mergeable=true; aktuell head `e228dbb79123c4d7e47960ef66e63024f780454d`; branch `editorial/europe-ai-infrastructure-review-2026-11-17`; 103 commits och 11 ändrade filer.
+- PR-tidslinjens review-endpoints gav 0 review submissions och 0 inline review comments. Ingen separat chefredaktörsapproval för denna exakta head har identifierats. Äldre godkännande täcker inte aktuell version.
+- Artikelutkastet hämtades från samma branch och innehåller redan en daterad lägesnot 25 december om Reuters rapportering 22 december av osäkerhet kring Italiens möjliga AI-gigafactory-kandidatur. Noten skiljer anonyma källuppgifter från officiellt beslut och från faktiskt inlämnat anbud. Ingen ytterligare saktextändring görs i denna körning.
+- EuroHPC:s officiella upphandlingssida kontrollerades på nytt: status Open; Lot 2 sista anbudsdag 30 december 2026 kl. 17.00 (Europe/Luxembourg); Lot 1 sista anbudsdag 4 februari 2027 kl. 17.00. Ingen tilldelning visas. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Reuters, 22 december 2026: https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/ . TIM:s och Poste Italianes tvekan återges som Reuters-uppgifter från anonyma källor, inte som officiellt tillbakadragande.
+- PR #71 lämnas Open/Draft. Ingen review-statusändring, merge, cherry-pick, rebase, deploy, databasändring, frontendändring eller publicering.
+
+### Masterplan PR #73
+
+- Direkt GitHub API-kontroll: Open, Draft=true, merged=false, mergeable=false; aktuell head före denna notering `01cdf5a65a20ad0aefa259ea9fa876cbdc4a1d51`; branch `editorial/masterplan-status-2026-11-18-draft-gate`; 210 commits och 39 ändrade filer.
+- PR #73 är divergerad från main enligt GitHubs mergeability-fält. Ingen rebase, synkronisering eller konfliktlösning utförs; PR-grenen bevaras som dokumentationsgren.
+- Masterplanens huvudfil hämtades från PR #73-grenen och lästes före uppdatering. Denna not läggs till på samma Draft-gren.
+
+### Publicerings- och teknikstatus
+
+- Den senaste dokumenterade Render-kontrollen i masterplanen är 23 december: frontend och backend not_suspended; Postgres `folktribunalen-editorial-db` available, PostgreSQL 18, Frankfurt, Free, utgång 19 januari 2027, `ipAllowList=[]`. Ingen ny Render- eller direkt HTTP-kontroll genomförs i denna körning; tidigare DNS-fel/HTTP 000 kvarstår som senaste dokumenterade route-resultat, inte som ny kontroll idag.
+- Ingen databasanslutning, allowliständring, miljövariabeländring eller SQL-åtgärd görs. Extern SQL-åtkomst förblir blockerad tills kontoägaren separat beslutar om nätverksåtkomst.
+- Ingen merge, deploy, frontendändring eller LIVE-publicering. Inget påstående om LIVE-verifiering.
+
+### Portföljordning och spärr
+
+Huvudspår 2 är fortsatt enda aktiva huvudartikel. Huvudspår 3 – Synkronicitetsprotokollet – förblir parkerat. Huvudspår 1–9 och separata serier behåller tidigare dokumenterad ordning; denna körning startar ingen parallell huvudartikel. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. ODJURET UR DJUPET behandlar symbolisk parallell, inte belagd historisk påverkan.
+
+Återkommande hyllningar till Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski kvarstår. Levski-underlag ska hämtas från National Museum Vasil Levski och Bulgariens nationalbibliotek; inga citat utan originalkontroll.
+
+**Nästa arbetssteg:** följ TIM:s styrelsebehandling 29 december och EuroHPC:s Lot 2-frist 30 december. Därefter uppdateras artikel 2 endast med primär- eller tydligt attribuerade källor. Behåll PR #71 Draft tills exakt aktuell commit godkänts. PR #73:s divergens hanteras separat utan rebase före godkännande. Huvudspår 3 startar först efter artikel 2:s versionsbundna godkännande, publicering via ansluten adminväg och faktisk LIVE-kontroll av HTTP-status, rubrik, ingress och fulltext.
