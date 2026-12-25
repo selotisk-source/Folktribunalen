@@ -3025,3 +3025,18 @@ Huvudspår 2 är fortsatt enda aktiva huvudartikel. Spår 3–9 samt separata pr
 - JMIC Update 124 är daterad 20 december med informationsstopp 13:00 UTC. Dess uppgift om inga bekräftade incidenter under föregående 72 timmar motsäger därför inte UKMTO 257-26, som avser en senare händelse samma dag. JMIC anger samtidigt tolv fartyg träffade i sundet sedan 1 december. Primärkälla: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf
 - Reuters 20 december rapporterar två separata fartygsincidenter baserade på UKMTO-notiser. Skriv inte att JMIC:s tidigare 72-timmarsfönster omfattar händelser efter dess informationsstopp. Källa: https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/
 - Iranska uppgifter om minträffar förblir obekräftade i UKMTO/JMIC:s offentliga material. Håll statliga partsuppgifter åtskilda från bekräftade UKMTO-incidenter.
+
+
+## Publik route-kontroll – 25 december 2026, 03:07 EET
+
+En livehämtning via Firecrawl med maxAge=0 gav följande faktiska HTTP-resultat:
+
+- Frontend startsida https://folktribunalen.onrender.com/ — HTTP 200. Sidhuvudet visar huvudrubriken “Vem bygger Europas AI-infrastruktur – och vem betalar elräkningen?” och ingressen om datacenter, elnät, offentliga garantier och finansieringsrisker.
+- Hash-route https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur — HTTP 200, men fel innehållsidentitet: sidans H1 är “Meta lämnade fel WhatsApp Business-data till Ofcom”, medan artikelkroppens ingress och avsnitt handlar om Europas AI-infrastruktur. Detta bekräftar den tidigare dokumenterade kort-/slug-mismatchen i den publika frontendversionen. Artikeln kan inte betraktas som korrekt LIVE-publicerad under sin egen route.
+- Backend https://folktribunalen-editorial.onrender.com/api/health — HTTP 503 Service Unavailable; Render-sidan svarar “Application loading”. Backendens API health är inte frisk.
+
+**Konsekvens:** En faktisk route har nu svarat HTTP 200, men innehållet är felmappat. Rubrik och brödtext tillhör olika artiklar. Fulltextens AI-innehåll finns i route-responsen, men route-H1 är Meta/Ofcom. Backend health är 503. Därmed är publiceringskedjan inte fungerande och artikel 2 är inte korrekt LIVE-verifierad. Ingen frontendändring, backendändring, databasändring eller deployment görs före separat chefredaktörsgodkännande av exakt artikelcommit och därefter via den anslutna adminvägen.
+
+**GitHub:** PR #71:s artikelcommit efter dagens uppdatering är e228dbb79123c4d7e47960ef66e63024f780454d; PR Open / Draft, inte mergad, compare mot main diverged 103 ahead / 3 behind, merge base 04e00e97b35bb984d783bab652011a3d7441a0cd. PR #73 är Open / Draft, inte mergad, mergeable=false. Ingen gren har synkats eller rebased.
+
+**Nästa tekniska åtgärd efter versionsbundet godkännande:** rätta route-/artikelidentiteten via den anslutna admin- och publiceringsvägen, återställ backendens hälsa och testa sedan samma publika route igen med HTTP-status, H1, ingress och fulltext. Huvudspår 3 förblir parkerat.
