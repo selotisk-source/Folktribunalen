@@ -1,3 +1,46 @@
+## Aktuell arbetskontroll – 25 december 2026, 03:07 EET
+
+### Aktiv huvudartikel
+
+**Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel. Dagens nya daterade komplettering i PR #71 behandlar Reuters rapportering 22 december om osäkerhet kring Italiens AI-gigafactory-kandidatur. Reuters uppger, med hänvisning till anonyma källor, att TIM och Poste Italiane ifrågasätter projektets finansiella bärkraft; TIM väntas diskutera frågan 29 december. Detta är inte bevis för formellt tillbakadragande eller uteblivet anbud.
+
+- PR #71: Open / Draft, inte mergad; senast hämtade head före dagens skrivning 7803560cc7841cd5807f33abe91db30d9ed17ccd. Dagens artikelcommit: e228dbb79123c4d7e47960ef66e63024f780454d.
+- EuroHPC:s officiella utlysning är fortsatt markerad Open vid kontroll 25 december. Lot 2-frist 30 december 2026 kl. 17.00 Luxemburg-tid; Lot 1-frist 4 februari 2027 kl. 17.00. Ingen tilldelning visas. Källa: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Reuters, 22 december 2026: https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/ . Partsuppgift/rapportering från anonyma källor ska inte omformuleras till officiellt italienskt beslut.
+- PR #71 ska förbli Draft. Äldre versionsbundet godkännande täcker inte dagens commit. Ingen merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+
+### GitHub-status – hämtad 25 december
+
+- PR #71: Open / Draft, inte mergad; 102 commits, 11 filer; mergeable=true före dagens commit. Branch editorial/europe-ai-infrastructure-review-2026-11-17.
+- PR #73: Open / Draft, inte mergad; 208 commits, 39 filer; mergeable=false. Branch editorial/masterplan-status-2026-11-18-draft-gate. Den är divergerad från main; ingen synk/rebase görs.
+- Masterplanens innehåll hämtades först från main (blob fb8c1c6f3ded8a312a21d96ea7ec4dd6b8b4708d) innan aktuell PR-status och evidens uppdaterades. Dagens statusnot skrivs endast i PR #73:s Draft-gren.
+- Ingen artikelbundet godkännande för aktuell PR #71-version har påträffats i PR-tidslinjen; det äldre godkännandet gäller endast äldre commit 3fd648ab3ff197eb7099ff8b9149fdd70a79fa93.
+
+### Render och databas – direkt kontroll 25 december
+
+- Frontend folktribunalen: not_suspended, auto-deploy från main; senaste Live-deployment i listan är 16 november, commit a43f1579058824a36ccad6245d4616551505431e (Set Meta Ofcom as current lead story). AI-infrastrukturdeploymenten från 16 november är deaktiverad.
+- Backend folktribunalen-editorial: not_suspended, auto-deploy från main; senaste Live-deployment är 4 november, commit 6a835783553565f239864a9da7160d9f79f692b2.
+- Ny Postgres folktribunalen-editorial-db, ID dpg-dcjj65l6e07s73d630eg-a: available, not_suspended, Free, Frankfurt, PostgreSQL 18, utgång 19 januari 2027. ipAllowList=[]; ingen anslutnings- eller schemaändring har gjorts.
+- Frontend och backend har inte fått ny deployment i denna kontroll. Tjänsternas not_suspended-status bevisar inte publik tillgänglighet.
+
+### Publik route
+
+Ingen ny direkt HTTP-kontroll har genomförts i denna körning. Senaste dokumenterade direkta curl-kontroll 24 december gav DNS-fel, exit 6 och HTTP 000 för startsida, AI-artikelroute och backend health. Därför är faktisk LIVE-status, HTTP-status och aktuell sidtext inte fastställda. Ingen LIVE-verifiering får påstås.
+
+### Övriga spår och återkommande hyllningar
+
+Huvudspår 1 är tidigare publicerat. Huvudspår 3 – Synkronicitetsprotokollet – är fortsatt parkerat. Huvudspår 4–9 och serierna ODJURET UR DJUPET, Skaga kapell, Religion, Folket och Tradition fortsätter som källinsamling/evidensnoteringar, inte parallella huvudartiklar. Återkommande hyllningar till Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski ska kvarstå i varje utgåva. Levski-fakta ska stödjas av museets Documentary Heritage och nationalbibliotekets digitala anteckningsbok; arkivuppgift skiljs från hyllning/tolkning och citat kontrolleras mot original.
+
+### Nästa arbetssteg
+
+1. Fortsätt faktakontrollen av PR #71; kontrollera efter 29–30 december TIM:s besked och EuroHPC:s faktiska anbuds-/portalstatus.
+2. Håll PR #71 och #73 i Draft; ingen synk/rebase av divergerade grenar före separat versionsbundet chefredaktörsgodkännande.
+3. DNS och publik HTTP-route måste kunna testas. Databasens tomma IP-allowlist blockerar extern SQL; ingen allowliständring utan kontoägarbeslut.
+4. Först efter uttryckligt godkännande av exakt artikelcommit får den versionen gå via ansluten adminväg; därefter kontrolleras HTTP-status, rubrik, ingress och fulltext.
+5. Huvudspår 3 startas inte före faktisk LIVE-kontroll av artikel 2.
+
+---
+
 ## Korrigerad teknisk status – 24 december 2026, 02:50 EET
 
 Den tidigare statusraden i denna fil angav att PR #71:s mergeability skulle hämtas efter artikelcommit. Den kontrollen är nu gjord.
