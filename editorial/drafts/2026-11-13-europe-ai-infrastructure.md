@@ -1100,3 +1100,29 @@ Kommissionens konsultation om minimiprestandastandarder avslutades **14 december
 **Bildförslag:** karta över de tre namngivna planerade platserna och den ännu obestämda svenska noden, med tydlig märkning "konsortiets plan/avsikt – ej tilldelning eller driftsatt anläggning". Använd inte en renderad anläggningsbild som dokumentär bild av en befintlig byggnad.
 
 **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell commit saknas. Ingen publicering.
+
+
+## Redaktionell lägesnot – 25 december 2026
+
+### Italien – finansiell osäkerhet kring en möjlig AI-gigafabrik
+
+Reuters rapporterade den 22 december 2026, med hänvisning till anonyma källor med insyn i diskussionerna, att Italiens kandidatur till en EU-stödd AI-gigafabrik är osäker. Telecom Italia (TIM) och Poste Italiane uppges ifrågasätta projektets finansiella bärkraft och tveka inför större investeringar utan tydligare avkastning. Reuters uppger att TIM väntas behandla frågan vid ett styrelsemöte den 29 december, dagen före EuroHPC:s Lot 2-frist. Enligt samma rapportering bedömer källorna att ett anbud i nuläget verkar osannolikt, samtidigt som alternativa upplägg diskuteras med regeringen.
+
+**Källkritisk klassificering:** Detta är oberoende nyhetsrapportering som bygger på anonyma källor, inte ett offentligt beslut från TIM, Poste Italiane eller EuroHPC. Det är därför inte belägg för att Italien formellt dragit tillbaka en kandidatur eller att inget anbud kommer att lämnas. Möjliga offentliga stödnivåer och investeringsbehov ska inte beskrivas som beviljade medel eller genomförd investering.
+
+**Relevans:** Uppgiften illustrerar skillnaden mellan politisk kandidatur, konsortieavsikt, bindande finansieringsåtagande, giltigt anbud och slutlig tilldelning. Den visar också att förhandsköp av stora mängder AI-chip och osäker efterfrågan kan vara centrala finansieringsrisker; dessa risker är i Reuters-artikeln återgivna från källor och ska tillskrivas rapporteringen.
+
+**Primärkälla att följa:** EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är fortsatt markerad Open vid kontroll 25 december. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00, Europe/Luxembourg; Lot 1:s frist är 4 februari 2027 kl. 17.00. Den officiella sidan visar ännu inget tilldelningsbeslut. Ett öppet anbudsförfarande bekräftar inte vilka aktörer som lämnat in anbud.
+
+**Källor:**
+- Reuters, 22 december 2026: https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/
+- EuroHPC JU, officiell upphandling: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- EuroHPC Tender Specifications v3: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+
+**Faktakontroll:** EuroHPC:s Open-status och datum är primärkällebelagda. TIM:s och Poste Italianes tvekan, styrelsemötet 29 december och bedömningen att ett anbud verkar osannolikt är Reuters uppgifter från anonyma källor. Ingen formell italiensk tillbakadragning, uteblivet anbud eller EuroHPC-beslut är fastställt.
+
+**Öppna frågor:** publicerar TIM eller Poste Italiane ett eget besked före fristen? Lämnas ett giltigt italienskt Lot 2-anbud in? Ändras konsortiets finansiering eller offentliga stödstruktur? Vilka konsortier bekräftas efter anbudsfristen och enligt vilken offentlig beslutsprocess?
+
+**Bildförslag:** dokumentär bild av italiensk elnäts-/datacenterinfrastruktur eller enkel tidslinje för kandidatur, finansieringsåtaganden, anbud, utvärdering och tilldelning. Märk planerade projekt tydligt; använd inte en konceptbild som om den visade en färdig anläggning.
+
+**Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft. Ingen separat chefredaktörsapproval för aktuell commit; ingen publicering.
