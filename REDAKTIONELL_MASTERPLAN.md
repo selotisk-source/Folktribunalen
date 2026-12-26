@@ -1,3 +1,14 @@
+## Korrigering och artikeluppdatering – 26 december 2026, 08:42 EET
+
+- PR #71:s artikeltext har nu kompletterats med ett fullständigt avsnitt om Sveriges tre skilda infrastrukturlager (svensk nod/50 MEUR-åtagande, Arrhenius/Sweden AI Factory och AI Gigafactory Northern) samt Google/Torsboda och Fossefalls rättsliga invändning. Ny artikeltextcommit: 14c0aa1f80db082c7943121f0f78d3fc9ba507dd. Filen lästes tillbaka; ny blob 7e29c24a2954ce9cb362d3cff929da5bf82f6ce8.
+- PR #71 har även separat evidensnot 2026-12-26-sweden-torsboda-eurohpc-ai-infrastructure.md. Efter de två nya filändringarna är PR-head den senaste skrivna committen 14c0aa1f80db082c7943121f0f78d3fc9ba507dd; metadata före senaste artikeluppdatering visade 105 commits/12 filer. PR ska förbli Draft och inte mergas.
+- PR #73 masterplan uppdaterad i Draft-grenen. Senaste masterplancommit före denna korrigering var aeda6673b3fae1d6b5204518e7babd6d1995b42f; ny head ska kontrolleras efter commit.
+- Direkt curl 26 december 08:42 EET: folktribunalen.onrender.com/ HTTP 000 / curl exit 6 (Could not resolve host); artikelns hash-route samma DNS-fel; folktribunalen-editorial.onrender.com/api/health HTTP 000 / exit 6. Detta är DNS-fel före HTTP-anslutning, inte en HTTP 503.
+- Render-listning: frontend och backend not_suspended, auto-deploy från main. Postgres folktribunalen-editorial-db available, Free, expiresAt 2027-01-19T01:44:54Z, ipAllowList tom. SELECT 1 blockerades av tom allowlist; Render angav 216.24.60.108/32, 216.24.60.109/32, 216.24.60.110/32. Ingen nätverksregel eller DB ändrad.
+- Senaste separat liveinnehållskontroll dokumenterad i PR #71-kommentar 25 december: startsida HTTP 200; AI-route HTTP 200 men fel H1 Meta/Ofcom över AI-ingress/brödtext; backend health HTTP 503. Ingen korrekt LIVE-publicering.
+- Publiceringsspärren gäller oförändrad: ingen merge, rebase/synk, deploy, databasändring, frontendändring eller LIVE-publicering före separat chefredaktörsgodkännande av exakt aktuell artikelcommit.
+
+---
 ## Arbetskontroll – 26 december 2026, 08:35 EET
 
 ### Aktiv huvudartikel – Europas AI-infrastruktur (PR #71)
