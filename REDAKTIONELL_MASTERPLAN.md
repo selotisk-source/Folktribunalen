@@ -1,3 +1,30 @@
+## Arbetskontroll – 26 december 2026, 08:35 EET
+
+### Aktiv huvudartikel – Europas AI-infrastruktur (PR #71)
+
+- GitHub: Open / Draft, inte mergad, 104 commits, 11 filer, mergeable=true i aktuell metadatahämtning. Head fded0070d9b2989ed69f3cd17affc6a250aee196. Ingen review eller separat versionsbunden editorapproval för denna head; äldre godkännande gäller inte.
+- Ny evidensnot sparad i PR #71:s Draft-branch: editorial/evidence-notes/2026-12-26-sweden-torsboda-eurohpc-ai-infrastructure.md. Den skiljer Sveriges 50 MEUR/5-åriga beräkningskraftsåtagande från en separat svensk gigafabrik; Arrhenius/Sweden AI Factory från AIGF-upphandlingen; AI Gigafactory Northern:s anbudsavsikt från faktisk inlämning; och Torsboda/Google från övriga projekt.
+- Riksdagens beslut FiU12 21 oktober 2026 och regeringens besked 22 oktober bekräftar upp till 50 MEUR över fem år samt en svensk nod kopplad till AI-gigafabrik i Finland. De bekräftar inte en separat svensk gigafabrik eller vald plats.
+- EuroHPC invigde Arrhenius med NAISS i Linköping 8 september. Sweden AI Factory/Mimer är en separat AI Factory-satsning.
+- AI Gigafactory Northern: Telia, Nokia, Nscale, Verda och Skeleton har uttryckt avsikt att lämna anbud. KTH bekräftade 10 december medverkan genom KCSC. Faktisk anbudsinlämning och svensk plats är inte bekräftade.
+- Computer Weekly rapporterade 5 oktober om Fossefalls begäran om rättslig prövning av Timrå/Sundsvalls Google/Torsboda-affär. Uppgifterna om 2,1 mdkr, potentiell 1 GW och 500 arbeten ska attribueras; Fossefalls argument är inte domstolsfastställda.
+- EuroHPC:s officiella utlysning fortfarande Open 26 december: Lot 2 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1 4 februari 2027 kl. 17.00. Uppdatering 21 december hänvisar frågor om Phase 2/offentlig finansiering till Funding & Tenders Portal. Ingen tilldelning visas.
+
+### Render / publiceringsväg
+
+- Frontend folktribunalen: not_suspended, static site, auto-deploy från main.
+- Backend folktribunalen-editorial: not_suspended, web service, auto-deploy från main.
+- Postgres folktribunalen-editorial-db: available, PostgreSQL 18, Frankfurt, Free, expiresAt 2027-01-19T01:44:54Z, ipAllowList tom.
+- Read-only SELECT 1 blockerades uttryckligen av tom IP-allowlist. Render anger 216.24.60.108/32, 216.24.60.109/32 och 216.24.60.110/32 för MCP-anslutning. Ingen allowlist- eller DB-ändring.
+- Senaste faktiska HTTP-kontroll dokumenterad i PR #71, 25 december: startsida 200, artikelroute 200 men fel H1 (Meta/Ofcom) över AI-ingress/brödtext, backend /api/health 503. Det är inte korrekt LIVE-publicering. Inget nytt HTTP-test genomfört i denna körning.
+
+### Masterplan och spärr
+
+- PR #73: Open / Draft, inte mergad, mergeable=false, 215 commits, 40 ändrade filer, head 699d6c436c1de73b51a2158994edabd9c117cf87 före denna masterplanuppdatering. Ingen rebase/synk mot main.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+- PR #71 förblir enda aktiva huvudartikel och Draft. PR #38 Synkronicitetsprotokollet är parkerad tills exakt aktuell PR #71-commit fått uttryckligt chefredaktörsgodkännande, gått via ansluten adminväg och kontrollerats LIVE med rätt HTTP-status, rubrik, ingress och fulltext.
+
+---
 ## Aktuell arbetskontroll – 26 december 2026, 03:07 EET
 
 ### Aktiv huvudartikel – Europas AI-infrastruktur
