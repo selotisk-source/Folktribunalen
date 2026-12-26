@@ -1,3 +1,11 @@
+## Metadatauppdatering – 26 december 2026, 08:50 EET
+
+- Ny GitHub-metadatahämtning efter senaste skrivning: PR #71 Open / Draft / merged=false, aktuell head 14c0aa1f80db082c7943121f0f78d3fc9ba507dd, 106 commits, 12 filer, mergeable=true. Mergeability-värdet har växlat mellan hämtningar; det är endast en GitHub-statusindikator och inget godkännande.
+- PR #73 Open / Draft / merged=false / mergeable=false, aktuell head 4ee59fd60bafbc7b70252b8da3f69fbe71bf8044.
+- Inget versionsbundet chefredaktörsgodkännande för PR #71:s aktuella head. Inga merge-, deploy-, DB-, frontend- eller publiceringsåtgärder.
+
+---
+
 ## Slutlig kontrollkorrigering – 26 december 2026, 08:47 EET
 
 - PR #71 efter artikeländringen: Open, Draft, merged=false, mergeable=false; aktuell head 14c0aa1f80db082c7943121f0f78d3fc9ba507dd, 106 commits, 12 ändrade filer. Tidigare mergeable=true är supersederat.
