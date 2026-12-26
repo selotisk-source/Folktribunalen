@@ -1,3 +1,26 @@
+## Nyhetsuppdatering – 26 december 2026, 08:53 EET
+
+### Hormuz och sjöfarten
+- IMO:s bekräftade regionala incidentregister visar 183 incidenter per 24 december 2026 och 30 bekräftade dödsfall bland sjöfolk. Detta gäller Hormuz och det bredare Mellanösternområdet, inte endast sundet. IMO:s lista anger AL TARF skadad 24 december i Omanbukten; tre sjömän skadade och två saknade. Källa: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+- UKMTO-270, 25 december: tredje part rapporterade tanker träffad av okänd projektil cirka 66 NM nordost om Al Jubail i norra Arabiska viken; brand släckt, besättning säker, ingen rapporterad miljöpåverkan. Detta är inte en incident i Hormuzsundet. Källa/återgivning: https://hormuz.stevenstills.com/ ; UKMTO-notisen ska användas som primärnotis när den kan öppnas direkt.
+- Iranska IRGC-påståenden om flera tankfartyg som träffats av minor är partsuppgifter. De ska inte räknas som IMO-bekräftade incidenter utan separat fartygs-/notismatch.
+
+### USA:s kongress
+- House Clerk visar fortfarande 119:e kongressen som sittande; representanthuset är ajournerat till 28 december 10.30. 120:e kongressen tillträder 3 januari 2027. C-SPAN:s 22-decemberöversikt anger demokratisk majoritet 260–175 i representanthuset och 56–44 i senaten för den nya kongressen. Håll avgående och tillträdande kongress åtskilda. Källor: https://clerk.house.gov/ ; https://www.c-span.org/ (120th Congress briefing, 22 Dec 2026).
+
+### Palantir
+- SEC:s Q3 2026-rapport daterad 2 november är fortsatt senaste identifierade kvartalsrapport. Omsättning cirka 2,3 md USD, +96 % år över år; amerikanska kommersiella intäkter +148 %. Q4-guidance är prognos, inte redovisat Q4-resultat. Primärkälla: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm ; oberoende Reuters: https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/ .
+
+### Svenska Gripen över Polen
+- Försvarsmakten bekräftar JAS 39 Gripen-insats över Polen natten till 20 november 2026 efter upptäckt av oidentifierade objekt. Detta är senaste identifierade officiella bekräftelse; ingen ny insats den 26 december har identifierats. Källa: https://www.forsvarsmakten.se/en/contact/press-and-media/swedish-jas-gripen-in-allied-air-defence-oper/ .
+
+### Artikel- och PR-status
+- PR #71: Open / Draft / merged=false, aktuell head 14c0aa1f80db082c7943121f0f78d3fc9ba507dd, 106 commits, 12 filer; senaste metadata mergeable=true. Detta är ingen approval.
+- PR #73: Open / Draft / merged=false / mergeable=false, head före denna uppdatering 1f7fa00b75514fa30e75729a444c6dcc559d9843.
+- PR #71:s fullständiga artikeltext och evidensnot är uppdaterade och återlästa. Aktuell textcommit 14c0aa1f80db082c7943121f0f78d3fc9ba507dd saknar versionsbundet chefredaktörsgodkännande.
+- Ingen merge, rebase/synk, deploy, databasändring, frontendändring eller LIVE-publicering.
+
+---
 ## Metadatauppdatering – 26 december 2026, 08:50 EET
 
 - Ny GitHub-metadatahämtning efter senaste skrivning: PR #71 Open / Draft / merged=false, aktuell head 14c0aa1f80db082c7943121f0f78d3fc9ba507dd, 106 commits, 12 filer, mergeable=true. Mergeability-värdet har växlat mellan hämtningar; det är endast en GitHub-statusindikator och inget godkännande.
