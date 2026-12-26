@@ -24,6 +24,37 @@ EU-kommissionens konsultation om minimiprestanda för datacenter stängde **14 d
 Svenska kraftnäts förtydligande den **15 december 2026** är viktigt för hur den svenska nätfrågan beskrivs. Den tillfälligt restriktiva hanteringen gäller enskilda elanvändare med effektuttag om minst **50 MW** och vissa förhandsbesked, anslutningsbesked eller väsentliga avtalsändringar till och med **30 juni 2027**. Den innebär inte att alla anslutningsutredningar stoppats: kapacitetsutredningar och genomförandeprojekt fortsätter, redan signerade anslutningsavtal påverkas inte och Svenska kraftnät uppger att man inte prioriterar olika branscher. Ny elproduktion omfattas inte av restriktionen. Detta ska beskrivas som en begränsad hantering av vissa besked för stora elanvändare – inte som ett generellt nationellt anslutningsstopp eller en särskild datacenterregel. (Primärkälla: Svenska kraftnät, https://www.svk.se/press-och-nyheter/nyheter/elmarknad-allmant/2026/fortydliganden-om-vad-beslutet-om-restriktiv-hanteringen-av-stora-elanslutningar-innebar, 15 december 2026.)
 
 **Redaktionell avgränsning:** Ansökningar, kapacitetsköer, preliminära besked, signerade anslutningsavtal, installerad kapacitet och uppmätt elförbrukning ska fortsatt redovisas som skilda kategorier. Uppgifter från bolag och myndigheter om planerade projekt ska attribueras till respektive uppgiftslämnare.
+
+## Sverige – tre olika infrastrukturlager och en omstridd markaffär
+
+Sveriges roll i Europas AI-infrastruktur består av flera parallella projekt som inte bör blandas ihop.
+
+Riksdagen beslutade den 21 oktober 2026 att bemyndiga regeringen, eller den myndighet regeringen utser, att ingå ekonomiska åtaganden om beräkningskraft inom EuroHPC:s AI-gigafabriksupphandling. Regeringens besked dagen efter anger ett svenskt åtagande på upp till 50 miljoner euro under fem år. Sverige ska enligt regeringen stödja en nod i Sverige som kopplas till en AI-gigafabrik i Finland genom att köpa beräkningskraft. Det är ett åtagande om framtida tillgång till beräkningskapacitet – inte ett beslut om en separat svensk gigafabrik med fastställd plats, effekt eller operatör.
+
+Parallellt har Sverige redan en roll i EuroHPC:s ordinarie superdator- och AI Factory-program. Arrhenius invigdes tillsammans med NAISS vid Linköpings universitet den 8 september 2026. EuroHPC beskriver också Sweden AI Factory, tidigare Mimer AI Factory, som en nationell AI-infrastruktur med AI-dedikerad beräkningskapacitet, lagring och stöd till forskning och företag. Dessa satsningar är inte samma sak som den nya upphandlingen av AI Gigafactories.
+
+Ett tredje spår är AI Gigafactory Northern. Telia, Nokia, Nscale, Verda och Skeleton meddelade den 16 november att de bildat ett konsortium med avsikt att lämna anbud. KTH bekräftade den 10 december att KTH Center for Scientific Computing bidrar med kompetens inom bland annat utbildning och innovation. De offentligt namngivna platserna omfattar Oulu i Finland, Iru i Estland och Valmiera i Lettland. Någon svensk plats har inte fastställts i det publicerade underlaget. Konsortiets pressmeddelande visar en avsikt att delta – inte att ett giltigt anbud faktiskt lämnats, att konsortiet valts eller att projektet finansierats.
+
+Den svenska datacenterfrågan handlar samtidigt om mer än EuroHPC. I Torsboda Industrial Park i Västernorrland har Timrå och Sundsvall kommuner arbetat för att locka investeringar. Computer Weekly rapporterade den 5 oktober 2026 om ett upplägg med Google till ett rapporterat värde av cirka 2,1 miljarder kronor, där området skulle kunna få nätkapacitet upp till 1 GW för ett datacenter-campus. Rapporteringen återgav även löften om omkring 500 arbetstillfällen och investeringar i lokal infrastruktur. Dessa tal beskriver rapporterade avtalsvillkor och möjlig kapacitet – inte uppmätt elförbrukning, installerad IT-last eller realiserade arbetstillfällen.
+
+Affären har också blivit föremål för en rättslig invändning. Den norska aktören Fossefall begärde enligt Computer Weekly rättslig prövning och hävdade bland annat att kommunernas process och villkoren för Google-affären missgynnade konkurrerande budgivare. Torsboda-ledningen bestred kritiken och beskrev Google som det bästa erbjudandet för regionen. Fossefalls invändningar är partsargument. Inget domstolsavgörande har kontrollerats som fastställer att kommunerna agerat olagligt.
+
+Torsboda-fallet visar därför en annan dimension av AI-infrastrukturens politik: kommuner kan använda mark, förberedd industriell infrastruktur och nätkapacitet för att konkurrera om stora investeringar, samtidigt som frågor om värdering, beslutsmandat, konkurrensneutralitet, elfördelning och lokal nytta blir föremål för offentlig granskning. Det går inte att dra slutsatsen att Google-projektet ingår i EuroHPC:s upphandling eller i AI Gigafactory Northern.
+
+**Primärkällor:** Sveriges riksdag, betänkande FiU12 och beslut 21 oktober 2026: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/andring-i-statens-budget-for-2026-bemyndigande_he01fiu12/html/ ; Regeringen, 22 oktober 2026: https://www.regeringen.se/pressmeddelanden/2026/10/nasta-steg-i-satsningen-pa-europeiska-ai-gigafabriker ; EuroHPC/NAISS, Arrhenius, 8 september 2026: https://www.eurohpc-ju.europa.eu/eurohpc-ju-inaugurates-arrhenius-new-mid-range-supercomputer-together-naiss-sweden-2026-09-08_en ; Telias konsortiemeddelande, 16 november 2026: https://mb.cision.com/Main/40/4424547/4373158.pdf ; KTH, 10 december 2026: https://www.kth.se/en/om/nyheter/centrala-nyheter/kth-deltar-i-eu-satsning-pa-ai-gigafabriker-1.1513701 .
+
+**Oberoende komplettering:** Computer Weekly, Mark Ballard, 5 oktober 2026, om Google/Torsboda och Fossefalls rättsliga invändning: https://www.computerweekly.com/news/366651655/Norwegian-AI-firm-appeals-to-block-Google-gigacenter .
+
+**Faktakontroll och öppna frågor:**
+- Sveriges upp till 50 miljoner euro är ett offentligt åtagande om beräkningskraft över fem år, inte ett direkt anslag till AI Gigafactory Northern.
+- Arrhenius/Sweden AI Factory, AI Gigafactory Northern och Google/Torsboda är tre skilda infrastruktursatsningar.
+- 1 GW vid Torsboda anges som potentiell nätkapacitet i rapporteringen; det är inte liktydigt med 1 GW kontinuerlig förbrukning eller installerad IT-last.
+- Fossefalls rättsliga argument är inte domstolsfastställda.
+- Öppet: domstolens aktuella handläggning, slutliga avtalsvillkor för Torsboda, faktisk anbudsinlämning från AI Gigafactory Northern och eventuell svensk plats i konsortiets förslag.
+
+**Bildförslag:** karta över Arrhenius/Linköping, den planerade svenska noden kopplad till Finland, de namngivna nordisk-baltiska AIGF-platserna och Torsboda. Använd olika symboler för driftsatt, beslutad, planerad och omtvistad infrastruktur. Visa inte potentiell nätkapacitet som faktisk förbrukning.
+
+
 ---
 
 ## 1. Serverhallen är den korta delen av byggtiden
