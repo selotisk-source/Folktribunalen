@@ -1,3 +1,41 @@
+## Aktuell arbetskontroll – 26 december 2026, 03:07 EET
+
+### Aktiv huvudartikel – Europas AI-infrastruktur
+
+PR #71 har fått en daterad komplettering i den befintliga artikeltexten. Ny artikelcommit: fded0070d9b2989ed69f3cd17affc6a250aee196; artikelblob: 981528def930bfb980da613ddd8c97e1f024f7fe. Ändringen behandlar EuroHPC:s officiella uppdatering 21 december om frågor kring Phase 2 och villkoren/tillgången till framtida offentlig finansiering, samt återbekräftar att Reuters uppgifter om Italiens kandidatur bygger på anonyma källor.
+
+- EuroHPC:s officiella utlysning är fortsatt Open. Lot 2: 30 december 2026 kl. 17.00 Europe/Luxembourg. Lot 1: 4 februari 2027 kl. 17.00 Europe/Luxembourg. Uppdateringen 21 december hänvisar anbudsgivare till Funding & Tenders Portal för Phase 2-frågor; inget tilldelningsbeslut visas.
+- Reuters 22 december rapporterar att TIM/Poste Italiane ifrågasätter projektets ekonomiska bärkraft, baserat på tre anonyma källor. TIM:s styrelsemöte anges till 29 december. Inget formellt tillbakadragande är fastställt.
+- PR #71 ska förbli Open / Draft. Äldre versionsbundet godkännande täcker inte commit fded0070d9b2989ed69f3cd17affc6a250aee196. Ingen merge, rebase/synk, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+
+### GitHub-status – 26 december
+
+- PR #71 före dagens uppdatering: Open / Draft, inte mergad, head e228dbb79123c4d7e47960ef66e63024f780454d, 103 commits, 11 filer, mergeable=true. Dagens artikelcommit är fded0070d9b2989ed69f3cd17affc6a250aee196; PR-metadata ska hämtas på nytt efter commit.
+- PR #73 före dagens uppdatering: Open / Draft, inte mergad, head fe3e07c7cafb301037ec2a83e6914915b974aa66, 214 commits, 40 filer, mergeable=false. Ingen synk/rebase utförs på den divergerade grenen.
+- Aktuell masterplan på main lästes först i denna körning (blob fb8c1c6f3ded8a312a21d96ea7ec4dd6b8b4708d). Denna statusnot skrivs endast i PR #73:s Draft-gren.
+
+### Render, Postgres och publik route – direkt kontroll 26 december
+
+- Frontend folktribunalen: not_suspended, auto-deploy från main. Senaste Live-deployment i listan: 16 november, commit a43f1579058824a36ccad6245d4616551505431e (“Set Meta Ofcom as current lead story”). AI-infrastrukturdeploymenten 0df0bf37902287b6bab130d727ec1b862a7bb262 är deaktiverad.
+- Backend folktribunalen-editorial: not_suspended, auto-deploy från main. Senaste Live: 4 november, commit 6a835783553565f239864a9da7160d9f79f692b2.
+- Ny Postgres folktribunalen-editorial-db, ID dpg-dcjj65l6e07s73d630eg-a: available, not_suspended, Free, Frankfurt, PostgreSQL 18, utgång 19 januari 2027; ipAllowList=[]. Ingen anslutnings- eller schemaändring har gjorts.
+- Direkt curl 26 december mot startsida, AI-route och backend /api/health gav Could not resolve host, exit 6; ingen HTTP-status kunde erhållas (HTTP 000). Ingen LIVE-verifiering.
+- Render-tjänsternas not_suspended-status bevisar inte att publika routes eller API fungerar.
+
+### Övriga spår och återkommande hyllningar
+
+Huvudspår 1 är tidigare publicerat. Huvudspår 3 – Synkronicitetsprotokollet – är fortsatt parkerat. Huvudspår 4–9 och serierna ODJURET UR DJUPET, Skaga kapell, Religion, Folket och Tradition fortsätter som källinsamling/evidensnoteringar, inte parallella huvudartiklar. Återkommande hyllningar till Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski ska kvarstå i varje utgåva. Levski-fakta ska stödjas av museets Documentary Heritage och nationalbibliotekets digitala anteckningsbok; arkivuppgift skiljs från hyllning/tolkning och citat kontrolleras mot original.
+
+### Nästa arbetssteg
+
+1. Kontrollera efter TIM:s styrelsemöte 29 december och Lot 2-fristen 30 december om anbudsläge eller officiell upphandlingsinformation ändrats.
+2. Håll PR #71 och #73 i Draft; ingen synk/rebase av divergerade grenar före separat versionsbundet chefredaktörsgodkännande.
+3. DNS och publik HTTP-route måste kunna testas. Databasens tomma IP-allowlist blockerar extern SQL; ingen allowliständring utan kontoägarbeslut.
+4. Först efter uttryckligt godkännande av exakt artikelcommit får den versionen gå via ansluten adminväg; därefter kontrolleras HTTP-status, rubrik, ingress och fulltext.
+5. Huvudspår 3 startas inte före faktisk LIVE-kontroll av artikel 2.
+
+---
+
 ## Aktuell arbetskontroll – 25 december 2026, 03:07 EET
 
 ### Aktiv huvudartikel
