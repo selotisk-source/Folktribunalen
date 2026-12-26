@@ -1,3 +1,14 @@
+## Slutlig kontrollkorrigering – 26 december 2026, 08:47 EET
+
+- PR #71 efter artikeländringen: Open, Draft, merged=false, mergeable=false; aktuell head 14c0aa1f80db082c7943121f0f78d3fc9ba507dd, 106 commits, 12 ändrade filer. Tidigare mergeable=true är supersederat.
+- PR #73 före denna korrigering: Open, Draft, merged=false, mergeable=false; head 423a6a3869bd603c02f4d7cc8989cf76edfcd90c.
+- Direkt curl 26 december 08:42 EET: startsida, AI-hashroute och backend /api/health gav curl exit 6, Could not resolve host, HTTP 000. Senaste lyckade routehämtning 25 december visade fel H1 Meta/Ofcom på AI-route; backend health 503.
+- Postgres är available/not_suspended men SELECT 1 blockeras av tom ipAllowList. Detta är inte billing-suspendering. Ingen IP-regel eller databas har ändrats.
+- Artikeltextcommit 14c0aa1f80db082c7943121f0f78d3fc9ba507dd är läst tillbaka. Inget separat chefredaktörsgodkännande finns för den aktuella versionen.
+- Ingen merge, rebase/synk, deploy, databasändring, frontendändring eller LIVE-publicering. Nästa huvudartikel får inte starta.
+
+---
+
 ## Korrigering och artikeluppdatering – 26 december 2026, 08:42 EET
 
 - PR #71:s artikeltext har nu kompletterats med ett fullständigt avsnitt om Sveriges tre skilda infrastrukturlager (svensk nod/50 MEUR-åtagande, Arrhenius/Sweden AI Factory och AI Gigafactory Northern) samt Google/Torsboda och Fossefalls rättsliga invändning. Ny artikeltextcommit: 14c0aa1f80db082c7943121f0f78d3fc9ba507dd. Filen lästes tillbaka; ny blob 7e29c24a2954ce9cb362d3cff929da5bf82f6ce8.
