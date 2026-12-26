@@ -1126,3 +1126,34 @@ Reuters rapporterade den 22 december 2026, med hänvisning till anonyma källor 
 **Bildförslag:** dokumentär bild av italiensk elnäts-/datacenterinfrastruktur eller enkel tidslinje för kandidatur, finansieringsåtaganden, anbud, utvärdering och tilldelning. Märk planerade projekt tydligt; använd inte en konceptbild som om den visade en färdig anläggning.
 
 **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft. Ingen separat chefredaktörsapproval för aktuell commit; ingen publicering.
+
+
+## Redaktionell lägesnot – 26 december 2026
+
+### EuroHPC:s upphandling – ny officiell uppdatering 21 december
+
+EuroHPC JU:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är fortsatt markerad **Open**. Den 21 december publicerade upphandlande myndighet en ny viktig information: den har fått frågor om genomförandet av Phase 2 och om tillgången till samt villkoren för offentlig finansiering från EU och medlemsstaterna. Myndigheten hänvisar anbudsgivarna till Funding & Tenders Portal för ytterligare information och uppdateringar och påminner om deras ansvar att kontrollera portalen regelbundet.
+
+Denna uppdatering ändrar inte de publicerade anbudsfristerna: Lot 2 den **30 december 2026 kl. 17.00 Europe/Luxembourg** och Lot 1 den **4 februari 2027 kl. 17.00 Europe/Luxembourg**. Den officiella utlysningen visar fortfarande inget tilldelningsbeslut vid kontrollen den 26 december.
+
+**Källkritisk betydelse:** Frågor om Phase 2-finansiering och dess villkor visar att den långsiktiga expansionen är beroende av framtida offentlig finansiering och villkor som behöver följas i upphandlingsportalen. Det är inte i sig ett avslag, en ändring av Phase 1-åtaganden eller bevis för att en viss sökande har dragit sig ur. Håll Phase 1:s nuvarande budgetåtaganden åtskilda från Phase 2:s villkorade framtida finansiering.
+
+**Primärkälla:** EuroHPC JU, officiell upphandling, uppdatering 21 december 2026: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+**Oberoende komplettering:** Agence Europe, 27 november 2026, om ändrad Lot 2-frist: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+### Italien – fortsatt osäkerhet, inget formellt tillbakadragande belagt
+
+Reuters rapporterade 22 december, med hänvisning till tre anonyma källor, att TIM och Poste Italiane ifrågasätter den ekonomiska bärkraften i den italienska kandidaturen. TIM:s styrelse väntas diskutera frågan den 29 december. Reuters-uppgifterna har inte ersatts av något officiellt tillbakadragandebesked i de källor som kontrollerats den 26 december. Detta ska fortsatt beskrivas som rapportering från anonyma källor, inte som ett fattat bolags- eller regeringsbeslut.
+
+**Källor:** Reuters, 22 december 2026: https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/ ; oberoende italiensk rapportering som återger Reuters: https://www.corrierecomunicazioni.it/digital-economy/gigafactory-ai-tim-poste-verso-il-ritiro-a-rischio-la-candidatura-italiana-al-progetto-ue/
+
+### Faktakontroll, öppna frågor och status
+
+- **Fastställt:** EuroHPC:s officiella status är Open; uppdateringen 21 december gäller frågor om Phase 2 och offentlig finansiering.
+- **Fastställt:** Lot 2-fristen är 30 december 2026 kl. 17.00 Luxemburg-tid; Lot 1-fristen är 4 februari 2027 kl. 17.00.
+- **Inte fastställt:** vilka konsortier som faktiskt lämnat giltiga anbud; den offentliga utlysningen visar inget tilldelningsbeslut.
+- **Parts-/källuppgift:** Reuters uppgifter om TIM:s och Poste Italianes tvekan samt styrelsemötet 29 december bygger på anonyma källor.
+- **Öppet:** utfallet av TIM:s styrelsemöte, Italiens faktiska anbud, eventuella nya svar i Funding & Tenders Portal och hur Phase 2-finansieringens villkor preciseras.
+- **Bildförslag:** enkel tvåfasgrafik som skiljer Phase 1 från villkorad Phase 2, samt tidslinje för anbudsfristerna. Märk finansiering som villkorad där det är relevant; visa inte planerade anläggningar som driftsatta.
+- **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft. Ingen separat chefredaktörsapproval för aktuell commit; ingen publicering.
