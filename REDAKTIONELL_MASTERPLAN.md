@@ -1,3 +1,51 @@
+## Aktuell arbetskontroll – 27 december 2026, 03:14 EET
+
+### Aktiv huvudartikel
+
+**Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel. PR #71 är Open / Draft och inte mergad. Artikelutkastet har kompletterats med en daterad kontroll av EuroHPC:s officiella utlysning.
+
+- PR #71:s artikelgren: `editorial/europe-ai-infrastructure-review-2026-11-17`.
+- Dagens artikelcommit: `57fd291c2392a7ffa0c8c649e4b3c2374bc4da96`.
+- PR #71:s föregående head före denna uppdatering: `14c0aa1f80db082c7943121f0f78d3fc9ba507dd`.
+- Ingen separat chefredaktörsapproval för dagens version har identifierats. PR #71 ska förbli Draft.
+
+### Källkontroll – EuroHPC 27 december
+
+- EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 kontrollerades 27 december och är fortsatt markerad Open.
+- Senaste daterade upphandlingsuppdatering på sidan är 21 december och gäller frågor om Phase 2 samt villkoren för offentlig finansiering från EU och medlemsstaterna.
+- Lot 2:s anbudsfrist: 30 december 2026 kl. 17.00 Europe/Luxembourg.
+- Lot 1:s anbudsfrist: 4 februari 2027 kl. 17.00 Europe/Luxembourg.
+- Offentliga sidan visar inget tilldelningsbeslut. Eftersom anbud hanteras konfidentiellt kan Open-status inte användas som bevis för vilka konsortier som lämnat anbud.
+- Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Tender Specifications v3: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+- Reuters 22 december om TIM/Poste Italiane är fortsatt uppgift från anonyma källor; den ska inte omformuleras till ett formellt italienskt tillbakadragande.
+
+### GitHub-status 27 december
+
+- PR #71: Open / Draft, inte mergad, head efter dagens artikelcommit ska kontrolleras på nytt; före uppdateringen var head `14c0aa1f80db082c7943121f0f78d3fc9ba507dd`, 106 commits och 12 ändrade filer. Dagens artikelcommit är `57fd291c2392a7ffa0c8c649e4b3c2374bc4da96`.
+- PR #73: Open / Draft, inte mergad, branch `editorial/masterplan-status-2026-11-18-draft-gate`; före dagens dokumentationscommit var head `9a4c212104b5e78b159802454bb8fbe4be9d5c2d`, 220 commits och 40 ändrade filer, mergeable=false.
+- Inga artikelgodkännanden för aktuell PR #71-version. Ingen merge, rebase, cherry-pick eller main-ändring.
+
+### Render och databas – direkt kontroll
+
+- Render-workspace: My Workspace, ID `tea-dbjt81flk1mc73a82rg0`.
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: `not_suspended`, auto-deploy från `main`; senaste Live deployment `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026. AI-infrastrukturdeploymenten `dep-dbt4nouc6qcc73anq15g` är deaktiverad.
+- Backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: `not_suspended`, auto-deploy från `main`; senaste Live deployment `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- Ny Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`: `available`, Free, Frankfurt, PostgreSQL 18, expires 19 januari 2027, `ipAllowList=[]`. Ingen databas- eller anslutningsändring har gjorts.
+
+### Publik route – test 27 december
+
+Direkt curl mot startsida, AI-artikelns hash-route och backend `/api/health` gav DNS-fel `Could not resolve host`, curl exit 6 och HTTP 000 för samtliga. Webbkällans öppningsförsök kunde inte komma åt någon av adresserna. Ingen ny HTTP-status eller sidtext är fastställd. Senaste tidigare lyckade HTTP-kontroll 25 december visade AI-route HTTP 200 med Meta/Ofcom-rubrik över AI-artikelns ingress/brödtext samt backend health HTTP 503; detta är historiskt test, inte dagens resultat.
+
+### Redaktionell spärr
+
+- PR #71 och PR #73 ska förbli Draft.
+- Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts i denna kontroll.
+- PR #38 Synkronicitetsprotokollet är fortsatt parkerad tills artikel 2 har separat versionsbundet chefredaktörsgodkännande, publicerats via ansluten adminväg och faktisk LIVE-kontroll har bekräftat HTTP-status, korrekt rubrik, ingress och fulltext.
+- Övriga huvudspår 3–9 fortsätter endast som källinsamling/evidensnoteringar, inte parallella huvudartiklar.
+
+---
+
 ## Nyhetsuppdatering – 26 december 2026, 08:53 EET
 
 ### Hormuz och sjöfarten
