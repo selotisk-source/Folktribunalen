@@ -1188,3 +1188,24 @@ Reuters rapporterade 22 december, med hänvisning till tre anonyma källor, att 
 - **Öppet:** utfallet av TIM:s styrelsemöte, Italiens faktiska anbud, eventuella nya svar i Funding & Tenders Portal och hur Phase 2-finansieringens villkor preciseras.
 - **Bildförslag:** enkel tvåfasgrafik som skiljer Phase 1 från villkorad Phase 2, samt tidslinje för anbudsfristerna. Märk finansiering som villkorad där det är relevant; visa inte planerade anläggningar som driftsatta.
 - **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft. Ingen separat chefredaktörsapproval för aktuell commit; ingen publicering.
+
+
+## Redaktionell lägeskontroll – 27 december 2026
+
+### EuroHPC – status oförändrad vid dagens kontroll
+
+EuroHPC JU:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 kontrollerades på nytt den 27 december 2026 och är fortfarande markerad **Open**. Den senaste daterade upphandlingsuppdateringen som visas på sidan är fortfarande 21 december: frågor om genomförandet av Phase 2 och om tillgången till och villkoren för offentlig finansiering från EU och medlemsstaterna. Myndigheten hänvisar anbudsgivarna till Funding & Tenders Portal för eventuella kompletteringar.
+
+Anbudsfristerna är oförändrade: Lot 2 den **30 december 2026 kl. 17.00 Europe/Luxembourg** och Lot 1 den **4 februari 2027 kl. 17.00 Europe/Luxembourg**. Den officiella utlysningssidan visar fortfarande inget tilldelningsbeslut. Eftersom anbudsinnehållet hanteras konfidentiellt kan den öppna statusen inte användas för att dra slutsatser om vilka konsortier som faktiskt har lämnat anbud.
+
+**Primärkälla:** EuroHPC JU, EUROHPC-2026-CEI-AIGF-01, kontrollerad 27 december 2026: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+**Kompletterande upphandlingsunderlag:** Tender Specifications v3, avsnitt 12, anger elektronisk inlämning och respektive sista anbudsdag: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+
+**Faktakontroll:** Officiell status och tidsfrister är primärkällebelagda. Att ingen tilldelning visas på den offentliga sidan är inte bevis för att inga anbud har lämnats. Phase 2-frågorna ska inte beskrivas som ett avbrutet program eller som ändrade Phase 1-åtaganden.
+
+**Öppna frågor:** publiceras nya svar i Funding & Tenders Portal före Lot 2-fristen? Vilka konsortier lämnar giltiga anbud? Vilket blir utfallet av TIM:s rapporterade styrelsebehandling den 29 december? Vilka beslut offentliggör EuroHPC efter den konfidentiella utvärderingen?
+
+**Bildförslag:** upphandlingsprocessens tidslinje med tydlig skillnad mellan anbudsfrist, konfidentiell utvärdering och senare beslut om urval/tilldelning. Ingen konceptbild ska presenteras som en befintlig anläggning.
+
+**Status:** daterad kontroll av befintligt komplett utkast; inga nya konsortie- eller tilldelningsuppgifter har kunnat fastställas. PR #71 förblir Draft och saknar separat chefredaktörsgodkännande av aktuell commit.
