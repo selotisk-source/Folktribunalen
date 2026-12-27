@@ -3264,3 +3264,15 @@ SEC-arkiverade Q3 2026-resultat 2 november är fortfarande den senaste identifie
 ### Svenska Gripen över Polen
 
 Regeringens pressmeddelande 6 oktober säger att Sverige avser att från december bidra med en luftförsvarsenhet till skyddet av NATO:s logistikhubb i Polen och beskriver Gripen som tidigare svensk insats för samma uppgift. Denna källa styrker avsikten och den övergripande uppgiften, men inte en specifik flygning eller sortie den 25 december. Källa: https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/
+
+
+## Daily Desk – 27 december 2026, 08:46 EET
+
+- Ny fullständig dagnotering: [editorial/desk-logs/2026-12-27-daily-desk.md](editorial/desk-logs/2026-12-27-daily-desk.md). Filen har skapats och lästs tillbaka från GitHub.
+- PR #71 har fått en redaktionell kommentar med nya faktakontrollpunkter för Finland (Muhos/Kajaani), Frankrike (Alixan), Norge (Tonstad), Danmark (B 39), Sverige (Torsboda/Almåsen) och EuroHPC Lot 2.
+- EuroHPC:s officiella sida är fortsatt Open; Lot 2 stänger 30 december 2026 kl. 17.00 Europe/Luxembourg. Lot 1 stänger 4 februari 2027 kl. 17.00. Ingen tilldelning visas.
+- UKMTO Weekly VRA Overview 25 december anger 176 AIS-/rapportbaserade transiter under föregående sju dagar och trafik cirka 80 procent under nivåerna före konflikten. UKMTO understryker att detta är miniminivåer, inte full trafikvolym.
+- Palantirs senaste identifierade kvartalsrapport är fortsatt Q3 2026 (SEC 2 november); inget Q4-resultat identifierat.
+- Huvudartikel 2 är fortsatt enda aktiva artikel. PR #71 ska hållas Draft tills exakt aktuell commit godkänts. PR #73 är dokumentationsgren. Ingen merge, rebase, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
+- Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. ODJURET UR DJUPET behåller symbolisk parallell utan påstående om historisk påverkan.
+- Återkommande hyllning kvarstår till Gutenberg, Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski; Levski-uppgifter ska styrkas med National Museum Vasil Levski och Bulgariens nationalbibliotek.
