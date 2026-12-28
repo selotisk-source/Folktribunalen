@@ -1209,3 +1209,49 @@ Anbudsfristerna är oförändrade: Lot 2 den **30 december 2026 kl. 17.00 Europe
 **Bildförslag:** upphandlingsprocessens tidslinje med tydlig skillnad mellan anbudsfrist, konfidentiell utvärdering och senare beslut om urval/tilldelning. Ingen konceptbild ska presenteras som en befintlig anläggning.
 
 **Status:** daterad kontroll av befintligt komplett utkast; inga nya konsortie- eller tilldelningsuppgifter har kunnat fastställas. PR #71 förblir Draft och saknar separat chefredaktörsgodkännande av aktuell commit.
+
+
+## Redaktionell lägeskontroll – 28 december 2026
+
+### Tillstånd, miljöprövning och lokalt motstånd – fyra europeiska fall
+
+Den europeiska utbyggnaden visar att politiska mål, markplanering, bygglov, miljöbedömning och faktisk byggstart är skilda steg. Följande fall ska inte sammanblandas till ett generellt europeiskt byggstopp.
+
+**Finland – Googles projekt i Muhos och Kajaani.** Den finska tillstånds- och tillsynsmyndigheten Lupa- ja valvontavirasto (LVV) uppmanade den 6 oktober Tuike Finland Oy att avbryta miljömässigt betydande förberedelsearbeten vid projekten i Muhos och Kajaani-Otanmäki medan respektive miljökonsekvensbedömning pågår. Uppmaningen omfattar bland annat trädfällning, borttagning av ytjord, schaktning, stenbrytning, dränering och anläggning av arbetsvägar. Planering, mätningar och markundersökningar får fortsätta. Myndigheten uppgav att den överväger administrativt tvång om bolaget inte följer uppmaningen. Den 24 november publicerades myndighetens svar på Tuike Finlands redogörelser för vattenhantering och underhåll under avbrottet; handlingen bekräftar att miljöbedömningarna fortfarande är under behandling. Kajaani kommun framhåller samtidigt att de ekologiska undersökningarna i planprocessen inte juridiskt ersätter projektens separata miljöbedömningar.
+
+**Rättslig status:** myndighetsuppmaning att stoppa specificerade förberedelsearbeten under pågående MKB/YVA – inte ett generellt förbud mot projektens fortsatta planering eller ett slutligt avslag på datacenterprojekten.
+
+**Norge – Tonstad DataPark.** Statsförvaltaren beslutade den 10 november att kommunens planbeslut för GreenScales planerade datacenter i Sirdal var ogiltigt. Oberoende rapportering anger att beslutet grundades på brister i den aktuella miljöbedömningen. Den tidigare observationen av berguv var inte den angivna orsaken till att planbeslutet föll. Projektets planerings- och tillståndsläge måste därför beskrivas som rättsligt osäkert; det är inte belägg för att anläggningen har byggts eller att projektbolaget definitivt har övergett projektet.
+
+**Danmark – förslag B 39.** Folketingets officiella ärendesida anger fortfarande statusen *1. beh./Henvist til udvalg*. Förslaget, framlagt den 23 oktober och förstabehandlat den 19 november, ber regeringen införa ett tillfälligt stopp för nya datacenter-tillstånd senast den 1 februari 2027 i väntan på en nationell strategi. Det är ett förslag under utskottsbehandling, inte ett antaget moratorium eller gällande rätt.
+
+**Frankrike – Sesterce i Alixan.** Tribunal administratif de Grenoble meddelade den 10 juli 2026 ett interimistiskt beslut som suspenderade verkställigheten av bygglovet från den 18 december 2025. Domstolen fann att en miljökonsekvensbedömning krävdes och att tillståndets verkställighet därför skulle stoppas. Detta är ett domstolsbeslut om det aktuella bygglovet; det ska inte beskrivas som ett permanent förbud mot all datacenterutbyggnad i Frankrike.
+
+### Källor och evidens
+
+**Primärkällor**
+- Lupa- ja valvontavirasto, 6 oktober 2026, uppmaning om avbrott i förberedelsearbeten: https://www.sttinfo.fi/tiedote/72390663/lupa-ja-valvontavirasto-kehottaa-tuike-finland-oyta-keskeyttamaan-muhoksen-ja-kajaanin-datakeskushankkeiden-valmistelutoimet?lang=fi&publisherId=69821631
+- Lupa- ja valvontavirasto, 24 november 2026, svar om vattenhantering och underhåll: https://www.sttinfo.fi/files/69821631/72532971/565348/fi
+- Kajaani kommun, projektets plan- och MKB-status: https://kajaani.fi/tiedotteet/kajaanin-kaupunki-selventaa-googlen-datakeskushankkeen-etenemista-kajaanissa/
+- Folketinget, B 39, aktuell ärendestatus: https://www.ft.dk/samling/20261/beslutningsforslag/b39/index.htm
+- Tribunal administratif de Grenoble, beslut 10 juli 2026: https://grenoble.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/suspension-du-projet-de-datacenter-a-alixan
+
+**Oberoende rapportering**
+- Data Center Dynamics, 7 december 2026, Tonstad och beslutet 10 november: https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/
+- Euronews/AFP, 3 december 2026, Tonstad: https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre
+
+### Faktakontroll och klassificering
+
+- **Fastställt:** Finland har en myndighetsuppmaning som omfattar specificerade förberedelsearbeten; MKB-processerna fortsätter.
+- **Fastställt:** Kajaani kommun säger uttryckligen att planprocessens naturinventeringar inte ersätter projektets lagstadgade MKB.
+- **Fastställt:** Tonstads kommunala planbeslut ogiltigförklarades den 10 november enligt den rapporterade myndighetsprövningen.
+- **Fastställt:** B 39 är förstabehandlat och hänvisat till utskott; inget nationellt danskt moratorium har därmed trätt i kraft.
+- **Fastställt:** bygglovet i Alixan suspenderades genom domstolsbeslut den 10 juli.
+- **Inte fastställt:** slutlig investeringsstatus, framtida byggstart eller slutligt utfall för respektive projekt.
+- **Tolkning:** fallen visar att tillståndens kvalitet, miljöbedömning och lokal resursplanering kan påverka tidsplan och investeringsrisk. De bevisar inte i sig att Europas AI-infrastrukturprogram som helhet har stoppats.
+
+**Bildförslag:** fyrdelad karta/tidslinje med Finland, Norge, Danmark och Frankrike. Varje markör ska ange rättslig kategori – myndighetsuppmaning, ogiltigförklarat planbeslut, utskottsbehandlat förslag respektive interimistiskt suspenderat bygglov. Använd inte samma symbol för samtliga.
+
+**Öppna frågor:** publiceras nya handlingar från LVV om Tuike Finland efter den 24 november? Överklagas eller omprövas Tonstadbeslutet? När behandlar danska utskottet B 39? Vad blir nästa processuella steg i Alixan efter suspensionsbeslutet?
+
+**Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell version saknas. Ingen publicering.
