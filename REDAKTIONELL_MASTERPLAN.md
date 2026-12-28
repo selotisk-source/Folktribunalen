@@ -3276,3 +3276,56 @@ Regeringens pressmeddelande 6 oktober säger att Sverige avser att från decembe
 - Huvudartikel 2 är fortsatt enda aktiva artikel. PR #71 ska hållas Draft tills exakt aktuell commit godkänts. PR #73 är dokumentationsgren. Ingen merge, rebase, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
 - Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. ODJURET UR DJUPET behåller symbolisk parallell utan påstående om historisk påverkan.
 - Återkommande hyllning kvarstår till Gutenberg, Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski; Levski-uppgifter ska styrkas med National Museum Vasil Levski och Bulgariens nationalbibliotek.
+
+
+## Arbetskontroll – 28 december 2026, 03:05 EET
+
+### Aktiv huvudartikel och GitHub
+
+**Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel.
+
+- PR #71: Open / Draft, inte mergad; aktuell head `ac14bdbff08849cd02c69cfeb5e74da4ddb38e07`; 108 commits, 12 ändrade filer; GitHub anger `mergeable=false`.
+- Dagens artikeländring: daterad sektion om Finland (LVV:s uppmaning om avbrott i specificerade förberedelsearbeten under pågående YVA), Norge (Tonstads kommunala planbeslut ogiltigförklarat), Danmark (B 39 förstabehandlat/hänvisat till utskott) och Frankrike (Alixans bygglov interimistiskt suspenderat). Full text har lästs tillbaka från PR-grenen.
+- PR #71 saknar separat chefredaktörsgodkännande för exakt aktuell head. PR ska förbli Draft. Ingen rebase, merge, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+- PR #73: Open / Draft, inte mergad; head före denna masterplanuppdatering `134e29950b7a9d31d8edb5c93c80b356569fa159`; 223 commits, 41 ändrade filer; `mergeable=false`. Dagens masterplanuppdatering görs enbart i denna Draft-gren.
+- Main-filens senast lästa arbetskontroll är daterad 23 december 2026; denna notering i PR #73 ersätter inte main och är inte publicerad.
+
+### EuroHPC – kontroll 28 december
+
+- Officiell utlysning EUROHPC-2026-CEI-AIGF-01 är fortsatt markerad **Open**.
+- Senaste daterade upphandlingsmeddelande på EuroHPC-sidan är 21 december och gäller frågor om Phase 2 och villkoren/tillgången till offentlig finansiering.
+- Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 Europe/Luxembourg; Lot 1:s frist är 4 februari 2027 kl. 17.00 Europe/Luxembourg.
+- EuroHPC:s offentliga utlysningssida visar inget tilldelningsbeslut. Eftersom anbud hanteras konfidentiellt kan Open-status inte användas som bevis för vilka konsortier som lämnat in anbud.
+- Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Tender Specifications v3, avsnitt 12: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+
+### Nya europeiska tillståndsfall – källklassificering
+
+- **Finland:** LVV:s uppmaning 6 oktober till Tuike Finland gäller specificerade miljömässigt betydande förberedelsearbeten i Muhos och Kajaani-Otanmäki medan MKB-processerna pågår. Myndighetens svar 24 november bekräftar att processerna fortfarande är under behandling. Kajaani kommun säger att planprocessens naturinventeringar inte ersätter projektets MKB. Detta är inte ett generellt stopp för planering eller slutligt avslag. Källor: https://www.sttinfo.fi/tiedote/72390663/lupa-ja-valvontavirasto-kehottaa-tuike-finland-oyta-keskeyttamaan-muhoksen-ja-kajaanin-datakeskushankkeiden-valmistelutoimet?lang=fi&publisherId=69821631 ; https://www.sttinfo.fi/files/69821631/72532971/565348/fi ; https://kajaani.fi/tiedotteet/kajaanin-kaupunki-selventaa-googlen-datakeskushankkeen-etenemista-kajaanissa/
+- **Norge:** Statsförvaltaren ogiltigförklarade kommunens planbeslut för Tonstad 10 november; DCD:s rapportering 7 december anger brist i aktuell miljöbedömning och att berguvsobservationen inte var den angivna orsaken. Källa: https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/
+- **Danmark:** Folketingets B 39 är fortsatt `1. beh./Henvist til udvalg`. Förslaget har inte blivit ett nationellt moratorium. Källa: https://www.ft.dk/samling/20261/beslutningsforslag/b39/index.htm
+- **Frankrike:** Tribunal administratif de Grenoble suspenderade 10 juli 2026 verkställigheten av bygglovet för Sesterce i Alixan i avvaktan på miljöbedömning. Det är ett interimistiskt beslut om detta bygglov, inte ett generellt franskt förbud. Källa: https://grenoble.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/suspension-du-projet-de-datacenter-a-alixan
+
+### Render – direkt kontrollerad 28 december
+
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: `not_suspended`, auto-deploy från `main`. Senaste Live deployment `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026; meddelande “Set Meta Ofcom as current lead story”. AI-infrastrukturdeployment `0df0bf37902287b6bab130d727ec1b862a7bb262` är deaktiverad.
+- Backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: `not_suspended`, auto-deploy från `main`. Senaste Live deployment `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`: `available`, `not_suspended`, Free, Frankfurt, PostgreSQL 18, utgångsdatum 19 januari 2027. `ipAllowList=[]`; ingen extern SQL-anslutning eller schema-/databasändring har genomförts.
+- Ingen deployment har startats i denna arbetsrunda.
+
+### Publik route – test 28 december
+
+- `https://folktribunalen.onrender.com/`: curl DNS-fel, exit 6, HTTP 000.
+- `https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur`: samma DNS-fel, exit 6, HTTP 000.
+- `https://folktribunalen-editorial.onrender.com/api/health`: samma DNS-fel, exit 6, HTTP 000.
+- Webbläsaröppning av alla tre adresser misslyckades också. Ingen aktuell HTTP-status eller sidtext kan fastställas.
+- Senaste tidigare lyckade HTTP-kontroll är 25 december: startsida och AI-route HTTP 200, men route-H1 var felaktigt Meta/Ofcom medan ingress och artikelkropp var AI-infrastruktur; backend health HTTP 503. Den observationen är historisk och kunde inte upprepas 28 december.
+
+### Redaktionell kö och spärr
+
+- PR #71 är fortsatt enda aktiva huvudartikel.
+- PR #38 Synkronicitetsprotokollet är parkerad.
+- Huvudspår 4–9 och serierna ODJURET UR DJUPET, Skaga kapell, Religion, Folket och Tradition fortsätter som research/evidensnoteringar, inte parallella huvudartiklar.
+- Återkommande hyllningar i varje utgåva: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski. Levski-underlaget ska länka National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbiblioteks digitala anteckningsbok; arkivfakta skiljs från hyllning/tolkning och citat kontrolleras mot original.
+- Nästa arbetskontroll: följ EuroHPC:s Funding & Tenders Portal före och efter Lot 2-fristen 30 december; kontrollera TIM:s offentliga styrelsebesked efter det rapporterade mötet 29 december; fortsätt faktakontroll och redigering utan att ändra PR-status.
+- Inget artikelbundet godkännande av aktuell PR #71-head finns dokumenterat. Ingen merge, cherry-pick, deploy, DB-/frontendändring eller publicering. Nästa huvudartikel får inte startas före separat godkännande, ansluten adminpublicering och korrekt faktisk LIVE-kontroll av artikel 2.
