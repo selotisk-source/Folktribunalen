@@ -1,3 +1,60 @@
+## Aktuell arbetskontroll – 29 december 2026, 02:46 EET
+
+### Aktiv huvudartikel
+**Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel. PR #71 är Open / Draft, inte mergad. Ingen separat chefredaktörsapproval för aktuell head har identifierats.
+
+- PR #71: branch `editorial/europe-ai-infrastructure-review-2026-11-17`; senaste kontrollerade head `356a4119c55623eabbdf9a4545ee503d3974fa32`; 109 commits; 13 ändrade filer; GitHub `mergeable=true`.
+- Artikelns fulltext har en daterad komplettering till 28 december om Finland, Norge, Danmark och Frankrike. Fulltexten återlästes från PR-branchen; blob `834bfd600191911518d89dabe23d71260294bb1b`.
+- PR-kommentar 28 december bekräftar att den senaste evidensnoten är `editorial/evidence-notes/2026-12-28-eurohpc-ai-factories-vs-gigafactories.md`, commit/head vid kontroll `356a4119c55623eabbdf9a4545ee503d3974fa32`.
+- Det enda dokumenterade äldre versionsbundna godkännandet gäller `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; det omfattar inte aktuell version.
+- PR #38 Synkronicitetsprotokollet förblir parkerad tills artikel 2 har separat versionsbundet LIVE-godkännande, gått via ansluten adminväg och faktisk publik route har kontrollerats med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+### EuroHPC – ny kontroll 29 december
+EuroHPC:s officiella utlysning `EUROHPC-2026-CEI-AIGF-01` är fortfarande markerad **Open** vid dagens webbsökning. Senaste daterade upphandlingsuppdatering på sidan är 21 december och gäller frågor om Phase 2 samt tillgången till och villkoren för offentlig finansiering.
+
+- Lot 2 anbudsfrist: **30 december 2026 kl. 17.00 Europe/Luxembourg**.
+- Lot 1 anbudsfrist: **4 februari 2027 kl. 17.00 Europe/Luxembourg**.
+- Den offentliga utlysningssidan visar inget tilldelningsbeslut.
+- Anbud hanteras konfidentiellt; Open-status bevisar inte vilka konsortier som faktiskt lämnat in anbud.
+- Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Tender Specifications v3, inklusive utvärderings-/tilldelningsprocess: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+- Agence Europe, 27 november, om Lot 2-fristens förlängning: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+### GitHub-status 29 december
+- PR #71: Open / Draft; inte mergad; aktuell head `356a4119c55623eabbdf9a4545ee503d3974fa32`; 109 commits; 13 ändrade filer; mergeable=true. PR-diskussionen innehåller äldre versionsbundna godkännanden men inget som godkänner aktuell head.
+- PR #73: Open / Draft; inte mergad; branch `editorial/masterplan-status-2026-11-18-draft-gate`; 226 commits; 42 ändrade filer; mergeable=false. Denna masterplanuppdatering skrivs endast till PR #73:s Draft-branch.
+- `main` ändras inte av denna arbetsrunda.
+- Ingen rebase, synk, merge, cherry-pick, deploy, databasändring, frontendändring eller publicering.
+
+### Render och Postgres – direkt kontroll 29 december
+Render workspace: My Workspace.
+
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: `not_suspended`, auto-deploy från `main`. Senaste Live deployment `dep-dbt4qddg1s2s738p7bmg`, commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026. Föregående AI-infrastrukturdeployment `0df0bf37902287b6bab130d727ec1b862a7bb262` är deaktiverad.
+- Redaktionell backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: `not_suspended`, auto-deploy från `main`. Senaste Live deployment `dep-dblq3nafngtc73c0l87g`, commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- Ny Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`: `available`, `not_suspended`, Free, Frankfurt, PostgreSQL 18, `ipAllowList=[]`, expiresAt `2027-01-19T01:44:54Z`. Ingen SQL-anslutning, schemaändring, migrering eller miljövariabeländring har gjorts.
+- Kodgranskningens tidigare blockerare kvarstår: statisk frontend använder hårdkodade artikeldata; adminens relativa API-anrop och backendens origin är inte end-to-end-kopplade; publiceringsmodellen binder inte beslutet till exakt godkänd GitHub-commit.
+
+### Publik route – direkta tester 29 december
+Nya curl-försök från arbetsmiljön mot:
+- https://folktribunalen.onrender.com/
+- https://folktribunalen.onrender.com/#/artikel/europas-ai-infrastruktur
+- https://folktribunalen-editorial.onrender.com/api/health
+
+Samtliga misslyckades med `Could not resolve host`, curl exit 6; ingen HTTP-status erhölls. Webbläsaröppning av frontend och backend health gav också att URL:erna inte var åtkomliga via verktyget. Därför kan varken den tidigare H1-mismatchen från 25 december eller backendens tidigare HTTP 503 omtestas idag. Ingen aktuell LIVE-kontroll av artikelns rubrik, ingress eller fulltext.
+
+### Redaktionell status och återkommande hyllningar
+Huvudspår 1 är tidigare publicerat. Huvudspår 2 är enda aktiva huvudartikel. Huvudspår 3 – Synkronicitetsprotokollet – och huvudspår 4–9 förblir parkerade/research. Inga parallella huvudartiklar startas.
+
+Varje utgåva ska fortsätta ge plats åt Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (Васил Левски; Vasil Ivanov Kunchev, 1837–1873). Levski-materialet ska bygga på museets dokumentarv och nationalbibliotekets digitala anteckningsbok:
+- https://vlevskimuseum-bg.org/en/documentary-heritage/
+- https://www.nationallibrary.bg/levski/
+Skilj arkivbelagda uppgifter från hyllning/tolkning; citera inte Levski utan kontroll mot originaltext.
+
+### Beslut och spärr
+PR #71 och PR #73 ska förbli Draft. Aktuell artikelcommit saknar separat chefredaktörsgodkännande. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering. Nästa huvudartikel får inte startas före korrekt LIVE-kontroll av artikel 2 efter uttryckligt godkännande.
+
+---
+
 ## Aktuell arbetskontroll – 27 december 2026, 03:14 EET
 
 ### Aktiv huvudartikel
