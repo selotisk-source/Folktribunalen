@@ -9,7 +9,7 @@
 - Kommissionens programöversikt anger 19 AI Factories och 13 Antennas separat från upphandlingen om upp till sju AI Gigafactories.
 
 ### Hormuz
-- IMO:s register visar 187 bekräftade incidenter per 28 december i Hormuz och det bredare Mellanösternområdet.
+- IMO:s register visar 187 bekräftade incidenter och 32 bekräftade dödsfall bland sjöfolk per 28 december i Hormuz och det bredare Mellanösternområdet.
 - OCEAN FREEDOM skadades i Hormuz 28 december; en sjöfarare skadades. SPM COLOSSUS skadades 26 december.
 - Reuters 29 december återger UKMTO-uppgifter om två tankfartyg träffade av okända projektiler nära Oman 28 december; en besättningsmedlem skadades på det ena, det andra rapporterade säker besättning och ingen miljöpåverkan.
 - Dubbelräkning mellan IMO/UKMTO/JMIC ska undvikas.
