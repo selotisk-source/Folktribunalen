@@ -36,7 +36,7 @@ https://www.eurohpc-ju.europa.eu/ai-factories_en
 IMO:s register:
 https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
 
-IMO anger 187 bekräftade incidenter per 28 december 2026 i Hormuz och det bredare Mellanösternområdet. Registret listar:
+IMO anger 187 bekräftade incidenter och 32 bekräftade dödsfall bland sjöfolk per 28 december 2026 i Hormuz och det bredare Mellanösternområdet. Registret listar:
 - 28 december: OCEAN FREEDOM skadad i Hormuzsundet; en sjöfarare skadad.
 - 26 december: SPM COLOSSUS skadad i Hormuzsundet.
 - 24 december: AL TARF skadad i Omanbukten; två sjöfarare omkom och tre skadades.
