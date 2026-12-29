@@ -15,6 +15,16 @@ Samtidigt tar flera europeiska initiativ form: BRAIN++ i Sofia, en planerad giga
 Den centrala frågan är därför inte bara vem som bygger Europas AI-infrastruktur. Det är vem som får tillgång till elen, vem som tar investeringsrisken och vem som i slutänden betalar när planerna inte går ihop.
 
 
+## Redaktionell lägesnot – 29 december 2026
+
+EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är vid kontroll den 29 december fortfarande markerad Open. Lot 2:s anbudsfrist är 30 december 2026 kl. 17.00 Luxemburg-tid och Lot 1:s frist är 4 februari 2027 kl. 17.00 Luxemburg-tid. Uppdateringen den 21 december hänvisar frågor om fas 2 och villkoren för offentlig finansiering till Funding & Tenders Portal. Den offentliga utlysningssidan visar inget tilldelningsbeslut. Eftersom anbuden hanteras konfidentiellt kan den öppna statusen inte användas som bevis för vilka konsortier som lämnat in anbud. (Primärkälla: EuroHPC JU, https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en; oberoende komplettering: Agence Europe, 27 november 2026.)
+
+Italiens kandidatur är ytterligare försvagad. Reuters rapporterade den 28 december, med hänvisning till två personer med insyn, att Telecom Italia (TIM) ställt in det planerade styrelsemötet den 29 december som skulle behandla en italiensk ansökan. TIM och Poste Italiane väntades leda konsortiet. Bolagen och regeringsföreträdare avböjde enligt Reuters att kommentera. Uppgiften gör ett italienskt anbud före fristen mindre sannolikt, men den bevisar inte att Italien formellt dragit tillbaka en kandidatur eller definitivt avstår från att lämna in ett anbud. (Reuters, 28 december 2026, https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/.)
+
+Europeiska kommissionens aktuella AI Factories-sida skiljer mellan 19 AI Factories och 13 AI Factory Antennas å ena sidan och den separata upphandlingen av upp till sju AI Gigafactories å den andra. Programnivåerna får inte summeras som om de avsåg samma typ av anläggning eller samma tilldelningsomgång. (Primärkälla: https://digital-strategy.ec.europa.eu/en/policies/ai-factories.)
+
+**Faktakontroll:** Upphandlingsfrister och publicerad status är primärkällebelagda. TIM-uppgiften är Reutersrapportering baserad på två anonyma källor. Ingen vinnare, inlämnad italiensk offert eller formellt tillbakadragande påstås.
+
 ## Redaktionell lägesnot – 22 december 2026
 
 EuroHPC:s officiella utlysning EUROHPC-2026-CEI-AIGF-01 är fortfarande markerad **Open** vid kontroll den 22 december. Lot 2 har sista anbudsdag **30 december 2026 kl. 17.00** och Lot 1 **4 februari 2027 kl. 17.00**, Luxemburg-tid. Fristen för frågor om Lot 2 passerade 9 december. Utlysningen visar ingen tilldelning eller vinnare. Upphandlingsstatus ska inte beskrivas som bevis för att ett konsortium har valts eller att en gigafabrik byggts. (Primärkälla: EuroHPC JU, https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en, kontrollerad 22 december 2026.)
