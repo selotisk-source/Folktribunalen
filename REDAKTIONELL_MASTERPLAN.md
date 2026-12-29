@@ -1,4 +1,4 @@
-## Aktuell arbetskontroll – 29 december 2026, 02:46 EET
+## Aktuell arbetskontroll – 29 december 2026, 08:52 EET
 
 ### Aktiv huvudartikel
 **Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel. PR #71 är Open / Draft, inte mergad. Ingen separat chefredaktörsapproval för aktuell head har identifierats.
@@ -8,6 +8,13 @@
 - PR-kommentar 28 december bekräftar att den senaste evidensnoten är `editorial/evidence-notes/2026-12-28-eurohpc-ai-factories-vs-gigafactories.md`, commit/head vid kontroll `356a4119c55623eabbdf9a4545ee503d3974fa32`.
 - Det enda dokumenterade äldre versionsbundna godkännandet gäller `3fd648ab3ff197eb7099ff8b9149fdd70a79fa93`; det omfattar inte aktuell version.
 - PR #38 Synkronicitetsprotokollet förblir parkerad tills artikel 2 har separat versionsbundet LIVE-godkännande, gått via ansluten adminväg och faktisk publik route har kontrollerats med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+### Ny utveckling efter morgonens sökning – 29 december
+Reuters rapporterade 28 december att TIM ställt in det planerade styrelsemötet den 29 december om Italiens AI-gigafabrikskandidatur. Uppgiften kommer från två personer med insyn; TIM, Poste Italiane och regeringsföreträdare kommenterade inte. Det är en stark signal om att italienskt anbud är osannolikt, men inte ett formellt tillbakadragande. Källa: https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/.
+
+IMO:s register visar 187 bekräftade regionala incidenter per 28 december. OCEAN FREEDOM skadades i Hormuz den 28 december med en skadad sjöfarare; SPM COLOSSUS skadades 26 december. Reuters 29 december återger två UKMTO-rapporter om tankfartyg träffade nära Oman 28 december. Händelser ska matchas innan summering för att undvika dubbelräkning. Källor: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx ; https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/.
+
+C-SPAN:s briefing anger att 120:e kongressen tillträder 3 januari 2027 med D-majoriteter 260–175 i representanthuset och 56–44 i senaten. AP rapporterar att demokratiska ledare förbereder kongressåtgärder efter Kuba-insatsen; det är kommande tillsyn/konflikt, inte redan genomförd åtgärd.
 
 ### EuroHPC – ny kontroll 29 december
 EuroHPC:s officiella utlysning `EUROHPC-2026-CEI-AIGF-01` är fortfarande markerad **Open** vid dagens webbsökning. Senaste daterade upphandlingsuppdatering på sidan är 21 december och gäller frågor om Phase 2 samt tillgången till och villkoren för offentlig finansiering.
