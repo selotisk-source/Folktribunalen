@@ -50,3 +50,24 @@ Primärkälla: https://valtioneuvosto.fi/-/10623/eurooppalaisiin-tekoalygigateht
 **Bildförslag:** enkel tidslinje för Lot 2/Lot 1 och jämförelsetabell för svenska/finska compute-åtaganden. Märk åtaganden som villkorade framtida köp, inte som färdig finansiering av byggnation.
 
 **Publiceringsstatus:** evidensnot för PR #71, Draft. Ingen separat huvudartikel och inget godkännande.
+
+
+## Finland – officiellt villkorat köpåtagande (16 december 2026)
+
+Det finska statsrådet uppger att riksdagen bemyndigat Valtori att ingå avtal om köp av beräkningskapacitet upp till 80 miljoner euro från ett ännu inte utvalt gigafabriksprojekt. Åtagandet gäller endast Phase 1 och ett av Finlands villkor är att fabriken placeras i Finland. Regeringen säger uttryckligen att åtagandet inte garanterar att en fabrik etableras i Finland; urval och avtal återstår. Preliminärt väntas avtal tidigast våren 2027.
+
+Primärkälla: Finnish Government, Ministry of Finance, 16 December 2026:
+https://valtioneuvosto.fi/en/-/10623/investments-in-european-ai-gigafactories-move-forward?languageId=en_US
+
+**Jämförelseregel:** Finlands upp till 80 miljoner euro och Sveriges upp till 50 miljoner euro får inte jämföras som identiska bidrag. Båda är åtaganden om köp av framtida beräkningskapacitet, men villkor, fas, mottagare, tidsprofil och rättslig mekanism måste redovisas var för sig.
+
+## Kontrollpunkt 30 december
+
+EuroHPC:s officiella sida visar Lot 2 med sista anbudsdag 30 december 2026 kl. 17.00 Europe/Luxembourg och Lot 1 den 4 februari 2027 kl. 17.00. Sidan är markerad Open och visar inget tilldelningsbeslut vid kontrollen. Den offentliga sidan bekräftar inte vilka konsortier som lämnat anbud.
+
+Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+Oberoende komplettering: Agence Europe, 27 november 2026:
+https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+Reuters 28 december om TIM:s inställda styrelsemöte är baserad på två anonyma källor och ska inte omformuleras till ett formellt italienskt tillbakadragande:
+https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/
