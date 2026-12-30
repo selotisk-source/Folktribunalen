@@ -1,3 +1,57 @@
+## Aktuell arbetskontroll – 30 december 2026, 03:09 EET
+
+### Aktiv huvudartikel
+
+**Huvudspår 2 – Europas AI-infrastruktur** är fortsatt enda aktiva huvudartikel. PR #71 är Open / Draft och inte mergad. Dagens artikeluppdatering har lagts till i befintlig komplett artikel och lästs tillbaka från GitHub.
+
+- PR #71 branch: `editorial/europe-ai-infrastructure-review-2026-11-17`.
+- Dagens artikeltextcommit: `06965eb68ca80fe050c1484e954ce17566effded`.
+- Dagens evidensnotcommit: `6da068bed16b83a2181e3c6127b944c63d36e643`.
+- Evidensnot: `editorial/evidence-notes/2026-12-30-eurohpc-lot2-italy-finland.md`.
+- Nytt underlag: EuroHPC Lot 2-frist 30 december kl. 17.00 Luxemburg-tid; Reuters 28 december om inställt TIM-styrelsemöte; Finlands statsråds uppgift om villkorat Phase 1-åtagande upp till 80 miljoner euro, endast om vald fabrik ligger i Finland. Inget av detta utgör bevis för faktisk tilldelning eller färdig fabrik.
+- PR #71:s äldre godkännande täcker inte dagens version. Separat chefredaktörsgodkännande saknas.
+- PR #38 Synkronicitetsprotokollet förblir parkerad tills artikel 2 har separat versionsbundet godkännande, gått via ansluten adminväg och faktisk publik route har kontrollerats med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+### EuroHPC – kontroll 30 december
+
+- Officiell utlysning EUROHPC-2026-CEI-AIGF-01 är markerad Open.
+- Lot 2: sista anbudsdag 30 december 2026 kl. 17.00 Europe/Luxembourg.
+- Lot 1: sista anbudsdag 4 februari 2027 kl. 17.00 Europe/Luxembourg.
+- EuroHPC-sidan anger att Lot 2-fristen förlängdes 25 november och att uppdateringen 21 december gäller frågor om Phase 2 och offentlig finansiering.
+- Ingen tilldelning visas. Open-status bevisar inte vilka konsortier som lämnat in anbud.
+- Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Agence Europe, 27 november: https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december
+
+### Italien och Finland
+
+- Reuters 28 december rapporterar att TIM ställt in planerat styrelsemöte 29 december om Italiens kandidatur. Reuters hänvisar till personer med insyn; bolagen och regeringsföreträdare kommenterade inte. Detta är inte ett formellt tillbakadragande eller bevis för uteblivet anbud. https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/
+- Finlands statsråd uppger att Valtori fått mandat att ingå avtal om beräkningskapacitet upp till 80 miljoner euro. Åtagandet gäller endast Phase 1 och förutsätter att den valda fabriken ligger i Finland. Statsrådet säger att detta inte innebär att en fabrik redan kommer att etableras; urval/avtal väntas tidigast våren 2027. https://valtioneuvosto.fi/-/10623/eurooppalaisiin-tekoalygigatehtaisiin-panostaminen-etenee-seuraavaan-vaiheeseen?languageId=sv_SE
+
+### GitHub-status 30 december
+
+- PR #71: Open / Draft, merged=false, mergeable=true, head efter dagens skrivningar ska kontrolleras på nytt. Dagens artikelcommit `06965eb68ca80fe050c1484e954ce17566effded`; evidensnotcommit `6da068bed16b83a2181e3c6127b944c63d36e643`.
+- PR #73: Open / Draft, merged=false, mergeable=false vid senaste metadatahämtning; head före denna masterplanuppdatering `d3cfe48f185bddc36616d25da533eb8c4b947ca3`, 231 commits och 43 ändrade filer.
+- Review submissions: PR #71 0; PR #73 0. Inget aktuellt versionsbundet chefredaktörsgodkännande har identifierats.
+- `main` ändras inte. Ingen merge, rebase, cherry-pick eller publicering.
+
+### Render – direkt kontrollerat 30 december
+
+Workspace My Workspace, ID `tea-dbjt81flk1mc73a82rg0`.
+
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: static_site, branch main, autoDeploy yes, status not_suspended, public URL https://folktribunalen.onrender.com. Render events-listan för senaste sju dagarna returnerade tom lista; senaste servicekonfigurationens updatedAt är 16 november. Ingen ny deployment har identifierats i denna kontroll.
+- Backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: web_service, branch main, autoDeploy yes, status not_suspended, public URL https://folktribunalen-editorial.onrender.com. Events-listan för senaste sju dagarna returnerade tom lista; servicekonfigurationens updatedAt är 4 november. Ingen ny deployment har identifierats i denna kontroll.
+- Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`: available, not_suspended, Free, Frankfurt, PostgreSQL 18, ipAllowList tom, expiresAt `2027-01-19T01:44:54Z`. Ingen SQL-anslutning, schemaändring, migrering eller miljövariabeländring har gjorts.
+
+### Publik route – direkta tester 30 december 03:09 EET
+
+Curl mot startsidan, AI-artikelns hash-route och backend `/api/health` gav alla `Could not resolve host`, curl exit 6 och HTTP 000. Ingen HTTP-status eller sidtext erhölls. Därmed kan aktuell rubrik, ingress och fulltext inte kontrolleras LIVE. Render `not_suspended` är inte bevis på fungerande publik route.
+
+### Beslut och spärr
+
+PR #71 och PR #73 ska förbli Draft. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering. Huvudartikel 2 är enda aktiva huvudartikel. Övriga spår fortsätter endast som källinsamling/evidensnoteringar. Återkommande hyllningar till Gutenberg, Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski kvarstår; Levski ska fortsatt källbeläggas med museets dokumentarv och nationalbibliotekets anteckningsbok.
+
+---
+
 ## Aktuell arbetskontroll – 29 december 2026, 08:52 EET
 
 ### Aktiv huvudartikel
