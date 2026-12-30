@@ -3488,3 +3488,17 @@ Regeringens pressmeddelande 6 oktober säger att Sverige avser att från decembe
 - PR #71 och #73 förblir Draft. Ingen merge, rebase, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering.
 - Följ TIM:s rapporterade styrelsebehandling 29 december och EuroHPC Lot 2-fristen 30 december. Kontrollera efter fristen endast offentliga officiella besked; bidderidentiteter och innehåll är konfidentiella enligt upphandlingsvillkoren.
 - Efter separat uttryckligt godkännande av exakt aktuell artikelcommit: endast ansluten adminväg, följt av faktisk HTTP-status och kontroll av korrekt rubrik, ingress och fulltext. Först därefter får nästa huvudartikel starta.
+
+
+## Arbetskontroll – 30 december 2026, 08:29 EET
+
+- PR #71 kontrollerad via GitHub: Open / Draft, merged=false, mergeable=true, head före dagens ändringar `6da068bed16b83a2181e3c6127b944c63d36e643`, 114 commits och 15 ändrade filer. Dagens artikeluppdatering och evidensnot har lagts till på samma Draft-branch. Ingen separat chefredaktörsapproval för aktuell head.
+- PR #73: Open / Draft, merged=false, mergeable=false, head före dagens logg `69fb8c657eb4c65cb77f0e5cd9464ede077e2251`, 232 commits och 43 ändrade filer. Ingen rebase eller konfliktlösning.
+- EuroHPC:s officiella sida visar Lot 2 sista anbudsdag 30 december 2026 kl. 17.00 Europe/Luxembourg och Lot 1 den 4 februari 2027 kl. 17.00. Sidan är fortfarande markerad Open vid morgonkontrollen; inget tilldelningsbeslut visas. Open-status bekräftar inte vilka konsortier som lämnat in anbud.
+- Finlands statsråd 16 december: villkorat åtagande upp till €80m för köp av beräkningskapacitet från ännu ej utvalt projekt, endast Phase 1, med krav att fabriken placeras i Finland. Regeringen säger att åtagandet inte garanterar etablering; avtal väntas preliminärt tidigast våren 2027. Primärkälla https://valtioneuvosto.fi/en/-/10623/investments-in-european-ai-gigafactories-move-forward?languageId=en_US.
+- Sveriges separata åtagande upp till €50m över fem år enligt riksdagens beslut 21 oktober och regeringens besked 22 oktober. Beloppen ska inte behandlas som identiska bidrag; jämför villkor, fas och mekanism.
+- Reuters 28 december om TIM:s inställda styrelsemöte bygger på två anonyma källor; det är inte ett formellt italienskt tillbakadragande.
+- Render-listan innehåller frontend och backend som aktiva/ej suspenderade, auto-deploy från main. Postgres som tidigare benämndes `folktribunalen-editorial-db` saknas i aktuell listning av fyra tjänster. Databasstatus/resurs-ID/billing är därmed inte fastställda i denna kontroll; ingen DB-ändring.
+- Ingen direkt HTTP-kontroll genomförd i denna körning. Senaste dokumenterade test 28 december gav DNS exit 6 / HTTP 000 för startsida, AI-route och backend health; historiskt resultat, inte dagens test.
+- Huvudartikel 2 fortsatt enda aktiva artikel; PR #38 Synkronicitetsprotokollet parkerad. Separata projekt och hyllningskrav kvarstår.
+- Ingen merge, rebase, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering. PR #71 och #73 förblir Draft.
