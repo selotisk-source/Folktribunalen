@@ -1265,3 +1265,18 @@ Den europeiska utbyggnaden visar att politiska mål, markplanering, bygglov, mil
 **Öppna frågor:** publiceras nya handlingar från LVV om Tuike Finland efter den 24 november? Överklagas eller omprövas Tonstadbeslutet? När behandlar danska utskottet B 39? Vad blir nästa processuella steg i Alixan efter suspensionsbeslutet?
 
 **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell version saknas. Ingen publicering.
+
+
+## Redaktionell lägesnot – 30 december 2026, 03:09 EET
+
+EuroHPC:s officiella utlysningssida för EUROHPC-2026-CEI-AIGF-01 kontrollerades på nytt den 30 december. Den är fortfarande markerad **Open**. Lot 2:s anbudsfrist är i dag, **30 december 2026 kl. 17.00 Europe/Luxembourg**; Lot 1:s frist är **4 februari 2027 kl. 17.00 Europe/Luxembourg**. Den officiella sidan anger att fristen för Lot 2 förlängdes den 25 november och att uppdateringen den 21 december gäller frågor om Phase 2 och offentlig finansiering. Ingen tilldelning visas. Open-status är inte bevis för vilka konsortier som faktiskt lämnat in anbud. (Primärkälla: EuroHPC JU, https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en; oberoende komplettering: Agence Europe, 27 november 2026, https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december.)
+
+Reuters rapporterade den 28 december att TIM ställt in det planerade styrelsemötet den 29 december om Italiens kandidatur. Reuters uppger att detta gör ett italienskt anbud före fristen allt mindre sannolikt. Uppgiften bygger på personer med insyn; TIM, Poste Italiane och regeringsföreträdare kommenterade inte. Det finns därmed fortfarande inget verifierat formellt tillbakadragande och ingen offentlig bekräftelse av att ett anbud uteblir. (Reuters, 28 december 2026, https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/.)
+
+Finlands statsråd publicerade i december en viktig jämförelse med Sveriges åtagande. Finland har bemyndigat Valtori att ingå avtal om beräkningskapacitet upp till **80 miljoner euro**, men åtagandet gäller endast Phase 1 och förutsätter att den valda fabriken ligger i Finland. Statsrådet betonar uttryckligen att detta ännu inte innebär att en gigafabrik kommer att etableras i Finland; urval och avtal väntas tidigast våren 2027. Det finska beloppet ska därför inte beskrivas som ett beviljat byggbidrag eller som ett ovillkorligt åtagande för en redan beslutad anläggning. (Primärkälla: Finlands statsråd, publicerad december 2026, https://valtioneuvosto.fi/-/10623/eurooppalaisiin-tekoalygigatehtaisiin-panostaminen-etenee-seuraavaan-vaiheeseen?languageId=sv_SE.)
+
+**Faktakontroll:** EuroHPC-frister och utlysningsstatus är primärkällebelagda. TIM-uppgiften är oberoende rapportering med anonyma källor och inte ett formellt beslut. Finlands 80 miljoner euro är ett villkorat Phase 1-åtagande för framtida beräkningskapacitet, inte bevis på en etablerad fabrik. Sveriges och Finlands belopp avser nationella åtaganden om compute access och ska inte utan vidare jämföras med direkta byggbidrag.
+
+**Öppna frågor:** Har Lot 2-anbud faktiskt lämnats in före dagens frist? Vilka konsortier går vidare till utvärdering? Kommer EuroHPC att publicera information efter stängning? Vilka konkreta villkor och platser fastställs för den finska och svenska noden?
+
+**Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell version saknas. Ingen publicering.
