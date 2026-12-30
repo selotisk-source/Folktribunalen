@@ -3502,3 +3502,16 @@ Regeringens pressmeddelande 6 oktober säger att Sverige avser att från decembe
 - Ingen direkt HTTP-kontroll genomförd i denna körning. Senaste dokumenterade test 28 december gav DNS exit 6 / HTTP 000 för startsida, AI-route och backend health; historiskt resultat, inte dagens test.
 - Huvudartikel 2 fortsatt enda aktiva artikel; PR #38 Synkronicitetsprotokollet parkerad. Separata projekt och hyllningskrav kvarstår.
 - Ingen merge, rebase, cherry-pick, deploy, databasändring, frontendändring eller LIVE-publicering. PR #71 och #73 förblir Draft.
+
+
+## Rättelse – Render Postgres-inventering 30 december 2026
+
+Den första Daily Desk-versionen drog felaktigt slutsatsen att Postgres-resursen saknades eftersom den inte förekom i `list_services`. Separat och korrekt Render-anrop `list_postgres_instances` bekräftar att databasen fortfarande finns:
+- Namn: `folktribunalen-editorial-db`
+- ID: `dpg-dcjj65l6e07s73d630eg-a`
+- Status: `available`, `not_suspended`
+- PostgreSQL 18, Frankfurt, Free
+- Utgång: 19 januari 2027
+- IP-allowlist: tom
+
+Databaser returneras av separat Postgres-listningsverktyg, inte av den vanliga tjänstelistan. Den tidigare formuleringen om att resursen saknades/inte kunde fastställas är återkallad. Ingen anslutning, SQL-fråga eller konfigurationsändring har gjorts.
