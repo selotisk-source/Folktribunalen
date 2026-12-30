@@ -24,7 +24,7 @@ Reuters rapporterade 28 december, med hänvisning till två personer med insyn, 
 
 Render-kontot listar fyra tjänster: `folktribunalen` (static_site), `folktribunalen-editorial` (web_service), `mindcloud-frontend` och `mindcloud-backend`. Frontend och redaktionell backend är `not_suspended`, båda auto-deploy från `main`. Deras tjänstedomäner är folktribunalen.onrender.com respektive folktribunalen-editorial.onrender.com.
 
-Render-listningen innehåller inte längre någon Postgres-tjänst för `folktribunalen-editorial-db`. Detta skiljer sig från tidigare statusnoter som angav databasen som available. Aktuell databasstatus, resurs-ID, billingstatus och återställningsmöjlighet är därför **inte fastställda i denna kontroll**. Ingen databasändring eller återställningsåtgärd har gjorts.
+En separat Render-kontroll via `list_postgres_instances` bekräftar att `folktribunalen-editorial-db` finns och är `available` / `not_suspended`, PostgreSQL 18, Frankfurt, Free, ID `dpg-dcjj65l6e07s73d630eg-a`, utgång 19 januari 2027. `ipAllowList=[]`. Tjänsten saknas i den vanliga `list_services`-listan eftersom databaser hämtas via separat Postgres-endpoint; den är inte raderad. Ingen databasändring eller SQL-fråga har gjorts.
 
 Ingen direkt HTTP-kontroll har utförts i denna körning. Senaste dokumenterade route-test i masterplanen är 28 december: startsida, AI-route och backend health gav DNS exit 6 / HTTP 000. Detta är historisk testinformation, inte en ny kontroll 30 december.
 
