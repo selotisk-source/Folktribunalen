@@ -3515,3 +3515,30 @@ Den första Daily Desk-versionen drog felaktigt slutsatsen att Postgres-resursen
 - IP-allowlist: tom
 
 Databaser returneras av separat Postgres-listningsverktyg, inte av den vanliga tjänstelistan. Den tidigare formuleringen om att resursen saknades/inte kunde fastställas är återkallad. Ingen anslutning, SQL-fråga eller konfigurationsändring har gjorts.
+
+
+## Aktuell arbetskontroll – 31 december 2026, 03:07 EET
+
+### Aktiv huvudartikel
+
+Huvudspår 2 – Europas AI-infrastruktur är fortsatt enda aktiva huvudartikel. PR #71 är Open / Draft, inte mergad. Aktuell PR-head vid kontroll: `2ed1390749a882b9774367392b75e2ba3e5c1113`; 117 commits, 15 ändrade filer, mergeable=true. Dagens nya artikelcommit på dess branch är `4a373102e6c298b4c00fe49f94dd165e2ffa5900`; PR-metadata ska hämtas på nytt efter commit innan någon senare versionsreferens används. PR #71 har noll registrerade review submissions. Äldre godkännande täcker inte dagens version.
+
+### Nytt faktaläge – EuroHPC
+
+- Officiell EuroHPC-sida kontrollerad 31 december 03:07 EET: statusfältet visar fortfarande Open; publicerade frister är Lot 2 30 december 2026 kl. 17.00 Europe/Luxembourg och Lot 1 4 februari 2027 kl. 17.00. Lot 2-fristen har passerat vid kontrollen. Sidan visar inget tilldelningsbeslut.
+- Reuters 30 december rapporterar att Domyn lämnat Italiens kandidatur och att fem anbud inkommit från fyra länder: Tyskland, Italien, Spanien och Portugal. Detta är sekundär rapportering; formell primär bekräftelse och fullständig konsortielista saknas.
+- El País 30 december rapporterar Spaniens kandidatur med Móra la Nova som huvudsaklig plats och uppgifter om konsortium/finansiering. Primär myndighetsdokumentation återstår.
+- Reuters 28 december om att TIM:s inställda styrelsemöte gjorde italienskt anbud mindre sannolikt är historisk prognos, supersederad av Reuters 30 december om Domyns inlämning. Behåll datum- och källskillnaden tydlig.
+- Dagens artikelcommit: `4a373102e6c298b4c00fe49f94dd165e2ffa5900`. Dagens tillägg skiljer officiella frister från Reuters/El País-uppgifter och markerar kvarvarande primärkälleluckor.
+
+### PR #73 och masterplan
+
+PR #73 är Open / Draft, inte mergad. Branch: `editorial/masterplan-status-2026-11-18-draft-gate`. Head före dagens dokumentationsuppdatering: `93e3f533da3e5e2b11de9d79de5eb8dd66a97a22`. Dagens uppdatering ska läsas tillbaka och PR-metadata hämtas på nytt. Main har inte ändrats.
+
+### Publik route och Render
+
+Denna körning har inte genomfört ny direkt HTTP/curl- eller Render-API-kontroll. Senaste dokumenterade route-kontroll i masterplanens historik är DNS-fel/HTTP 000; den tidigare HTTP 200-observationen hade fel H1 över AI-ingress/brödtext. Ingen ny LIVE-status påstås. Senaste dokumenterade Render-status i aktuell arbetskontroll är frontend Live 16 november på commit `a43f1579058824a36ccad6245d4616551505431e`, backend Live 4 november på `6a835783553565f239864a9da7160d9f79f692b2`, Postgres available med tom IP-allowlist och utgångsdatum 19 januari 2027. Dessa är historiska senast dokumenterade värden, inte nykontrollerade i denna körning.
+
+### Spärr och nästa steg
+
+PR #71 och #73 ska förbli Draft. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts. Inget separat chefredaktörsgodkännande av dagens artikelcommit finns. Nästa huvudartikel får inte startas före separat godkännande av exakt artikelversion, publicering via ansluten adminväg och faktisk LIVE-kontroll av HTTP-status, korrekt rubrik, ingress och fulltext. Levski-hyllningen och återkommande hyllningar till Gutenberg, Linné, Voltaire, Sankta Paraskevi och Sankt Charbel kvarstår som krav för varje utgåva.
