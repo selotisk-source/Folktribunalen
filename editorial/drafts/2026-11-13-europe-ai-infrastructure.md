@@ -1310,3 +1310,41 @@ El País rapporterade den 30 december att Spanien lämnat in en kandidatur med M
 - **Ej fastställt i primärkälla:** formell mottagningsbekräftelse, fullständig lista över anbudsgivare, giltighetskontroll och urvalsbeslut.
 - **Öppna frågor:** EuroHPC/TED:s bekräftelse; identiteten på samtliga fem konsortier; primärdokumentation för italienska och spanska finansierings-/platsuppgifter.
 - **Status:** komplettering till befintligt komplett utkast. PR #71 ska förbli Draft. Ingen separat chefredaktörsapproval för aktuell commit; ingen merge, deploy eller publicering.
+
+## Redaktionell lägeskontroll – 31 december 2026, 08:07 EET
+
+### EuroHPC Lot 2 – fristen har passerat
+
+EuroHPC:s officiella utlysningssida kontrollerades 31 december. Den visar fortfarande status Open, med publicerade frister Lot 2: 30 december 2026 kl. 17.00 Europe/Luxembourg och Lot 1: 4 februari 2027 kl. 17.00. Att sidan fortfarande visar Open efter Lot 2-fristen ska inte tolkas som att anbudstiden förlängts; inget nytt officiellt tillägg om förlängning har identifierats. Sidan visar ännu inget tilldelningsbeslut. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+Reuters rapporterade 30 december att EU-kommissionens talesperson uppgav att fem anbud inkommit från industrikonsortier i Tyskland, Italien, Spanien och Portugal. Reuters uppger att Domyn lämnat Italiens anbud. Detta är rapportering från Reuters med hänvisning till en person med insyn och ett uttalande från kommissionens talesperson; fullständig officiell konsortielista och formell mottagningsbekräftelse per anbud är ännu inte identifierade. Källa: https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/
+
+El País och EFE rapporterade 30 december att Spaniens formella kandidatur har lämnats in med Móra la Nova som huvudsaklig plats och Madrid som möjlig framtida utvidgning. El País anger konsortieandelar och ett offentligt åtagande på 719 miljoner euro; dessa detaljer ska fortsatt behandlas som sekundärrapporterade tills spanska primärhandlingar och EuroHPC:s öppnings-/urvalsunderlag bekräftar dem. Källor: https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html och https://www.eldiario.es/tecnologia/espana-propone-mora-la-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html
+
+Den tidigare Reutersuppgiften 28 december om att TIM:s styrelsemöte ställts in och att italienskt anbud var mindre sannolikt är nu historisk prognos, supersederad av Reuters 30 december om Domyns inlämning. Behåll kronologin; rätta inte bort historiken.
+
+### Hormuz och Omanbukten – IMO-uppdatering
+
+IMO:s bekräftade incidentregister, uppdaterat 29 december, anger 191 bekräftade regionala incidenter och 33 dödsfall bland sjöfolk. Detta avser Persiska viken, Hormuzsundet och Omanbukten tillsammans, inte enbart Hormuz. IMO:s lista anger bland annat BU SAMRA och OCEAN FREEDOM skadade i Hormuz 28 december; OCEAN FREEDOM med en dödsofferuppgift. Primärkälla: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+
+Reuters rapporterade 30 december att en vehicle carrier träffades av en okänd projektil i Omanbukten cirka fem nautiska mil öster om Fujairah och att brand uppstod ombord. Reuters rapporterade även en separat incident med en tanker som träffades när den gick in i Hormuz 29 december; besättningen rapporterades säker och ingen miljöpåverkan uppgavs. Håll incidenterna geografiskt och kronologiskt åtskilda och lägg inte till dem i IMO:s bekräftade totalsiffra förrän IMO har validerat dem. Källa: https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/
+
+### USA:s kongress
+
+Senatens officiella kalender anger att 119:e kongressen håller en pro forma-session 31 december och att 120:e kongressen sammanträder 3 januari 2027 kl. 12.00. C-SPAN:s 22 december-översikt anger tillträdande demokratiska majoriteter 260–175 i representanthuset och 56–44 i senaten. Representanthusets officiella historiksida visar fortfarande 119:e kongressens valdagssiffror 220–215; använd inte den som sammansättning för 120:e kongressen. Källor: https://www.dailypress.senate.gov/ och https://www.youtube.com/watch?v=gj9ma01bqX0
+
+### Palantir och Gripen
+
+Palantirs Q3 2026-resultat från 2 november är fortfarande den senaste identifierade kvartalsrapporten. Bolagets Q4-guidance är prognos och får inte presenteras som rapporterat Q4-resultat. Primärkällor: https://investors.palantir.com/news-details/2026/Palantir-Reports-Q3-2026-U-S--Comm-Revenue-Growth och https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm
+
+Försvarsmakten bekräftar Gripen-insatsen över Polen natten till 20 november 2026. Den svenska Patriot-insatsen i Rzeszów bekräftades separat 8 december. Inga nya Gripen-insatser 31 december har identifierats. Källor: https://www.forsvarsmakten.se/en/contact/press-and-media/swedish-jas-gripen-in-allied-air-defence-oper/ och https://www.forsvarsmakten.se/en/contact/press-and-media/swedish-patriot-air-defence-system-deployed-t/
+
+### Faktakontroll och öppna frågor
+
+- A – primärkälla: EuroHPC:s publicerade frister och Open-status; ingen tilldelning på sidan.
+- B – sekundär/uttalande återgivet av Reuters: fem anbud från fyra länder; Domyn leder Italiens anbud.
+- B – sekundär: Spaniens kandidatur, plats, konsortieandelar och finansiering enligt El País/EFE.
+- A – primärkälla: IMO:s regionala total 191/33 per 29 december.
+- B – sekundär med UKMTO som underlag: ny vehicle-carrier-incident i Omanbukten 30 december; invänta IMO-validering.
+- Öppet: officiell lista över anbudsgivare, formell konsortie-/platsinformation, utvärderingsplan och beslutstidpunkt.
+- Status: komplettering till befintligt komplett artikelutkast. PR #71 ska förbli Draft. Ingen separat chefredaktörsapproval för aktuell commit.
