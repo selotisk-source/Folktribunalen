@@ -3542,3 +3542,40 @@ Denna körning har inte genomfört ny direkt HTTP/curl- eller Render-API-kontrol
 ### Spärr och nästa steg
 
 PR #71 och #73 ska förbli Draft. Ingen merge, cherry-pick, deploy, databasändring, frontendändring eller publicering har genomförts. Inget separat chefredaktörsgodkännande av dagens artikelcommit finns. Nästa huvudartikel får inte startas före separat godkännande av exakt artikelversion, publicering via ansluten adminväg och faktisk LIVE-kontroll av HTTP-status, korrekt rubrik, ingress och fulltext. Levski-hyllningen och återkommande hyllningar till Gutenberg, Linné, Voltaire, Sankta Paraskevi och Sankt Charbel kvarstår som krav för varje utgåva.
+
+---
+
+## Arbetskontroll – 31 december 2026, 08:07 EET
+
+### Aktiv huvudartikel och GitHub
+
+- Huvudspår 2 – Europas AI-infrastruktur är fortsatt enda aktiva huvudartikel.
+- PR #71 hämtad från GitHub före dagens ändring: Open / Draft, merged=false, mergeable=true, head `4a373102e6c298b4c00fe49f94dd165e2ffa5900`, 118 commits, 15 ändrade filer. Dagens artikelkomplettering är sparad i samma Draft-branch.
+- Dagens artikeltextcommit: `767496862cccd04864ae79a52ef78c16dc4e9a79`.
+- PR #73 före dagens ändring: Open / Draft, merged=false, mergeable=false, head `42cdff433b80731a56c82d00adc46a4a8f08d36f`, 237 commits, 44 ändrade filer. Ingen rebase eller konfliktlösning.
+- Den aktuella artikelversionen saknar separat chefredaktörsgodkännande.
+
+### EuroHPC – Lot 2-fristen har passerat
+
+- Officiell utlysning EUROHPC-2026-CEI-AIGF-01 kontrollerad 31 december; sidan visar fortfarande Open. Lot 2-fristen 30 december kl. 17.00 Europe/Luxembourg har passerat. Lot 1-fristen är 4 februari 2027 kl. 17.00.
+- Open-status efter Lot 2-fristen ska inte tolkas som förlängning; inget nytt officiellt förlängningsbesked identifierades. Ingen tilldelning visas.
+- Reuters 30 december rapporterar fem anbud från industrikonsortier i Tyskland, Italien, Spanien och Portugal, med Domyn som italiensk anbudsgivare. Detta är sekundär rapportering med ett uttalande från EU-kommissionens talesperson; fullständig primär konsortielista och formell mottagningsbekräftelse per bud återstår.
+- El País/EFE 30 december rapporterar Spaniens formella kandidatur med Móra la Nova som huvudsaklig plats och möjlig senare utvidgning till Madrid. Konsortieandelar och 719 miljoner euro offentligt åtagande ska fortsatt märkas som sekundäruppgifter tills spanska primärhandlingar har kontrollerats.
+- Reuters 28 december om TIM:s inställda styrelsemöte är historisk prognos, supersederad av Reuters 30 december om Domyns inlämning.
+
+### Hormuz och sjöfarten
+
+- IMO:s bekräftade incidentregister, uppdaterat 29 december, anger 191 regionala incidenter och 33 dödsfall bland sjöfolk. Omfattningen är Persiska viken, Hormuzsundet och Omanbukten; inte enbart Hormuz.
+- Reuters 30 december rapporterar en vehicle carrier träffad av okänd projektil i Omanbukten nära Fujairah med brand ombord och en separat tankerincident vid infarten till Hormuz 29 december. Lägg inte till dessa i IMO:s total innan IMO-validering.
+
+### USA:s kongress, Palantir och Gripen
+
+- Senatens officiella kalender anger pro forma-session 31 december och att 120:e kongressen sammanträder 3 januari 2027 kl. 12.00. C-SPAN:s 22 december-översikt anger kommande majoriteter 260–175 i representanthuset och 56–44 i senaten. Skilj dessa från 119:e kongressens officiella valdagssiffror.
+- Palantirs Q3 2026 är senaste identifierade kvartalsrapport; Q4-guidance är prognos, inte redovisat resultat.
+- Försvarsmakten bekräftar Gripen-insatsen över Polen natten till 20 november 2026 och separat Patriot-insats i Rzeszów från december. Ingen ny Gripen-insats 31 december har identifierats.
+
+### Portfölj och spärr
+
+Huvudspår 1–9 kvarstår enligt senaste status: 1 Palantir tidigare huvudartikel dokumenterad/uppföljning; 2 Europas AI-infrastruktur aktiv PR #71; 3 Synkronicitetsprotokollet PR #38 parkerad; 4 Sofia PR #77/#90 research; 5 strategiska råvaror PR #83/#65/#91 research; 6 NVIDIA PR #14/#23/#47, beviskedja om faktisk aktiepant återstår; 7 Libanons kristna historia PR #82/#22/#39 research; 8 kyrkorna som överlevde imperierna, sammanhängande artikel återstår; 9 Fennoskandien, researchfragment. Separata projekt: ODJURET UR DJUPET; Storsjö kapell/Cladonia; Skaga kapell (åtta delar); Böckernas väg till Athos; Från skrift till storebror. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. Odjursparallellen är symbolisk, inte belagd historisk påverkan.
+
+PR #71 och PR #73 ska förbli Draft. Ingen Ready for review, merge, cherry-pick till main, deploy, databasändring, frontendändring eller LIVE-publicering före separat uttryckligt chefredaktörsgodkännande av exakt aktuell artikelcommit. Efter godkännande endast ansluten adminväg och faktisk kontroll av HTTP-status, rubrik, ingress och fulltext. Nästa huvudartikel får inte starta före korrekt LIVE-verifiering av artikel 2.
