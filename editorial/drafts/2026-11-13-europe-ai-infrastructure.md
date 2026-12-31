@@ -1280,3 +1280,33 @@ Finlands statsråd publicerade den 16 december 2026 en viktig jämförelse med S
 **Öppna frågor:** Har Lot 2-anbud faktiskt lämnats in före dagens frist? Vilka konsortier går vidare till utvärdering? Kommer EuroHPC att publicera information efter stängning? Vilka konkreta villkor och platser fastställs för den finska och svenska noden?
 
 **Status:** daterad komplettering till befintligt komplett utkast. PR #71 förblir Draft; separat chefredaktörsgodkännande av exakt aktuell version saknas. Ingen publicering.
+
+
+## Redaktionell lägesnot – 31 december 2026, 03:07 EET
+
+### EuroHPC Lot 2 – anbudsfrist passerad
+
+EuroHPC:s officiella utlysningssida kontrollerades den 31 december kl. 03:07 EET. Den visar fortfarande status Open och anger Lot 2-fristen till 30 december 2026 kl. 17.00 Europe/Luxembourg samt Lot 1-fristen till 4 februari 2027 kl. 17.00. Lot 2-fristen har alltså passerat, men landningssidan visar inget tilldelningsbeslut. Reuters rapporterade den 30 december att fem anbud inkommit från konsortier med anknytning till Tyskland, Italien, Spanien och Portugal. Antalet och landfördelningen är sekundäruppgifter tills EuroHPC/TED publicerar primär bekräftelse.
+
+### Italien – ny uppgift ersätter tidigare prognos
+
+Reuters rapporterade den 30 december att AI-bolaget Domyn lämnat Italiens kandidatur till en planerad EU-gigafabrik. Enligt Reuters leder Domyn anbudet efter att det tidigare väntade styrelsebeslutet hos TIM ställts in. Detta supersederar den tidigare prognosen den 28 december om att ett italienskt anbud blivit mindre sannolikt. Den tidigare artikeln ska stå kvar som tidsstämplad historik, inte aktuell slutsats. Reuters bygger uppgiften på en person med insyn; formell primär bekräftelse från Domyn, italienska myndigheter eller EuroHPC har ännu inte identifierats.
+
+### Spanien – rapporterad kandidatur
+
+El País rapporterade den 30 december att Spanien lämnat in en kandidatur med Móra la Nova i Tarragona som huvudsaklig plats, med möjlig senare utvidgning till Madrid. Tidningen anger ett konsortium med SETT, Telefónica, ACS, Santander, Multiverse Computing och Generalitat de Catalunya samt 719 miljoner euro i offentligt investeringsåtagande genom SETT. Detta är oberoende rapportering; ägarandelar, plats, kapacitet och finansiering ska kontrolleras mot spanska myndigheters primärhandlingar innan de blir artikelns fastslagna faktadel.
+
+### Källor
+- Primärkälla: EuroHPC JU, EUROHPC-2026-CEI-AIGF-01, https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Primärt upphandlingsunderlag: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf
+- Reuters, 30 december 2026, Domyn leder Italiens anbud: https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/
+- El País, 30 december 2026, Spaniens kandidatur: https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html
+- Reuters, 28 december 2026, tidigare uppgift om TIM: https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/
+
+### Faktakontroll och status
+- **Primärkälla:** publicerade frister: Lot 2 30 december kl. 17.00 Luxemburg-tid; Lot 1 4 februari 2027 kl. 17.00.
+- **Sekundär rapportering:** Reuters uppger fem anbud från fyra länder och att Domyn lämnat Italiens anbud. El País rapporterar Spaniens kandidatur.
+- **Historisk uppgift:** Reuters 28 december om TIM:s inställda styrelsemöte är supersederad som prognos om italienskt uteblivet anbud.
+- **Ej fastställt i primärkälla:** formell mottagningsbekräftelse, fullständig lista över anbudsgivare, giltighetskontroll och urvalsbeslut.
+- **Öppna frågor:** EuroHPC/TED:s bekräftelse; identiteten på samtliga fem konsortier; primärdokumentation för italienska och spanska finansierings-/platsuppgifter.
+- **Status:** komplettering till befintligt komplett utkast. PR #71 ska förbli Draft. Ingen separat chefredaktörsapproval för aktuell commit; ingen merge, deploy eller publicering.
