@@ -3658,3 +3658,51 @@ Reuters fulltext 30 december har kontrollerats på nytt: EU-kommissionens talesp
 - Fulltext och evidensnot har lästs tillbaka från GitHub-branchen. Inga reviews eller inline review threads har registrerats för PR #71 vid senaste kontrollen.
 - PR #71 ska förbli Draft tills separat chefredaktörsgodkännande av exakt aktuell head. Ingen merge, deploy, adminpublicering, frontend-/backendändring eller LIVE-claim.
 - Nästa faktakontroll: Lot 2:s officiella utvärderings-/tilldelningsmeddelanden och Lot 1:s process; kontrollera samtidigt den publika route-/backendkedjan före publicering.
+
+
+## Aktuell arbetskontroll – 1 januari 2027, 08:41 EET
+
+### Artikel 2 – GitHub-merge, inte LIVE
+- PR #71 är **Closed / Merged**, inte längre Draft. GitHub visar merge commit `53461a463508a8ca4998f0a726287c66c9fff2f4` och PR-head `d32d071563ffb7551907ddd079bc81ca3b17f281`.
+- GitHub PR-diskussionen innehåller versionsbundet redaktionellt godkännande av exakt head `d32d071563ffb7551907ddd079bc81ca3b17f281` (kommentar 8270680820, 1 januari 2027 02:01:31 UTC). Därför registreras denna merge som godkänd för den versionen. Detta var ett redaktionellt beslut i konversationen, inte en GitHub code review; review-listan är tom.
+- Mergad artikel i main: `editorial/drafts/2026-11-13-europe-ai-infrastructure.md`; blob SHA enligt masterplanens mergekontroll `8838cca7bd52f17be4e99d8087559e5444611505`.
+- Merge till GitHub är inte detsamma som LIVE-publicering. Ingen publik LIVE-verifiering har skett.
+
+### Render och publiceringskedja – direkt kontrollerat 1 januari
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: static site, branch main, auto-deploy yes, not_suspended. Senaste Live deployment som Render returnerar: commit `a43f1579058824a36ccad6245d4616551505431e`, 16 november 2026. AI-infrastrukturdeploymenten `0df0bf37902287b6bab130d727ec1b862a7bb262` är deaktiverad.
+- Backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: web service, branch main, auto-deploy yes, not_suspended. Senaste Live deployment: commit `6a835783553565f239864a9da7160d9f79f692b2`, 4 november 2026.
+- Backendens miljövariabelinventering visar endast `NODE_ENV` och `SESSION_SECRET`; `DATABASE_URL` saknas. Ingen variabel har ändrats.
+- Postgres `folktribunalen-editorial-db`, ID `dpg-dcjj65l6e07s73d630eg-a`: available, not_suspended, Free, PostgreSQL 18, Frankfurt, tom `ipAllowList=[]`, expiresAt `2027-01-19T01:44:54Z`. Ingen SQL-anslutning eller databasändring har gjorts.
+- Direkta curl-tester 1 januari mot startsida, AI-artikelns hash-route och backend `/api/health` misslyckades alla med DNS `Could not resolve host`, exit 6 / HTTP 000. Ingen HTTP-status kunde erhållas.
+- Tidigare källkodskontroll dokumenterar att publik frontend har hårdkodade artikelkort och artikeltexter i `src/app.js`; backendens `/api/articles` är autentiserad och inte publik. Enbart databasanslutning löser därför inte publiceringskedjan.
+
+### EuroHPC – Lot 2 efter fristen
+- Officiell EuroHPC-utlysning visar fortsatt statusfältet Open, men Lot 2:s anbudsfrist 30 december 2026 kl. 17.00 CET har passerat. Ingen officiell förlängning eller tilldelning har identifierats. Lot 1:s frist är 4 februari 2027 kl. 17.00 CET.
+- Reuters 30 december återger EU-kommissionens talesperson: fem anbud från industrikonsortier i Tyskland, Italien, Spanien och Portugal. Reuters uppger separat, med anonym källa, att Domyn lämnade Italiens anbud. Detta bekräftar inte att TIM ingick i Domyns konsortium.
+- Portugals regering bekräftade officiellt 30 december att Portugal lämnat en egen kandidatur; den går nu till europeisk utvärdering. Portugal och Spanien ska därför inte beskrivas som en gemensam slutlig kandidatur.
+- Källor: EuroHPC `https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en`; Reuters `https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/`; Portugals regering `https://portugal.gov.pt/gc25/comunicacao/comunicados/portugal-submete-candidatura-a-gigafabrica-de-inteligencia-artificial`.
+
+### Övrig bevakning
+- IMO:s senast hittade bekräftade register anger 191 regionala incidenter och 33 dödsfall bland sjöfolk per 29 december; omfattningen är Mellanösternområdet, inte endast Hormuz. JMIC/UKMTO:s advisory 126 (27 december) anger 16 officiellt bekräftade fartygsträffar i sundet fram till rapportperioden och att iranska påståenden om minträffar inte var bekräftade av officiella/nationella myndigheter. Reuters 31 december återger iranska statliga mediers påstående om sju tankfartyg som träffat minor; Reuters kunde inte verifiera uppgiften. Håll detta som obekräftat parts-/statsmedieanspråk.
+- Palantirs senaste identifierade redovisade kvartalsrapport är Q3 2026; Q4-guidance är prognos, inte redovisat resultat.
+- 120:e kongressen tillträder 3 januari 2027 kl. 12.00 enligt senatens officiella kalender. C-SPAN:s sammanställning anger tillträdande majoriteter 260–175 i representanthuset och 56–44 i senaten.
+
+### Redaktionell portfölj
+1. Palantir och offentlig makt – tidigare huvudartikel dokumenterad; uppföljning återstår.
+2. Europas AI-datacenter – artikel 2 mergad i GitHub med versionsbundet godkännande, men inte LIVE-verifierad; teknisk publiceringsspärr aktiv.
+3. Synkronicitetsprotokollet – PR #38 parkerad.
+4. Sofia – staden under staden – PR #77/#90, research.
+5. Europas strategiska råvaror – PR #83/#65/#91, research.
+6. NVIDIA och aktier som lånesäkerhet – PR #14/#23/#47; faktisk aktiepant är inte belagd, skilj från GPU-finansiering.
+7. Libanons kristna historia – PR #82/#22/#39, research.
+8. Kyrkorna som överlevde imperierna – Wiesbaden, Warszawa och Prag; komplett sammanhängande artikel återstår.
+9. Fennoskandien – researchfragment; huvudartikel återstår.
+
+Separata projekt: ODJURET UR DJUPET; Storsjö kapell/Cladonia; Skaga kapell (åtta delar); Böckernas väg till Athos; Från skrift till storebror. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. Odjursparallellen är symbolisk, inte belagd historisk påverkan.
+
+### Spärr och nästa steg
+- PR #71 är historiskt korrekt registrerad som godkänd och mergad för exakt head `d32d071563ffb7551907ddd079bc81ca3b17f281`. Den får inte behandlas som LIVE.
+- PR #73 förblir Open / Draft; denna statusuppdatering skrivs endast till dess dokumentationsgren.
+- Ingen manuell deploy, databasändring, frontendändring eller alternativ publiceringsväg har utförts.
+- För att återställa ordinarie publiceringskedja krävs: DNS-resolution; aktuell frontenddeployment från godkänd main-merge; backendkonfiguration med avsedd `DATABASE_URL` och säker DB-åtkomst; säker koppling mellan godkänd artikelversion och publik läsvy; därefter faktisk HTTP-kontroll av korrekt rubrik, ingress och fulltext.
+- PR #38 och nästa huvudartikel förblir parkerade tills artikel 2 faktiskt är korrekt LIVE-verifierad.
