@@ -1,3 +1,31 @@
+## Aktuell arbetskontroll – 1 januari 2027, efter merge av artikel 2
+
+### GitHub och redaktionell status
+- PR #71, **Europas AI-infrastruktur – faktakontrollerad version 1 januari 2027**, har godkänts av chefredaktören för exakt head `d32d071563ffb7551907ddd079bc81ca3b17f281`, markerats Ready for review och squash-mergats till `main`.
+- Merge commit: `53461a463508a8ca4998f0a726287c66c9fff2f4`.
+- Artikelns fil i `main`: `editorial/drafts/2026-11-13-europe-ai-infrastructure.md`; blob SHA `8838cca7bd52f17be4e99d8087559e5444611505`. Artikeln är mergad i GitHub, men detta bevisar inte att den är publicerad på den publika webbplatsen.
+- PR #73 är fortfarande Open / Draft. Denna arbetskontroll läggs endast i PR #73:s dokumentationsgren; `main` ändras inte av denna dokumentationsuppdatering.
+
+### Render – aktuell deploymentinventering
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: auto-deploy från `main`, inte suspenderad. Senaste Live deployment som Render returnerar är fortfarande commit `a43f1579058824a36ccad6245d4616551505431e` från 16 november 2026. Ingen deployment av merge commit `53461a463508a8ca4998f0a726287c66c9fff2f4` finns i den aktuella deploylistan.
+- Redaktionell backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: auto-deploy från `main`, inte suspenderad. Senaste Live deployment är fortfarande commit `6a835783553565f239864a9da7160d9f79f692b2` från 4 november 2026.
+- GitHub Actions-listningen för merge committen och push-eventet returnerade inga workflow runs. Detta fastställer inte i sig Render-status, som kontrollerats separat ovan.
+
+### Publik HTTP-/sidkontroll
+- Publika startsidan svarar och visar fortfarande Meta/Ofcom som huvudrubrik och lead story.
+- Hash-routen `/#/artikel/europas-ai-infrastruktur` svarar med AI-infrastrukturtext i brödtexten men fel H1 och ingress: **”Meta lämnade fel WhatsApp Business-data till Ofcom”**. Det är en bekräftad rubrik-/ingress-/brödtextmismatch på den publika sidan.
+- Direkt path `/europa-ai-infrastruktur` returnerar `Not Found`; den publika routen använder SPA-hashformat.
+- Backendens `/api/health` svarar `{"ok":true,"database":false}`. Backendprocessen svarar alltså, men health-resultatet visar att databasanslutning inte är tillgänglig enligt endpointen.
+- Den aktuella live-sidan har inte visats innehålla den nya 1 januari-kompletteringen. Därför är publicering av den godkända artikelversionen inte bekräftad.
+
+### Beslut, spärr och nästa steg
+- Artikel 2 är mergad till GitHub men **inte LIVE-verifierad**. Ingen manuell Render-deploy eller alternativ statisk publiceringsväg har utförts.
+- Nästa tekniska arbete är att återställa den ordinarie publiceringskedjan: få Render att bygga/serva aktuell `main`, återställa backendens databasanslutning via den avsedda redaktionella infrastrukturen och korrigera den befintliga slug-/rubrikmappningen så att rätt H1, ingress och artikeltext hör ihop.
+- PR #38, **Synkronicitetsprotokollet**, förblir parkerad. Nästa huvudartikel får inte startas förrän artikel 2 är korrekt publicerad via redaktionens system och den publika routen har kontrollerats med rätt HTTP-svar, rubrik, ingress och fulltext.
+- Ingen databasändring, miljövariabeländring, frontendkodändring eller manuell deployment har utförts i denna kontroll.
+
+---
+
 ## Aktuell arbetskontroll – 30 december 2026, 03:09 EET
 
 ### Aktiv huvudartikel
