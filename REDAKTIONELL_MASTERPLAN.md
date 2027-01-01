@@ -3612,3 +3612,8 @@ Curl mot startsidan, AI-artikelns hash-route och backend /api/health gav samtlig
 - Huvudspår 2 är fortsatt enda aktiva huvudartikel; huvudspår 3 och övriga spår startas inte som parallella huvudartiklar.
 - Efter separat godkännande av exakt artikelcommit får endast den godkända versionen gå via ansluten adminväg. Därefter krävs HTTP-status samt kontroll av rätt rubrik, ingress och fulltext före nästa huvudartikel.
 - Återkommande hyllningar till Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski kvarstår. Levski-underlaget ska fortsatt bygga på National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbiblioteks material om Levski's Notebook; inga citat utan kontroll mot originaltext.
+
+
+## Källprecisering – EuroHPC-bud 1 januari 2027
+
+Reuters fulltext 30 december har kontrollerats på nytt: EU-kommissionens talesperson Thomas Regnier uppgav till Reuters att fem anbud inkommit från industrikonsortier i Tyskland, Italien, Spanien och Portugal. Separat uppger en anonym person med insyn att Domyn lämnat Italiens anbud. Reuters 28 december om TIM:s inställda styrelsemöte byggde på två källor och var en prognos om ett sannolikt uteblivet italienskt anbud; den prognosen är supersederad av Reuters 30 december. Detta bekräftar inte att TIM ingår i Domyns konsortium. Källor: https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/ och Reuters syndikering https://live.euronext.com/en/financial-news/domyn-leads-italys-bid-host-eu-ai-gigafactory .
