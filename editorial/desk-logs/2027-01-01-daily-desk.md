@@ -48,3 +48,14 @@ Separata projekt: ODJURET UR DJUPET; Storsjö kapell/Cladonia; Skaga kapell (åt
 ## Publiceringsspärr
 
 PR #73 förblir Open / Draft. Ingen deploy, databasändring eller frontendändring har utförts. För LIVE krävs DNS, aktuell frontenddeployment från godkänd main-merge, backendens avsedda DATABASE_URL/säkra DB-åtkomst samt säker koppling mellan godkänd artikelversion och publik läsvy. Nästa huvudartikel får inte starta förrän artikel 2 har verifierats LIVE med korrekt HTTP-status, rubrik, ingress och fulltext.
+
+
+## Källuppföljning 1 januari 2027, 08:41 EET
+
+- IMO: 191 regionalt bekräftade incidenter och 33 dödsfall per 29 december. JMIC/UKMTO Advisory 126 anger 16 officiellt bekräftade fartygsträffar i sundet under rapportperioden. Iranska statliga mediers påstående 31 december om sju tankfartyg som träffat minor är obekräftat enligt Reuters; JMIC/UKMTO säger att minpåståenden inte bekräftats av officiella/nationella myndigheter.
+- Portugal bekräftade officiellt egen EuroHPC-ansökan 30 december. Portugisisk press/Lusa rapporterar att Spanien också lämnade separat ansökan efter att en gemensam iberisk ansökan inte blev av. Reuters rapporterar fem anbud från Tyskland, Italien, Spanien och Portugal.
+- Senatens officiella kalender: 120:e kongressen tillträder 3 januari kl. 12.00; 119:e kongressen avslutas efter pro forma kl. 11.45.
+- Defence24 31 december återger Polens flygvapenchef om svensk Gripen-medverkan över Polen. Regeringens svenska besked 6 oktober bekräftar avsikten om luftförsvarsbidrag från december.
+- Palantirs Q3 2026 är fortfarande senaste identifierade rapport; Q4-guidance är prognos.
+
+Källor: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx ; https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf ; https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/ ; https://portugal.gov.pt/gc25/comunicacao/comunicados/portugal-submete-candidatura-a-gigafabrica-de-inteligencia-artificial ; https://www.dailypress.senate.gov/ ; https://defence24.pl/sily-zbrojne/gripeny-ze-szwecji-nad-polska-gen-nowak-ujawnil-co-zaproponowali-sojusznicy ; https://investors.palantir.com/news-details/2026/Palantir-Reports-Q3-2026-U-S--Comm-Revenue-Growth.
