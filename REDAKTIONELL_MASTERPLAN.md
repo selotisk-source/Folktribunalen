@@ -3617,3 +3617,14 @@ Curl mot startsidan, AI-artikelns hash-route och backend /api/health gav samtlig
 ## Källprecisering – EuroHPC-bud 1 januari 2027
 
 Reuters fulltext 30 december har kontrollerats på nytt: EU-kommissionens talesperson Thomas Regnier uppgav till Reuters att fem anbud inkommit från industrikonsortier i Tyskland, Italien, Spanien och Portugal. Separat uppger en anonym person med insyn att Domyn lämnat Italiens anbud. Reuters 28 december om TIM:s inställda styrelsemöte byggde på två källor och var en prognos om ett sannolikt uteblivet italienskt anbud; den prognosen är supersederad av Reuters 30 december. Detta bekräftar inte att TIM ingår i Domyns konsortium. Källor: https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/ och Reuters syndikering https://live.euronext.com/en/financial-news/domyn-leads-italys-bid-host-eu-ai-gigafactory .
+
+
+## Arbetskontroll – 1 januari 2027, anbudsstängning Lot 2
+
+- Aktiv huvudartikel är fortsatt Huvudspår 2 – Europas AI-infrastruktur, PR #71, Open / Draft.
+- Artikeltexten kompletterades med daterad faktakontroll om Lot 2 efter sista anbudsdag 30 december 2026: fem anbud från Tyskland, Italien, Spanien och Portugal enligt EU-kommissionens talesperson återgiven av Reuters; Portugals inlämning är separat bekräftad av portugisiska regeringens pressmeddelande.
+- Redaktionell distinktion: Lot 2 avser upp till tre stora konsortier; fem anbud innebär inte fem vinnare eller driftsatta anläggningar. Lot 1 är fortsatt separat med frist 4 februari 2027.
+- Artikelcommit: e28364aae49d4754b03c00dd4bfbb4bfe82e1021. Evidensnotcommit: d32d071563ffb7551907ddd079bc81ca3b17f281.
+- Fulltext och evidensnot har lästs tillbaka från GitHub-branchen. Inga reviews eller inline review threads har registrerats för PR #71 vid senaste kontrollen.
+- PR #71 ska förbli Draft tills separat chefredaktörsgodkännande av exakt aktuell head. Ingen merge, deploy, adminpublicering, frontend-/backendändring eller LIVE-claim.
+- Nästa faktakontroll: Lot 2:s officiella utvärderings-/tilldelningsmeddelanden och Lot 1:s process; kontrollera samtidigt den publika route-/backendkedjan före publicering.
