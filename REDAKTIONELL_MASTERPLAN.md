@@ -16,7 +16,7 @@
 - Hash-routen `/#/artikel/europas-ai-infrastruktur` svarar med AI-infrastrukturtext i brödtexten men fel H1 och ingress: **”Meta lämnade fel WhatsApp Business-data till Ofcom”**. Det är en bekräftad rubrik-/ingress-/brödtextmismatch på den publika sidan.
 - Direkt path `/europa-ai-infrastruktur` returnerar `Not Found`; den publika routen använder SPA-hashformat.
 - Backendens `/api/health` svarar `{"ok":true,"database":false}`. Backendprocessen svarar alltså, men health-resultatet visar att databasanslutning inte är tillgänglig enligt endpointen.
-- Den aktuella live-sidan har inte visats innehålla den nya 1 januari-kompletteringen. Därför är publicering av den godkända artikelversionen inte bekräftad.
+- Nytt live-innehållstest av 49 204 tecken bekräftar att 1 januari-kompletteringen, Portugals regeringsbekräftelse och uppgiften om fem anbud saknas i den publika texten. Den publika sidan innehåller fortfarande äldre AI-infrastrukturtext under Meta/Ofcom-rubriken. Den godkända GitHub-versionen är därför inte publicerad där.
 
 ### Beslut, spärr och nästa steg
 - Artikel 2 är mergad till GitHub men **inte LIVE-verifierad**. Ingen manuell Render-deploy eller alternativ statisk publiceringsväg har utförts.
