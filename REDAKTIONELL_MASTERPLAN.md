@@ -22,6 +22,7 @@
 ### Beslut, spärr och nästa steg
 - Artikel 2 är mergad till GitHub men **inte LIVE-verifierad**. Ingen manuell Render-deploy eller alternativ statisk publiceringsväg har utförts.
 - Nästa tekniska arbete är att återställa den ordinarie publiceringskedjan: få Render att bygga/serva aktuell `main`, återställa backendens databasanslutning via den avsedda redaktionella infrastrukturen och korrigera den befintliga slug-/rubrikmappningen så att rätt H1, ingress och artikeltext hör ihop.
+- Källkodskontroll av `main` visar ytterligare en arkitekturspärr: `src/app.js` innehåller hårdkodade publika `articles`-kort och `articleBodies`; AI-artikelns korttitel är fortfarande Meta/Ofcom och dess body är en äldre statisk text. `server.js` exponerar `/api/articles` endast bakom `requireAuth`, inte som publik artikelkälla. Att enbart lägga till `DATABASE_URL` räcker därför inte för att publicera den godkända Markdown-artikeln. Det krävs en avsedd, säker publiceringsintegration mellan godkänd artikelversion och publik läsvy; ingen sådan kodändring har gjorts.
 - PR #38, **Synkronicitetsprotokollet**, förblir parkerad. Nästa huvudartikel får inte startas förrän artikel 2 är korrekt publicerad via redaktionens system och den publika routen har kontrollerats med rätt HTTP-svar, rubrik, ingress och fulltext.
 - Ingen databasändring, miljövariabeländring, frontendkodändring eller manuell deployment har utförts i denna kontroll.
 
