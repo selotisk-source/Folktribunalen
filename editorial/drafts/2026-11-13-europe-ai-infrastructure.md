@@ -1356,3 +1356,10 @@ EuroHPC:s officiella utlysningssida kontrollerades på nytt den 1 januari 2027. 
 **Faktastatus:** publicerad frist och aktuell statusetikett är direkt synliga på EuroHPC:s sida; faktisk mottagning, giltighet och antal anbud per konsortium är inte verifierade genom en offentlig primärlista. Reuters uppgifterna från 30 december om fem anbud och Domyns italienska kandidatur förblir sekundär rapportering tills motsvarande primärhandlingar finns.
 
 **Öppna frågor:** officiell bekräftelse av mottagna anbud; fullständig konsortielista; publicerad utvärderingsplan och beslutstidpunkt. **Status:** daterad faktakontrollstillägg i utkast. Ingen artikelgodkännandehandling för denna version.
+
+
+## Källprecisering – Reuters 30 december, kontrollerad 1 januari 2027
+
+Reuters fulltext har kontrollerats på nytt. EU-kommissionens talesperson Thomas Regnier uppgav till Reuters att kommissionen mottagit fem anbud från industrikonsortier i Tyskland, Italien, Spanien och Portugal. Separat uppger en person med insyn att Domyn lämnat Italiens anbud. Reuters tidigare rapport 28 december om TIM:s inställda styrelsemöte byggde på två källor och var en prognos om att Italien sannolikt inte skulle hinna lämna anbud; den prognosen är supersederad av uppgiften 30 december. Detta bekräftar inte att TIM ingår i Domyns konsortium. Källa: https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/ . Reuters syndikerade fulltext har även återgivits på Euronext: https://live.euronext.com/en/financial-news/domyn-leads-italys-bid-host-eu-ai-gigafactory .
+
+**Faktastatus:** fem anbud och kommissionstalespersonens uttalande är Reuters återgivning av en identifierad kommissionstalesperson; Domyns inlämning tillskrivs en anonym person med insyn. Ingen fullständig offentlig lista över konsortier eller primär mottagningsbekräftelse per anbud har identifierats. **Status:** källprecisering i utkast, inte publiceringsgodkännande.
