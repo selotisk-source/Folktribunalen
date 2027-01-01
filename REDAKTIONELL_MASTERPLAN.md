@@ -3579,3 +3579,36 @@ PR #71 och #73 ska förbli Draft. Ingen merge, cherry-pick, deploy, databasändr
 Huvudspår 1–9 kvarstår enligt senaste status: 1 Palantir tidigare huvudartikel dokumenterad/uppföljning; 2 Europas AI-infrastruktur aktiv PR #71; 3 Synkronicitetsprotokollet PR #38 parkerad; 4 Sofia PR #77/#90 research; 5 strategiska råvaror PR #83/#65/#91 research; 6 NVIDIA PR #14/#23/#47, beviskedja om faktisk aktiepant återstår; 7 Libanons kristna historia PR #82/#22/#39 research; 8 kyrkorna som överlevde imperierna, sammanhängande artikel återstår; 9 Fennoskandien, researchfragment. Separata projekt: ODJURET UR DJUPET; Storsjö kapell/Cladonia; Skaga kapell (åtta delar); Böckernas väg till Athos; Från skrift till storebror. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. Odjursparallellen är symbolisk, inte belagd historisk påverkan.
 
 PR #71 och PR #73 ska förbli Draft. Ingen Ready for review, merge, cherry-pick till main, deploy, databasändring, frontendändring eller LIVE-publicering före separat uttryckligt chefredaktörsgodkännande av exakt aktuell artikelcommit. Efter godkännande endast ansluten adminväg och faktisk kontroll av HTTP-status, rubrik, ingress och fulltext. Nästa huvudartikel får inte starta före korrekt LIVE-verifiering av artikel 2.
+
+## Arbetskontroll – 1 januari 2027, 02:44 EET
+
+### Aktiv huvudartikel och GitHub
+- Huvudspår 2 – Europas AI-infrastruktur är fortsatt enda aktiva huvudartikel.
+- PR #71 hämtad direkt från GitHub före denna uppdatering: Open / Draft, merged=false, mergeable=true, head 767496862cccd04864ae79a52ef78c16dc4e9a79, titel: Europas AI-infrastruktur – faktakontrollerad version 28 december 2026 (Draft), uppdaterad 31 december 2026 06:08:22 UTC. Inga review submissions eller inline review threads har registrerats. Inget separat chefredaktörsgodkännande för aktuell head har identifierats.
+- Artikeltexten har fått ett daterat faktakontrollstillägg 1 januari om EuroHPC:s statusetikett Open efter passerad Lot 2-frist. Artikeluppdateringens commit: f02c785813104f039822d6b7ade12b6fc5951706; blob: 227733fd7b417ed87e62c260eb69c33aac9bb303. PR #71 ska förbli Draft.
+- PR #73 före denna dokumentationsuppdatering: Open / Draft, merged=false, mergeable=false, head 23f1817299659422e03d9a5980357c20f1bec756. Denna uppdatering skrivs endast till PR #73:s Draft-branch. main ändras inte.
+
+### EuroHPC – kontroll 1 januari
+- EuroHPC:s officiella utlysningssida kontrollerades 1 januari 2027. Den visar fortfarande statusfältet Open.
+- Lot 2:s publicerade anbudsfrist var 30 december 2026 kl. 17.00 Europe/Luxembourg och har passerat. Ingen ny officiell förlängning identifierades i den aktuella utlysningstexten.
+- Lot 1:s publicerade anbudsfrist är 4 februari 2027 kl. 17.00 Europe/Luxembourg.
+- Ingen tilldelning visas på den officiella sidan. Open-status efter Lot 2-fristen ska inte tolkas som bevis för förlängd anbudstid eller fortsatt mottagning av Lot 2-anbud.
+- Reuters 30 december om fem anbud och Domyns italienska kandidatur är sekundär rapportering. Fullständig officiell konsortielista och formell mottagningsbekräftelse per anbud är inte identifierade.
+- Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+- Oberoende rapportering: https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/
+
+### Render – direkt kontrollerat 1 januari
+- Workspace: My Workspace (tea-dbjt81flk1mc73a82rg0).
+- Frontend folktribunalen, service srv-dblpumgm7kps73bv55e0: static site, branch main, auto-deploy yes, not_suspended, URL https://folktribunalen.onrender.com. Senaste Live deployment dep-dbt4qddg1s2s738p7bmg, commit a43f1579058824a36ccad6245d4616551505431e, 16 november 2026. Events-listan gav tom lista.
+- Backend folktribunalen-editorial, service srv-dblq2r0n74is73cchqh0: web service, branch main, auto-deploy yes, not_suspended, URL https://folktribunalen-editorial.onrender.com. Senaste Live deployment dep-dblq3nafngtc73c0l87g, commit 6a835783553565f239864a9da7160d9f79f692b2, 4 november 2026. Events-listan gav tom lista.
+- Postgres folktribunalen-editorial-db, ID dpg-dcjj65l6e07s73d630eg-a: available, not_suspended, Free, Frankfurt, PostgreSQL 18, tom ipAllowList=[], utgång 19 januari 2027 01:44:54 UTC. Ingen anslutning, SQL-fråga, schemaändring, migrering eller miljövariabeländring.
+
+### Publik route – direkta tester 1 januari
+Curl mot startsidan, AI-artikelns hash-route och backend /api/health gav samtliga DNS-fel: Could not resolve host, curl exit 6 och HTTP 000. Ingen sidtext eller HTTP-status erhölls. Därmed kan rubrik, ingress och fulltext inte LIVE-kontrolleras. Render-tjänsternas not_suspended-status bevisar inte fungerande publika routes.
+
+### Spärr och beslut
+- PR #71 och #73 ska förbli Draft. Ingen Ready for review, merge, cherry-pick till main, deploy, databasändring, frontendändring eller publicering.
+- Inget separat chefredaktörsgodkännande av aktuell artikelcommit finns.
+- Huvudspår 2 är fortsatt enda aktiva huvudartikel; huvudspår 3 och övriga spår startas inte som parallella huvudartiklar.
+- Efter separat godkännande av exakt artikelcommit får endast den godkända versionen gå via ansluten adminväg. Därefter krävs HTTP-status samt kontroll av rätt rubrik, ingress och fulltext före nästa huvudartikel.
+- Återkommande hyllningar till Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski kvarstår. Levski-underlaget ska fortsatt bygga på National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbiblioteks material om Levski's Notebook; inga citat utan kontroll mot originaltext.
