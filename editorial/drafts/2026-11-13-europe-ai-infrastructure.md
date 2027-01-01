@@ -1348,3 +1348,11 @@ Försvarsmakten bekräftar Gripen-insatsen över Polen natten till 20 november 2
 - B – sekundär med UKMTO som underlag: ny vehicle-carrier-incident i Omanbukten 30 december; invänta IMO-validering.
 - Öppet: officiell lista över anbudsgivare, formell konsortie-/platsinformation, utvärderingsplan och beslutstidpunkt.
 - Status: komplettering till befintligt komplett artikelutkast. PR #71 ska förbli Draft. Ingen separat chefredaktörsapproval för aktuell commit.
+
+## Redaktionell kontroll – 1 januari 2027, 02:44 EET
+
+EuroHPC:s officiella utlysningssida kontrollerades på nytt den 1 januari 2027. Sidan visar fortfarande statusfältet **Open**, men den publicerade sista anbudsdagen för Lot 2 var 30 december 2026 kl. 17.00 Europe/Luxembourg och har passerat. Ingen ny officiell förlängning identifierades i den aktuella utlysningstexten och inget tilldelningsbeslut visas. Statusetiketten Open ska därför inte beskrivas som bevis för att Lot 2 fortfarande tar emot anbud. Lot 1 har fortsatt publicerad frist 4 februari 2027 kl. 17.00 Europe/Luxembourg. Primärkälla: https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en
+
+**Faktastatus:** publicerad frist och aktuell statusetikett är direkt synliga på EuroHPC:s sida; faktisk mottagning, giltighet och antal anbud per konsortium är inte verifierade genom en offentlig primärlista. Reuters uppgifterna från 30 december om fem anbud och Domyns italienska kandidatur förblir sekundär rapportering tills motsvarande primärhandlingar finns.
+
+**Öppna frågor:** officiell bekräftelse av mottagna anbud; fullständig konsortielista; publicerad utvärderingsplan och beslutstidpunkt. **Status:** daterad faktakontrollstillägg i utkast. Ingen artikelgodkännandehandling för denna version.
