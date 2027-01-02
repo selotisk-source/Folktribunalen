@@ -3747,3 +3747,62 @@ Separata projekt: ODJURET UR DJUPET; Storsjö kapell/Cladonia; Skaga kapell (åt
 - **USA:s kongress:** Senatens officiella kalender bekräftar att 120:e kongressen sammanträder 3 januari 2027 kl. 12.00; 119:e kongressen ajourneras sine die efter pro forma-sessionen kl. 11.45. Källor: https://www.dailypress.senate.gov/ ; tillträdande majoritetsöversikt: https://www.youtube.com/watch?v=gj9ma01bqX0.
 - **Gripen över Polen:** Defence24 publicerade 31 december en intervju/återblick med Polens flygvapenchef Ireneusz Nowak om svensk Gripen-medverkan och beskriver den som en genomförd del av NATO:s luftförsvarsupplägg. Detta är sekundär rapportering; svensk regerings primärkälla 6 oktober bekräftar avsikten att från december bidra med luftförsvar, men inte alla operativa detaljer. Källor: https://defence24.pl/sily-zbrojne/gripeny-ze-szwecji-nad-polska-gen-nowak-ujawnil-co-zaproponowali-sojusznicy ; https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/.
 - **Palantir:** Q3 2026 är fortfarande senaste identifierade redovisade kvartalsrapport; Q4 2026-guidance är prognos. Ingen Q4-resultatrapport identifierad i dagens sökning. Källa: https://investors.palantir.com/news-details/2026/Palantir-Reports-Q3-2026-U-S--Comm-Revenue-Growth.
+
+
+---
+
+## Aktuell arbetskontroll – 2 januari 2027, 08:24 EET
+
+### Artikel 2 – aktiv kompletterings-PR
+- PR #71 är Closed / Merged. Exakt head d32d071563ffb7551907ddd079bc81ca3b17f281 har versionsbundet chefredaktörsgodkännande i kommentar 8270680820; merge commit 53461a463508a8ca4998f0a726287c66c9fff2f4. GitHub-merge är inte LIVE-publicering.
+- PR #92 är Open / Draft, inte mergad, head ad5056515981fe03d9fa2918a1aa3981d4133619, mergeable=true före dagens skrivning. PR #92 innehåller en komplettering av artikel 2 och ska förbli Draft tills separat chefredaktörsgodkännande av exakt aktuell head.
+- Dagens artikelkomplettering och evidensnot ska läsas tillbaka och PR #92-metadata kontrolleras igen. Inget godkännande föreligger för dagens uppdaterade version.
+
+### EuroHPC – 2 januari
+- Lot 2:s frist passerade 30 december 2026 kl. 17.00 Luxemburg-tid. Reuters återger kommissionstalesperson Thomas Regniers uppgift om fem mottagna anbud: Tyskland två, Italien ett, Spanien ett, Portugal ett. Detta är inte en offentlig fullständig konsortielista eller tilldelning.
+- EuroHPC:s officiella meddelande 21 december säger att alla tidigare utkast och inskickade anbud måste återskapas och skickas in via nya länkar efter tekniska problem. Giltig nyinlämning för varje enskilt anbud är inte offentligt bekräftad.
+- HelloTender/TED-återgivning anger offentlig öppning 7 januari 2027 kl. 15.00. Detta är sekundär processuppgift; primärbekräftelse från Funding & Tenders/TED ska sökas före definitiv formulering.
+- Lot 1: anbudsfrist 4 februari 2027 kl. 17.00; frågor senast 27 januari enligt EuroHPC Tender Specifications v3.
+- Finland har villkorat åtagande upp till EUR 80m för köp av beräkningskapacitet, endast för vald fabrik i Finland och endast Phase 1. Sverige har separat åtagande upp till EUR 50m över fem år för compute access och en svensk nod kopplad till Finland. Dessa åtaganden är inte bevis på tilldelning eller färdig fabrik.
+
+### Hormuz – nya officiella notiser
+- IMO:s bekräftade regionala register uppdaterat 1 januari anger 192 incidenter och 33 dödsfall bland sjöfolk. Omfattningen är Persiska viken, Hormuzsundet och Omanbukten, inte enbart Hormuz.
+- UKMTO Warning 002-27 (1 januari) rapporterar en tanker träffad av okänd projektil under passage genom Hormuz 31 december; besättningsstatus och skadebedömning var obekräftade i notisen.
+- UKMTO Advisory 003-27 (2 januari) anger betydande militär aktivitet i sundet och risk för elektronisk störning, inklusive AIS. Det är en advisory, inte bekräftelse på fartygsattack 2 januari eller formell stängning.
+- UKMTO Weekly VRA Overview med period till 1 januari anger 236 rapporterade händelser och 212 rapporter om fartygsskador YTD. Dessa mått får inte blandas ihop med IMO:s validerade regionala total.
+
+### Övrig bevakning
+- USA:s 120:e kongress sammanträder 3 januari kl. 12.00 enligt senatens officiella kalender. C-SPAN anger tillträdande majoriteter 260–175 i representanthuset och 56–44 i senaten; verifiera faktiska insvurningar och val av talman/majoritetsledare efter sammanträdet.
+- Palantirs senaste identifierade redovisade resultat är Q3 2026: USD 2,313bn omsättning och +96% YoY. Q4 guidance är inte ett redovisat resultat.
+- NVIDIA:s senaste identifierade officiella resultatreferens gäller Q3 FY2027, publicerad i november. Ingen ny Q4-resultatrapport identifierades i dagens sökning.
+- Huvudspår 6 ska fortsätta skilja faktisk dokumenterad aktiepant från GPU-finansiering, leasing, kundförskott och andra låneformer.
+
+### GitHub och Render
+- PR #73 är Open / Draft, head före denna uppdatering 29e24e33d661fa4d085525554fd421b5930f9031, mergeable=false. Ingen rebase eller synk mot main.
+- PR #92 är enda aktuella artikeländrings-PR för huvudartikel 2; den förblir Draft.
+- Render frontend och backend är not_suspended, auto-deploy från main. Senaste frontend Live är 16 november 2026, commit a43f1579058824a36ccad6245d4616551505431e; backend Live är 4 november 2026, commit 6a835783553565f239864a9da7160d9f79f692b2.
+- Postgres folktribunalen-editorial-db är available/not_suspended, PostgreSQL 18, Frankfurt, Free, ipAllowList=[], expiresAt 2027-01-19T01:44:54Z. Ingen SQL-anslutning eller skrivning.
+- Direktöppning av frontend, AI-route och backend health via webbkällan misslyckades 2 januari; ingen aktuell HTTP-status. Senast dokumenterad direktkontroll i masterplanen 1 januari visade HTTP 200 på startsida/hash-route men fel H1/ingress (Meta/Ofcom över AI-text) och backend /api/health database:false. DATABASE_URL saknas i backendens miljövariabler.
+- Källkoden på main har hårdkodade publika artikelkort/-texter i src/app.js; /api/articles är autentiserad. Enbart DB-anslutning räcker inte. Säker integration mellan godkänd artikelversion och publik läsvy återstår.
+- Ingen deployment, miljövariabeländring, DB-/allowliständring, frontendändring eller publicering.
+
+### Redaktionell portfölj
+1. Palantir och offentlig makt – tidigare artikel dokumenterad; uppföljning återstår.
+2. Europas AI-datacenter – artikel 2 mergad i GitHub med versionsbundet godkännande; PR #92 är Draft-komplettering; inte LIVE-verifierad.
+3. Synkronicitetsprotokollet – PR #38 parkerad.
+4. Sofia – staden under staden – PR #77/#90, research.
+5. Europas strategiska råvaror – PR #83/#65/#91, research.
+6. NVIDIA och aktier som lånesäkerhet – PR #14/#23/#47; faktisk aktiepant ej belagd.
+7. Libanons kristna historia – PR #82/#22/#39, research.
+8. Kyrkorna som överlevde imperierna – Wiesbaden, Warszawa och Prag; komplett sammanhängande artikel återstår.
+9. Fennoskandien – researchfragment; komplett huvudartikel återstår.
+
+Separata projekt: ODJURET UR DJUPET; Storsjö kapell/Cladonia; Skaga kapell (åtta delar); Böckernas väg till Athos; Från skrift till storebror. Storsjö kapell i Härjedalen hålls åtskilt från Storsjön vid Östersund/Frösön. Odjursparallellen är symbolisk, inte belagd historisk påverkan.
+
+Återkommande hyllning i varje utgåva: Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski (1837–1873). Levskis underlag ska bygga på National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbiblioteks Levski's Notebook; inga citat utan kontroll mot originaltext.
+
+### Nästa arbetsordning
+1. Kontrollera 7 januari kl. 15.00-uppgiften mot primärposten i TED/Funding & Tenders och följ öppnings-/utvärderingsmeddelanden.
+2. Håll PR #92 Draft och invänta separat godkännande av exakt uppdaterad head.
+3. Fortsätt teknisk felsökning av DNS, felmappad H1/ingress, saknad DATABASE_URL och publiceringsintegration; inga produktionsändringar före godkännande och säker plan.
+4. Nästa huvudartikel får inte starta förrän artikel 2 faktiskt är korrekt LIVE-verifierad.
