@@ -1,3 +1,35 @@
+## Aktuell arbetskontroll – 2 januari 2027, 03:06 EET
+
+### Huvudartikel 2 – versions- och publiceringsstatus
+- **PR #71** är Closed / Merged. GitHub PR-metadata anger merge-tid 1 januari 2027 02:01:38 UTC, merged head `d32d071563ffb7551907ddd079bc81ca3b17f281` och merge commit `53461a463508a8ca4998f0a726287c66c9fff2f4`. PR #73:s tidigare arbetslogg anger att ett separat chefredaktörsgodkännande av exakt head `d32d071563ffb7551907ddd079bc81ca3b17f281` registrerades i GitHub issue-kommentar 8270680820 den 1 januari 2027 02:01:31 UTC. GitHub formella review-lista för PR #71 är tom; godkännandet var en versionsbunden redaktionell kommentar, inte en formell GitHub APPROVE-review.
+- **PR #92** är skapad 2 januari 2027 01:07:53 UTC som Open / Draft, base main @ `53461a463508a8ca4998f0a726287c66c9fff2f4`, head `ad5056515981fe03d9fa2918a1aa3981d4133619`. Den innehåller en daterad komplettering till samma huvudartikel, inte en ny huvudartikel. PR #92 har 1 commit, 1 ändrad fil, inte mergad; review submissions och inline review threads är tomma. Den ska förbli Draft tills separat chefredaktörsgodkännande av exakt aktuell head.
+- Artikelns nuvarande kanoniska fil på main före PR #92 hade blob `8838cca7bd52f17be4e99d8087559e5444611505`. PR #92:s uppdaterade artikelblob efter återläsning är `db3abf65815a9748da97a7ab996fc7f80b3a0f0d`.
+- PR #73 förblir Open / Draft. Dess branch `editorial/masterplan-status-2026-11-18-draft-gate` jämförd mot main den 2 januari: 250 commits före och 4 bakom; status diverged. Ingen rebase, merge eller synk har utförts. Denna arbetsnotering ligger i samma Draft-branch; main är oförändrad.
+
+### EuroHPC – materiell proceduruppgift 21 december
+- EuroHPC:s officiella utlysningssida, uppdaterad 21 december 2026, säger att av tekniska skäl kommer alla inlämningar som då finns i systemet – både draft och submitted tenders, oavsett lot – inte att beaktas. Alla anbud måste återskapas och skickas in via de nya inlämningslänkarna. EuroHPC anger att endast länkarna ändrats, inte upphandlingsdokumentens innehåll.
+- Lot 2:s publicerade frist 30 december 2026 kl. 17.00 Luxemburg-tid har passerat; Lot 1:s frist är 4 februari 2027 kl. 17.00. Utlysningssidan visar fortfarande etiketten Open. Den etiketten är inte bevis för att Lot 2-fristen förlängts eller att nya Lot 2-anbud fortfarande tas emot.
+- Reuters 30 december återger kommissionstalesperson Thomas Regniers uppgift om fem anbud: Tyskland två, Italien ett, Spanien ett, Portugal ett. Reuters anger separat, med anonym källa, att Domyn ledde Italiens anbud. Ingen offentlig primärlista över samtliga konsortier eller kontroll av att varje anbud återskapades via de nya länkarna har identifierats.
+- Portugals regering bekräftade 30 december en egen kandidatur. Resolução do Conselho de Ministros n.º 234/2026 anger att plats, infrastruktur, operatör och anslutningspunkter inte var fastställda i resolutionens skede och att nätkapacitet måste kunna tillhandahållas på en tidsplan som passar projektet. Spanien och Portugal lämnade separata kandidaturer enligt EFE/La Voz de Galicia 1 januari; fullständiga spanska primärhandlingar återstår.
+- Primärkällor: EuroHPC, https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en ; Portugals regering, https://portugal.gov.pt/gc25/comunicacao/comunicados/portugal-submete-candidatura-a-gigafabrica-de-inteligencia-artificial ; Diário da República, https://files.diariodarepublica.pt/1s/2026/12/23500/0000300004.pdf .
+- Oberoende rapportering: Reuters 30 december, https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/ ; EFE återgiven av La Voz de Galicia 1 januari, https://www.lavozdegalicia.es/noticia/economia/2026/12/31/portugal-espana-competiran-finalmente-separado-gigafactoria-europea-ia/00031798740193051266112.htm ; ECO 2 januari, https://eco.sapo.pt/especiais/ha-tres-gigafabricas-de-grande-escala-e-cinco-candidatos-quem-sao-os-concorrentes-de-portugal/ .
+- Öppet: EuroHPC:s bekräftelse av giltig nyinlämning för samtliga fem anbud; fullständig konsortielista; officiella platser; utvärderings-/tilldelningsdatum; bindande finansieringsåtaganden och nätanslutningar.
+
+### Render och publik route – 2 januari
+- Frontend `folktribunalen`, service `srv-dblpumgm7kps73bv55e0`: static site, branch main, auto-deploy yes, not_suspended. Senaste Live deployment i Render-listan är fortfarande 16 november 2026, commit `a43f1579058824a36ccad6245d4616551505431e` (“Set Meta Ofcom as current lead story”). AI-infrastrukturdeploymenten `0df0bf37902287b6bab130d727ec1b862a7bb262` är deactivated.
+- Backend `folktribunalen-editorial`, service `srv-dblq2r0n74is73cchqh0`: web service, branch main, auto-deploy yes, not_suspended. Senaste Live deployment är 4 november 2026, commit `6a835783553565f239864a9da7160d9f79f692b2`.
+- Direkt curl 2 januari mot startsida, AI-artikelns hash-route och backend `/api/health` gav DNS-fel `Could not resolve host`, exit 6 / HTTP 000 för samtliga. Webbkällans öppningar av samma tre URL:er misslyckades. Ingen sidtext eller HTTP-status kunde hämtas.
+- Postgres-status ska redovisas separat från tjänsternas status; ingen SQL-anslutning eller skrivning har utförts i denna körning.
+
+### Publiceringsspärr och fortsatt ordning
+- PR #71:s merge är historiskt godkänd för exakt head `d32d071563ffb7551907ddd079bc81ca3b17f281`, men den är inte bevis på LIVE-publicering. Ingen korrekt LIVE-route-kontroll har genomförts.
+- PR #92 är den enda aktuella ändrings-PR:n för huvudartikel 2 och ska förbli Draft. Ingen Ready for review, merge, cherry-pick, deploy, databasändring, frontendändring eller publicering före separat chefredaktörsgodkännande av exakt PR #92-head.
+- DNS-resolution och faktisk route-/HTTP-kontroll saknas. Adminväg och DB-publiceringskedja är inte end-to-end-verifierade. Ingen alternativ publiceringsväg ska användas.
+- Huvudspår 3 – Synkronicitetsprotokollet – och övriga huvudspår förblir parkerade som huvudartiklar tills artikel 2:s godkända version faktiskt publicerats via ansluten adminväg och publika route kontrollerats med korrekt HTTP-status, rubrik, ingress och fulltext.
+- Återkommande hyllningar till Johannes Gutenberg, Carl von Linné, Voltaire, Sankta Paraskevi, Sankt Charbel och Vasil Levski kvarstår. Levski-underlaget ska hänvisa till National Museum Vasil Levski – Documentary Heritage och Bulgariens nationalbiblioteks Levski's Notebook; inga citat utan kontroll mot originaltext.
+
+---
+
 ## Aktuell arbetskontroll – 1 januari 2027, efter merge av artikel 2
 
 ### GitHub och redaktionell status
