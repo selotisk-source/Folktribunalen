@@ -1377,3 +1377,44 @@ Portugals regering bekräftade samma dag i ett officiellt pressmeddelande att la
 
 **Redaktionell slutsats:** Den centrala nyheten är att konkurrensen om Lot 2 har gått från offentlig kandidatur och avsiktsförklaringar till en avslutad inlämningsfas med fem anbud enligt kommissionens talesperson. Nästa kontrollpunkt är den formella utvärderingen och offentliggjorda beslut – inte spekulation om vilka konsortier som vinner.
 
+
+
+## Redaktionell komplettering – EuroHPC:s tekniska omstart och anbudsläge, 2 januari 2027
+
+EuroHPC:s viktiga meddelande den 21 december 2026 måste läsas tillsammans med upphandlingsspecifikationens uppdaterade tidsfrister. Den upphandlande myndigheten uppgav att tekniska skäl gjorde att **samtliga inlämningar som då fanns i systemet – både utkast och redan inskickade anbud – inte skulle beaktas, oavsett lot**. Anbudsgivarna instruerades att återskapa och skicka in sina anbud på nytt via de nya länkarna för Lot 1 respektive Lot 2. EuroHPC angav samtidigt att det endast var inlämningslänkarna som ändrats, inte innehållet i de redan publicerade upphandlingsdokumenten. (Primärkälla: EuroHPC JU, viktigt meddelande uppdaterat 21 december 2026, https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en.)
+
+Detta är en materiell proceduruppgift. Det räcker inte att hänvisa till att ett konsortium tidigare hade lämnat in ett utkast eller anbud före den 21 december. För att räknas i den fortsatta processen måste det ha återskapats och skickats in via de nya länkarna. Den offentliga sidan redovisar inte vilka individuella anbud som genomförde detta steg.
+
+Efter Lot 2:s tidsfrist den 30 december uppgav EU-kommissionens talesperson Thomas Regnier till Reuters att fem anbud hade mottagits från industrikonsortier i fyra länder: Tyskland (två), Italien (ett), Spanien (ett) och Portugal (ett). Reuters uppgav separat, med hänvisning till en anonym person med insyn, att Domyn ledde Italiens anbud. Uppgiften om fem anbud är därmed en återgiven uppgift från en namngiven kommissionstalesperson, medan Domyns specifika roll bygger på anonym källa. Ingen offentlig primärlista över anbuden eller deras individuella giltighetskontroll har identifierats. (Reuters, 30 december 2026, https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/.)
+
+Portugal bekräftade i ett officiellt pressmeddelande den 30 december att landet lämnat in en egen kandidatur. Portugals officiella resolution 234/2026 anger samtidigt att den slutliga platsen, berörda infrastrukturer, tilldelad operatör och anslutningspunkter ännu inte var fastställda i det skede då resolutionen skrevs; genomförandet förutsätter dessutom att nätkapacitet kan göras tillgänglig på en tidsplan som passar projektet. Detta är en viktig avgränsning: Sines är en rapporterad föreslagen plats, inte ett av EuroHPC utvalt eller nätanslutet datacenter. (Primärkällor: Portugals regering, 30 december 2026, https://portugal.gov.pt/gc25/comunicacao/comunicados/portugal-submete-candidatura-a-gigafabrica-de-inteligencia-artificial ; Diário da República, Resolução do Conselho de Ministros n.º 234/2026, https://files.diariodarepublica.pt/1s/2026/12/23500/0000300004.pdf.)
+
+Spaniens kandidatur lämnades enligt EFE-rapportering in separat dagen före Portugals. Den tidigare planen om en gemensam iberisk ansökan blev alltså inte den slutliga inlämningsformen. Spanska myndigheters fullständiga primärhandlingar och slutliga konsortie-/platsvillkor behöver fortfarande hämtas innan varje deltagare, ägarandel eller investeringsbelopp kan beskrivas som slutligt fastställt. (Oberoende rapportering: EFE återgiven av La Voz de Galicia, 1 januari 2027, https://www.lavozdegalicia.es/noticia/economia/2026/12/31/portugal-espana-competiran-finalmente-separado-gigafactoria-europea-ia/00031798740193051266112.htm ; ECO, 2 januari 2027, https://eco.sapo.pt/especiais/ha-tres-gigafabricas-de-grande-escala-e-cinco-candidatos-quem-sao-os-concorrentes-de-portugal/.)
+
+**Faktakontroll**
+- **Primärkälla:** EuroHPC:s tekniska meddelande 21 december säger uttryckligen att tidigare utkast och inskickade anbud inte ska beaktas och måste återskapas och skickas in via nya länkar.
+- **Parts-/myndighetsuppgift:** Portugals regering bekräftar sin egen kandidatur; den bekräftar inte de övriga anbuden.
+- **Oberoende rapportering:** Reuters återger kommissionstalespersonens uppgift om fem mottagna anbud; den fullständiga listan är inte offentlig.
+- **Oberoende rapportering:** EFE/La Voz de Galicia beskriver separata portugisiska och spanska kandidaturer.
+- **Tolkning:** Upphandlingen har gått in i utvärderingsfas för Lot 2, men ingen vinnare eller plats är utsedd. Fem anbud innebär inte fem möjliga tilldelningar; Lot 2 avser upp till tre stora konsortier.
+- **Öppet:** EuroHPC:s bekräftelse av att de fem anbuden uppfyller kravet på ny inlämning; fullständig konsortielista; officiella platser; utvärderings- och tilldelningsdatum; nätanslutning och bindande finansieringsåtaganden per projekt.
+
+**Status:** Daterad komplettering till det befintliga kompletta artikelutkastet. Denna revision är en ny version och kräver separat versionsbundet chefredaktörsgodkännande. Den ska förbli Draft. Ingen merge, deploy, databasändring, frontendändring eller publicering.
+
+
+## Redaktionell komplettering – 2 januari 2027: öppning av anbud och ny sjöfartsstatus
+
+Lot 2:s anbudsfrist passerade den 30 december 2026 kl. 17.00 Luxemburg-tid. Reuters återgav den 30 december EU-kommissionens talesperson Thomas Regniers uppgift om fem mottagna anbud från industrikonsortier i Tyskland (två), Italien (ett), Spanien (ett) och Portugal (ett). Detta är en uppgift om mottagna anbud, inte om godkända anbud, vinnare eller färdigbyggda anläggningar. EuroHPC:s tidigare meddelande den 21 december om teknisk omstart är fortfarande centralt: samtliga tidigare utkast och inlämnade anbud skulle återskapas och skickas in via nya länkar. Det är ännu inte offentligt bekräftat vilka av de fem anbuden som klarade detta krav.
+
+En upphandlingsdatabas som återger TED-information anger offentlig öppning av Lot 2-anbuden den **7 januari 2027 kl. 15.00**. Detta är en processuppgift från en sekundär upphandlingsportal och ska kontrolleras mot Funding & Tenders Portal/TED:s primärpost innan den beskrivs som definitiv. Öppning av anbud är inte detsamma som offentliggörande av anbudsgivarnas fullständiga innehåll eller ett tilldelningsbeslut. (Sekundär kontrollkälla: HelloTender, upphandling 821175-2026, https://www.hellotender.eu/en/tenders/call-for-tenders-for-the-selection-of-artificial-i-821175-2026 .)
+
+Lot 1 är fortsatt separat och har sista anbudsdag den 4 februari 2027 kl. 17.00 Luxemburg-tid. EuroHPC:s upphandlingsspecifikation v3 anger också att frågor om Lot 1 kan lämnas senast den 27 januari 2027. (Primärkälla: EuroHPC Tender Specifications v3, https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf .)
+
+**Faktakontroll och öppna frågor**
+- Fem anbud är en kommissionsuppgift återgiven av Reuters; fullständig officiell konsortielista är inte offentlig i det kontrollerade materialet.
+- Uppgiften om offentlig öppning den 7 januari kl. 15.00 kommer från en sekundär upphandlingsportal och behöver primärbekräftas.
+- Inget tilldelningsbeslut eller urval av vinnare har identifierats.
+- Kontrollera 7 januari om EuroHPC/TED publicerar öppningsprotokoll, antal giltiga anbud eller annan officiell processinformation.
+- Skriv inte att fem anbud motsvarar fem planerade fabriker; Lot 2 avser upp till tre stora anläggningar.
+
+**Status:** Daterad faktakontrollerad komplettering till huvudartikel 2. Denna version förblir Draft och kräver separat uttryckligt chefredaktörsgodkännande av exakt aktuell commit. Ingen merge, deploy, databasändring, frontendändring eller publicering.
