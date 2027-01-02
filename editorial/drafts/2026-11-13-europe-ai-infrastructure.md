@@ -1400,3 +1400,21 @@ Spaniens kandidatur lämnades enligt EFE-rapportering in separat dagen före Por
 - **Öppet:** EuroHPC:s bekräftelse av att de fem anbuden uppfyller kravet på ny inlämning; fullständig konsortielista; officiella platser; utvärderings- och tilldelningsdatum; nätanslutning och bindande finansieringsåtaganden per projekt.
 
 **Status:** Daterad komplettering till det befintliga kompletta artikelutkastet. Denna revision är en ny version och kräver separat versionsbundet chefredaktörsgodkännande. Den ska förbli Draft. Ingen merge, deploy, databasändring, frontendändring eller publicering.
+
+
+## Redaktionell komplettering – 2 januari 2027: öppning av anbud och ny sjöfartsstatus
+
+Lot 2:s anbudsfrist passerade den 30 december 2026 kl. 17.00 Luxemburg-tid. Reuters återgav den 30 december EU-kommissionens talesperson Thomas Regniers uppgift om fem mottagna anbud från industrikonsortier i Tyskland (två), Italien (ett), Spanien (ett) och Portugal (ett). Detta är en uppgift om mottagna anbud, inte om godkända anbud, vinnare eller färdigbyggda anläggningar. EuroHPC:s tidigare meddelande den 21 december om teknisk omstart är fortfarande centralt: samtliga tidigare utkast och inlämnade anbud skulle återskapas och skickas in via nya länkar. Det är ännu inte offentligt bekräftat vilka av de fem anbuden som klarade detta krav.
+
+En upphandlingsdatabas som återger TED-information anger offentlig öppning av Lot 2-anbuden den **7 januari 2027 kl. 15.00**. Detta är en processuppgift från en sekundär upphandlingsportal och ska kontrolleras mot Funding & Tenders Portal/TED:s primärpost innan den beskrivs som definitiv. Öppning av anbud är inte detsamma som offentliggörande av anbudsgivarnas fullständiga innehåll eller ett tilldelningsbeslut. (Sekundär kontrollkälla: HelloTender, upphandling 821175-2026, https://www.hellotender.eu/en/tenders/call-for-tenders-for-the-selection-of-artificial-i-821175-2026 .)
+
+Lot 1 är fortsatt separat och har sista anbudsdag den 4 februari 2027 kl. 17.00 Luxemburg-tid. EuroHPC:s upphandlingsspecifikation v3 anger också att frågor om Lot 1 kan lämnas senast den 27 januari 2027. (Primärkälla: EuroHPC Tender Specifications v3, https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/bc712395-692d-41ab-aa25-8e254ae86eb2-CN/CfT%20AIGF%20-%20Tender%20Specifications%20v3_V2.pdf .)
+
+**Faktakontroll och öppna frågor**
+- Fem anbud är en kommissionsuppgift återgiven av Reuters; fullständig officiell konsortielista är inte offentlig i det kontrollerade materialet.
+- Uppgiften om offentlig öppning den 7 januari kl. 15.00 kommer från en sekundär upphandlingsportal och behöver primärbekräftas.
+- Inget tilldelningsbeslut eller urval av vinnare har identifierats.
+- Kontrollera 7 januari om EuroHPC/TED publicerar öppningsprotokoll, antal giltiga anbud eller annan officiell processinformation.
+- Skriv inte att fem anbud motsvarar fem planerade fabriker; Lot 2 avser upp till tre stora anläggningar.
+
+**Status:** Daterad faktakontrollerad komplettering till huvudartikel 2. Denna version förblir Draft och kräver separat uttryckligt chefredaktörsgodkännande av exakt aktuell commit. Ingen merge, deploy, databasändring, frontendändring eller publicering.
